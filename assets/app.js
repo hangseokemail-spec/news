@@ -345,8 +345,9 @@
       <div class="section-head"><h2 class="section-title">매크로 환경 ${m.items.length}가지</h2></div>
       <section class="indicators" aria-label="주요 지표">${m.indicators.map((x) => {
         const k = indKey(x);
-        const inner = `<span class="small muted">${esc(x.label)}${x.asof ? ` <span class="asof">(${esc(x.asof)})</span>` : ''}</span><strong>${esc(x.value)}</strong><span class="small ${changeClass(x.change)}">${esc(x.change)}</span>`;
-        return k ? `<button type="button" class="indicator ind-btn${k === state.indKey ? ' on' : ''}" data-ind-key="${esc(k)}" aria-pressed="${k === state.indKey}" aria-label="${esc(x.label)} 최근 흐름 차트 보기">${inner}<span class="ind-hint" aria-hidden="true">차트 ›</span></button>`
+        const live = k && x.source === '현황판';   // 현황판 값 그대로 — 화면을 열 때 현황판 데이터베이스에서 다시 채운다(liveInds)
+        const inner = `<span class="small muted">${esc(x.label)}${x.asof || live ? ` <span class="asof">(${esc(x.asof || '')})</span>` : ''}</span><strong class="value">${esc(x.value)}</strong><span class="small change ${changeClass(x.change)}">${esc(x.change)}</span>`;
+        return k ? `<button type="button" class="indicator ind-btn${k === state.indKey ? ' on' : ''}" data-ind-key="${esc(k)}"${live ? ` data-ind-live="${esc(ed.date)}"` : ''} aria-pressed="${k === state.indKey}" aria-label="${esc(x.label)} 최근 흐름 차트 보기">${inner}<span class="ind-hint" aria-hidden="true">차트 ›</span></button>`
           : `<div class="indicator">${inner}</div>`;
       }).join('')}
       </section>
@@ -787,32 +788,36 @@
     return `<svg class="chart mini line${compact ? ' compact' : ''}${s3.length ? ' ta' : ''}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(c.title)}">${s3.length ? `<path d="${path(s3)}" class="ma2"/>` : ''}${s2.length ? `<path d="${path(s2)}" class="ma"/>` : ''}<path d="${path(pts.map((p) => p.value))}" class="ln ${up ? 'upl' : 'dnl'}"/>${seg}${mk}${legend}${lab}</svg>`;
   }
 
-  /* ---------- 증시현황판 데이터베이스 차트 (선생님 지시 2026-11-23: "매크로는 증시현황판 데이터베이스 이용해서 클릭하면 차트로") ----------
-     같은 사이트의 ../seoks/data/series.json(날짜 dates + 열 cols, 2023년부터 하루 한 줄)을 처음 한 번 불러 쓴다.
+  /* ---------- 증시현황판 데이터베이스 차트 (선생님 지시 2026-11-23: "매크로는 증시현황판 데이터베이스 이용해서 클릭하면 차트로",
+     18:26 "증시 현황판에 매일 업데이트 되어 있을 거니까 아침에 체크하고 그대로 가져와도 되") ----------
+     같은 사이트의 현황판 차트 데이터베이스 ../seoks/data/db/<파일>.json({d:[날짜], v:[값], x:{lv:[수준]}})을 지표마다 한 번 불러 쓴다.
+     현황판이 매일 새 날짜만 붙이므로 그대로 그린다. 못 읽으면 예전 ../seoks/data/series.json으로.
      그 호의 발행일 전날까지만 그린다(지난 호를 열어도 그때 기준). 열쇠 표는 news-data/tools/seoks_series.py와 같게. */
   const SEOKS = {
     us10y: { name: '미 10년물 금리', unit: '%', nd: 2, pp: true },
-    lq_effr_level: { name: '연준 실효 기준금리', unit: '%', nd: 2, pp: true },
+    lq_effr_level: { name: '연준 실효 기준금리', unit: '%', nd: 2, pp: true, db: 'lq_effr', field: 'lv' },
     tc_hy: { name: '하이일드 스프레드', unit: '%', nd: 2, pp: true, note: '미국 투기등급 회사채 가산금리(ICE BofA HY OAS) — 오르면 신용 위험이 커졌다는 뜻' },
     dxy: { name: '달러인덱스', unit: '', nd: 2 },
     vix: { name: 'VIX', unit: '', nd: 2, note: 'S&P500 옵션으로 본 변동성 기대(공포 지수)' },
     tc_fg: { name: '공포·탐욕 지수', unit: '', nd: 0, pp: true, note: '0 극단적 공포 ~ 100 극단적 탐욕' },
     tc_pc: { name: '풋/콜 비율', unit: '', nd: 2, pp: true },
     lq_nfci: { name: '금융여건지수(NFCI)', unit: '', nd: 3, pp: true, note: '0보다 낮으면 평균보다 느슨' },
-    lq_nl_level: { name: '연준 순유동성', unit: '조$', nd: 2, scale: 0.001 },
+    lq_nl_level: { name: '연준 순유동성', unit: '조$', nd: 2, scale: 0.001, db: 'lq_nl', field: 'lv' },
     lq_m2: { name: 'M2 증가율(전년 대비)', unit: '%', nd: 2, pp: true },
     spx: { name: 'S&P 500', unit: '', nd: 2 },
     ixic: { name: '나스닥 종합', unit: '', nd: 2 },
     ndx: { name: '나스닥 100', unit: '', nd: 2 },
+    dji: { name: '다우존스', unit: '', nd: 2 },
     kospi: { name: '코스피', unit: '', nd: 2 }
   };
-  const IND_KEY = { '미 10년물': 'us10y', '달러인덱스': 'dxy', 'S&P 500': 'spx', '나스닥': 'ixic', 'VIX': 'vix', '코스피': 'kospi', '하이일드 스프레드': 'tc_hy' };
-  const SYM_KEY = { '^TNX': 'us10y', 'DX-Y.NYB': 'dxy', '^GSPC': 'spx', '^IXIC': 'ixic', '^NDX': 'ndx', '^VIX': 'vix', '^KS11': 'kospi' };
+  const IND_KEY = { '미 10년물': 'us10y', '달러인덱스': 'dxy', 'S&P 500': 'spx', '나스닥': 'ixic', '다우': 'dji', 'VIX': 'vix', '코스피': 'kospi', '하이일드 스프레드': 'tc_hy' };
+  const SYM_KEY = { '^TNX': 'us10y', 'DX-Y.NYB': 'dxy', '^GSPC': 'spx', '^IXIC': 'ixic', '^NDX': 'ndx', '^DJI': 'dji', '^VIX': 'vix', '^KS11': 'kospi' };
   const CAT_KEY = [[['신용', '하이일드', '회사채', '스프레드'], ['tc_hy', 'lq_nfci']], [['유동성'], ['lq_nl_level', 'tc_hy']], [['연준', '통화정책', '기준금리'], ['lq_effr_level', 'us10y']],
     [['금리', '채권', '국채'], ['us10y']], [['달러', '환율'], ['dxy']], [['변동성', '심리', '공포'], ['vix', 'tc_fg']], [['한국', '코스피'], ['kospi']], [['증시', '지수'], ['spx', 'ixic']]];
-  const IND_TIP = '<p class="small muted ind-chart-tip">‘차트 ›’가 붙은 지표를 누르면 증시현황판 데이터로 최근 흐름 차트가 열립니다(현황판과 출처가 달라 위 칸 숫자와 조금 다를 수 있음).</p>';
-  const SC_RANGES = [['1개월', 31], ['3개월', 92], ['6개월', 183], ['1년', 366], ['3년', 1100]];
-  let seoksData = null, seoksWait = null;
+  const IND_TIP = '<p class="small muted ind-chart-tip">‘차트 ›’가 붙은 지표를 누르면 증시현황판 데이터베이스로 최근 흐름 차트가 열립니다(현황판과 출처가 다른 칸은 숫자가 조금 다를 수 있음).</p>';
+  const SC_RANGES = [['1개월', 31], ['3개월', 92], ['6개월', 183], ['1년', 366], ['3년', 1100], ['5년', 1830], ['전체', 99999]];
+  const seoksPts = {}, seoksWait = {};
+  let seoksOld = null;
   const indKey = (x) => (x.key && SEOKS[x.key] ? x.key : IND_KEY[x.label] || '');
   function macroKeys(it) {   // 기자가 적은 series → symbols → 갈래 (조립 도구가 series를 채우지만 지난 호를 위해 같은 규칙)
     let ks = (it.series || []).filter((k) => SEOKS[k]);
@@ -820,23 +825,23 @@
     if (!ks.length) { const c = String(it.category || ''); CAT_KEY.forEach(([w, k]) => { if (w.some((x) => c.includes(x))) ks = ks.concat(k); }); }   // 갈래 이름만
     return [...new Set(ks)].slice(0, 3);
   }
-  function loadSeoks() {
-    if (seoksData) return Promise.resolve(seoksData);
-    if (!seoksWait) {
-      seoksWait = fetch('../seoks/data/series.json', { cache: 'no-cache' })
-        .then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
-        .then((j) => (seoksData = j))
-        .catch((e) => { seoksWait = null; throw e; });
+  const getJson = (u) => fetch(u, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); });
+  function loadSeoks(key) {   // 지표 하나: [[날짜, 값], ...] (단위 맞춤까지)
+    if (seoksPts[key]) return Promise.resolve(seoksPts[key]);
+    if (!seoksWait[key]) {
+      const m = SEOKS[key], sc = m.scale || 1;
+      seoksWait[key] = getJson(`../seoks/data/db/${m.db || key}.json`)
+        .then((j) => { const vs = m.field ? (j.x || {})[m.field] : j.v; return (j.d || []).map((t, i) => [t, vs ? vs[i] : null]); })
+        .catch(() => {   // 데이터베이스를 못 읽으면 예전 묶음
+          seoksOld = seoksOld || getJson('../seoks/data/series.json');
+          return seoksOld.then((o) => (o.dates || []).map((t, i) => [t, ((o.cols || {})[key] || [])[i]]));
+        })
+        .then((rows) => (seoksPts[key] = rows.filter(([, v]) => typeof v === 'number').map(([t, v]) => [t, v * sc])))
+        .catch((e) => { delete seoksWait[key]; throw e; });
     }
-    return seoksWait;
+    return seoksWait[key];
   }
-  function seoksPoints(key, until) {
-    const d = seoksData, col = d && d.cols && d.cols[key];
-    if (!col) return [];
-    const sc = SEOKS[key].scale || 1, out = [];
-    d.dates.forEach((t, i) => { const v = col[i]; if (typeof v === 'number' && t < until) out.push([t, v * sc]); });
-    return out;
-  }
+  const seoksPoints = (key, until) => (seoksPts[key] || []).filter(([t]) => t < until);
   const scVal = (key, v) => { const m = SEOKS[key]; return `${Number(v).toLocaleString('ko-KR', { minimumFractionDigits: m.nd, maximumFractionDigits: m.nd })}${m.unit}`; };
   const scChg = (key, a, b) => {
     const m = SEOKS[key];
@@ -879,11 +884,24 @@
       ${grid}<path d="${area}" class="sc-area"/><path d="${line}" class="sc-line"/>${marks}<circle cx="${x(pts.length - 1).toFixed(1)}" cy="${y(last).toFixed(1)}" r="3.5" class="sc-last"/>${xl}</svg>`;
   }
   function fillSeoks(root) {
-    const boxes = root.querySelectorAll('.sc[data-sc-key]');
-    if (!boxes.length) return;
-    loadSeoks().then(() => boxes.forEach(drawSeoks)).catch(() => boxes.forEach((b) => {
-      b.querySelector('.sc-now').textContent = '증시현황판 자료를 불러오지 못했습니다';
-    }));
+    root.querySelectorAll('.sc[data-sc-key]').forEach((b) => {
+      loadSeoks(b.dataset.scKey).then(() => drawSeoks(b)).catch(() => { b.querySelector('.sc-now').textContent = '증시현황판 자료를 불러오지 못했습니다'; });
+    });
+    liveInds(root);
+  }
+  function liveInds(root) {   // 현황판에서 오는 지표 칸(하이일드 스프레드)은 현황판 값을 그대로 — 발행 뒤 현황판이 새 값을 붙이면 그 호 날짜 전까지의 최신으로
+    root.querySelectorAll('[data-ind-live]').forEach((b) => {
+      const key = b.dataset.indKey, until = b.dataset.indLive;
+      loadSeoks(key).then(() => {
+        const pts = seoksPoints(key, until);
+        if (!pts.length) return;
+        const [t, v] = pts[pts.length - 1], prev = [...pts].reverse().find(([, x]) => x !== v);
+        const val = b.querySelector('.value'), chg = b.querySelector('.change'), asof = b.querySelector('.asof');
+        if (val) val.textContent = scVal(key, v);
+        if (chg && prev) { const c = scChg(key, v, prev[1]); chg.textContent = c; chg.className = `small change ${changeClass(c)}`; }
+        if (asof) asof.textContent = `(${t.slice(5).replace('-', '/')})`;
+      }).catch(() => {});
+    });
   }
   document.addEventListener('click', (e) => {
     const r = e.target.closest('[data-sc-range]');
@@ -892,7 +910,7 @@
       state.scDays = Number(r.dataset.scRange);
       box.dataset.scDays = r.dataset.scRange;
       box.querySelectorAll('[data-sc-range]').forEach((b) => { const on = b === r; b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); });
-      if (seoksData) drawSeoks(box); else fillSeoks(box.parentNode);
+      if (seoksPts[box.dataset.scKey]) drawSeoks(box); else fillSeoks(box.parentNode);
       return;
     }
     const ib = e.target.closest('[data-ind-key]');
