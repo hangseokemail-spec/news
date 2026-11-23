@@ -817,6 +817,8 @@
   const IND_TIP = '<p class="small muted ind-chart-tip">‘차트 ›’가 붙은 지표를 누르면 증시현황판 데이터베이스로 최근 흐름 차트가 열립니다(현황판과 출처가 다른 칸은 숫자가 조금 다를 수 있음).</p>';
   const SC_RANGES = [['1개월', 31], ['3개월', 92], ['6개월', 183], ['1년', 366], ['3년', 1100], ['5년', 1830], ['전체', 99999]];
   const seoksPts = {}, seoksWait = {};
+  const ASOF_KEY = { us10y: 'us10y', tc_hy: 'hy', tc_fg: 'fg', tc_pc: 'pc', lq_nl_level: 'nl', lq_m2: 'm2', lq_effr_level: 'effr', lq_nfci: 'nfci' };
+  let seoksLatest = null;
   let seoksOld = null;
   const indKey = (x) => (x.key && SEOKS[x.key] ? x.key : IND_KEY[x.label] || '');
   function macroKeys(it) {   // 기자가 적은 series → symbols → 갈래 (조립 도구가 series를 채우지만 지난 호를 위해 같은 규칙)
@@ -899,7 +901,11 @@
         const val = b.querySelector('.value'), chg = b.querySelector('.change'), asof = b.querySelector('.asof');
         if (val) val.textContent = scVal(key, v);
         if (chg && prev) { const c = scChg(key, v, prev[1]); chg.textContent = c; chg.className = `small change ${changeClass(c)}`; }
-        if (asof) asof.textContent = `(${t.slice(5).replace('-', '/')})`;
+        if (asof) {   // FRED 등은 하루쯤 늦게 관측된 값이라 현황판 latest.json의 asof로 실제 관측일을 적는다(마지막 점이 최신 판일 때만)
+          asof.textContent = `(${t.slice(5).replace('-', '/')})`;
+          seoksLatest = seoksLatest || getJson('../seoks/data/latest.json').catch(() => ({}));
+          seoksLatest.then((lt) => { const a = lt && lt.date === t && (lt.asof || {})[ASOF_KEY[key]]; if (a) asof.textContent = `(${a.slice(5).replace('-', '/')})`; });
+        }
       }).catch(() => {});
     });
   }
