@@ -5,6 +5,7 @@
   const TABS = [
     { id: 'column', label: '총평' },
     { id: 'hot', label: '핫이슈' },
+    { id: 'etf', label: '액티브 ETF' },   // 액티브 ETF 트래커를 iframe으로 끼워 넣음(선생님 지시 2026-11-25 — etf-tracker 저장소 CLAUDE.md 9절)
     { id: 'macro', label: '매크로' },
     { id: 'company', label: '개별 기업' },
     { id: 'earnings', label: '실적 분석' },
@@ -35,6 +36,9 @@
 
   /* ---------- 주소(#/날짜/탭/기사) ---------- */
   function readHash() {
+    // ?tab=etf 처럼 주소 뒤 물음표로 탭을 고른 경우(해시가 비어 있을 때만)
+    const qTab = new URLSearchParams(location.search).get('tab');
+    if (qTab && !location.hash.replace(/^#\/?/, '')) return { date: null, tab: qTab, item: null };
     const p = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
     return { date: p[0] || null, tab: p[1] || null, item: p[2] || null };
   }
@@ -231,8 +235,35 @@
   });
 
   /* ---------- 면별 화면 ---------- */
+  /* ---------- 액티브 ETF 탭: 처음 고를 때 iframe을 한 번만 만들고, 다른 탭에 갔다 와도 그대로 둔다(잠금 해제·보던 화면 유지) ---------- */
+  const ETF_TITLE = '액티브 ETF 트래커';
+  let etfPane = null;
+  function showEtf(on) {
+    document.body.classList.toggle('tab-etf', on);
+    el.content.style.display = on ? 'none' : '';
+    if (on && !etfPane) {
+      etfPane = document.createElement('section');
+      etfPane.id = 'etfView';
+      etfPane.className = 'content etf-view';
+      etfPane.setAttribute('aria-label', ETF_TITLE);
+      etfPane.innerHTML = `<div class="section-head"><h2 class="section-title">${ETF_TITLE}</h2><p class="section-note">국내 상장 주식형 액티브 ETF · 비밀번호로 열어요</p></div>`
+        + '<iframe src="/etf-tracker/?embed=1&theme=seoks" title="액티브 ETF 트래커" loading="lazy" style="width:100%;border:0;display:block;min-height:640px"></iframe>';
+      el.content.after(etfPane);
+    }
+    if (etfPane) etfPane.style.display = on ? '' : 'none';
+    if (on) document.title = ETF_TITLE;
+  }
+  window.addEventListener('message', (e) => {
+    if (e.origin !== location.origin || !e.data || e.data.type !== 'etf-tracker:height') return;
+    const f = etfPane && etfPane.querySelector('iframe');
+    const h = Number(e.data.height);
+    if (f && h > 0) f.style.height = Math.ceil(h) + 'px';
+  });
+
   function renderTab() {
     const ed = state.edition;
+    showEtf(state.tab === 'etf');
+    if (state.tab === 'etf') return;
     const html = { column: columnPage, hot: hotPage, macro: macroPage, company: companyPage, earnings: earningsPage, social: socialPage, social2: social2Page, picks: picksPage }[state.tab](ed);
     el.content.innerHTML = html;
     fillSeoks(el.content);

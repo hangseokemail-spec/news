@@ -617,3 +617,8 @@ ol.claims ul { margin-top: 4px; }
 .col-sig li { border-left-color: #C8372D; }
 .col-noise { background: var(--soft); }
 .col-noise li { border-left-color: #8A8F98; }
+
+/* 액티브 ETF 탭: 날짜 선택(날짜·지난 신문 단추·달력)을 숨기고 한 단으로 (2026-11-25) */
+body.tab-etf #dateLabel, body.tab-etf #calBtn, body.tab-etf .calendar-panel, body.tab-etf #calScrim { display: none !important; }
+body.tab-etf .layout { grid-template-columns: minmax(0, 1fr) !important; }
+.etf-view iframe { background: transparent; }
