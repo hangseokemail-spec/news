@@ -622,3 +622,15 @@ ol.claims ul { margin-top: 4px; }
 body.tab-etf #dateLabel, body.tab-etf #calBtn, body.tab-etf .calendar-panel, body.tab-etf #calScrim { display: none !important; }
 body.tab-etf .layout { grid-template-columns: minmax(0, 1fr) !important; }
 .etf-view iframe { background: transparent; }
+
+/* 문단 모양 (선생님 지시 2026-11-25 10:05): 글 문단은 양쪽 정렬, 한국어 낱말은 줄 끝에서 자르지 않고 통째로 다음 줄로.
+   제목·숫자 칸·표·단추는 그대로(왼쪽·가운데 정렬 유지). 긴 영어 주소만 넘칠 때 끊는다. */
+#content p, #content li, .detail-body p, .detail-body li, .card-text, .d-article p {
+  text-align: justify;
+  text-justify: inter-word;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  line-break: strict;
+  hyphens: none;
+}
+#content table p, #content table li, .detail-body table p, .detail-body table li, .detail-body th, .detail-body td { text-align: inherit; }
