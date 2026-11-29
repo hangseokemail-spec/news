@@ -228,3 +228,18 @@ h1, h2, h3, h4, h5, .cover-head, .essay-title, .f-title, .s-head, .pull, .keys s
   .tabs-wrap, .slider, .toggles, .past { display: none; }
   body { background: #fff; }
 }
+
+/* 이번 주 한마디·리포트 카드 (2026-12-05 제3호부터, 선생님 지시 11/29) */
+.oneline { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--red); padding: 14px 16px; margin: 0 0 18px; }
+.oneline b { display: block; font: 700 12px var(--font-body); letter-spacing: .1em; color: var(--red); margin-bottom: 6px; }
+.oneline p { margin: 0; font-size: 18px; line-height: 1.6; font-weight: 600; text-align: left; word-break: keep-all; text-wrap: pretty; }
+.rcards { display: grid; gap: 12px; grid-template-columns: 1fr; margin: 6px 0 22px; }
+.rcards > h4 { grid-column: 1 / -1; margin: 0; }
+.rcard { background: var(--card); border: 1px solid var(--line); border-top: 3px solid var(--red); padding: 12px 14px; }
+.rcard .r-src { font: 600 12px var(--font-body); color: var(--muted, #777); }
+.rcard h5 { margin: 4px 0 6px; font-size: 16px; text-wrap: balance; word-break: keep-all; }
+.rcard p, .rcard li { font-size: 14.5px; line-height: 1.65; text-align: justify; word-break: keep-all; text-wrap: pretty; }
+.rcard p { margin: 0 0 6px; }
+.rcard ul { margin: 0; padding-left: 18px; }
+.rcard .r-stance { display: inline-block; margin-top: 6px; font: 600 12px var(--font-body); border: 1px solid var(--line); padding: 1px 8px; border-radius: 999px; }
+@media (min-width: 760px) { .rcards { grid-template-columns: repeat(2, 1fr); } }

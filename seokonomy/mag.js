@@ -1,9 +1,10 @@
 /* SEOKONOMY — 주간 시장 경제지 화면 (2026-11-21 제1호부터).
-   탭: 시장 읽기(총평) · 주간 TOP(막대로 5~10개) · 매크로·일정 · 매수 관심 · 매도 검토 · 인뎁스
+   탭(2026-12-05 제3호부터, 선생님 지시 11/29): 시장 읽기(이번 주 한마디 + 총평) · 리포트 인뎁스(한 주 동안 받은 리포트 정리·융합) · 매크로·일정 · 매수 관심 · 매도 검토
+   (지난 호 — 주간 TOP이 있는 호 — 는 예전 탭 그대로: 시장 읽기 · 주간 TOP · 매크로·일정 · 매수 관심 · 매도 검토 · 인뎁스)
    종목 카드: 기술적 분석 요소를 누르면 자세한 설명, RSI·상대강도는 그래프 밑에 작은 칸으로 함께 그린다. */
 (() => {
   'use strict';
-  const TABS = [
+  const TABS_OLD = [
     { id: 'reading', label: '시장 읽기' },
     { id: 'top', label: '주간 TOP' },
     { id: 'macro', label: '매크로·일정' },
@@ -11,6 +12,15 @@
     { id: 'sell', label: '매도 검토' },
     { id: 'indepth', label: '인뎁스' }
   ];
+  const TABS_NEW = [
+    { id: 'reading', label: '시장 읽기' },
+    { id: 'indepth', label: '리포트 인뎁스' },
+    { id: 'macro', label: '매크로·일정' },
+    { id: 'buy', label: '매수 관심' },
+    { id: 'sell', label: '매도 검토' }
+  ];
+  let TABS = TABS_NEW;
+  const tabsFor = (m) => ((m && (m.top || []).length) ? TABS_OLD : TABS_NEW);   // 주간 TOP이 있는 지난 호는 예전 탭
   const TOPN_STORE = 'seokonomy.topN';
   const $ = (s, r = document) => r.querySelector(s);
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]))
@@ -41,11 +51,12 @@
       if (!state.index) state.index = await getJSON('data/index.json');
     } catch (e) { el.content.innerHTML = '<p class="empty">아직 발행된 호가 없습니다.</p>'; return; }
     const date = p.date || state.index.latest;
-    state.tab = TABS.some((t) => t.id === p.tab) ? p.tab : 'reading';
     if (date !== state.date || !state.mag) {
       try { state.mag = await getJSON(`data/${date}.json`); state.date = date; state.open = {}; }
       catch (e) { el.content.innerHTML = '<p class="empty">이 호를 불러오지 못했습니다.</p>'; return; }
     }
+    TABS = tabsFor(state.mag);
+    state.tab = TABS.some((t) => t.id === p.tab) ? p.tab : 'reading';
     render();
   }
 
@@ -92,6 +103,7 @@
         <h2 class="cover-head">${esc(cv.headline || rd.title)}</h2>
         ${cv.dek ? `<p class="dek">${esc(cv.dek)}</p>` : ''}
       </header>
+      ${rd.oneline ? `<section class="oneline"><b>이번 주 한마디</b><p>${esc(rd.oneline)}</p></section>` : ''}
       ${(rd.glance || []).length ? `<div class="glance">${rd.glance.map((g) => `<div><b>${esc(g.label)}</b><p>${esc(g.text)}</p></div>`).join('')}</div>` : ''}
       <article class="essay">
         <h3 class="essay-title">${esc(rd.title || '')}</h3>
@@ -383,11 +395,19 @@
   function indepthPage(m) {
     const d = m.indepth || {};
     if (!d.title) return '<p class="empty">이번 호 인뎁스가 없습니다.</p>';
+    const rs = d.reports || [];
+    const cards = rs.length ? `<section class="rcards"><h4>${esc(d.reports_title || `이번 주에 읽은 리포트 ${rs.length}편`)}</h4>${rs.map((r) => `
+        <div class="rcard"><span class="r-src">${esc([r.publisher, r.date].filter(Boolean).join(' · '))}</span>
+          <h5>${esc(r.title)}</h5>
+          ${r.thesis ? `<p class="r-thesis">${esc(r.thesis)}</p>` : ''}
+          ${(r.points || []).length ? `<ul>${r.points.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+          ${r.stance ? `<span class="r-stance">${esc(r.stance)}</span>` : ''}</div>`).join('')}</section>` : '';
     return `<article class="feature">
-      <span class="kicker">인뎁스 · ${esc(d.kicker || '')}</span>
+      <span class="kicker">${rs.length ? '리포트 인뎁스' : '인뎁스'} · ${esc(d.kicker || '')}</span>
       <h2 class="f-title">${esc(d.title)}</h2>
       ${d.standfirst ? `<p class="standfirst">${esc(d.standfirst)}</p>` : ''}
       <p class="byline">읽는 데 약 ${Math.max(3, Math.round((d.sections || []).reduce((a, s) => a + (s.paras || []).join('').length, 0) / 600))}분 · 문단의 작은 번호를 누르면 근거로 갑니다</p>
+      ${cards}
       ${(d.sections || []).map((s, si) => `${s.heading ? `<h4>${esc(s.heading)}</h4>` : ''}${(s.paras || []).map((p) => `<p>${withRefs(p, d.refs)}</p>`).join('')}${si === 0 && (d.numbers || []).length ? numBox(d) : ''}`).join('')}
       ${d.takeaway ? `<blockquote class="pull">${esc(d.takeaway)}</blockquote>` : ''}
       ${refList(d.refs, '근거와 더 읽을거리')}
@@ -398,7 +418,7 @@
   }
 
   function footer(m) {
-    return `<p><b>SEOKONOMY 세코노미</b> 제${esc(m.issue)}호 · ${esc(m.date)} 발행 · 매주 토요일 아침 8시</p>
+    return `<p><b>SEOKONOMY 세코노미</b> 제${esc(m.issue)}호 · ${esc(m.date)} 발행 · 매주 토요일 아침 7시 30분</p>
       <p>모든 내용은 공개 자료와 선생님이 모은 자료를 정리한 것이며 투자 권유가 아닙니다. 판단과 책임은 읽는 분께 있습니다.</p>
       <p><a href="../">Seok's Paper(아침 신문)로 가기</a></p>`;
   }
