@@ -5,7 +5,7 @@
   const TABS = [
     { id: 'column', label: '총평' },
     { id: 'hot', label: '핫이슈' },
-    { id: 'etf', label: '액티브 ETF' },   // 액티브 ETF 트래커를 iframe으로 끼워 넣음(선생님 지시 2026-11-25 — etf-tracker 저장소 CLAUDE.md 9절)
+    // 액티브 ETF 탭은 2026-11-29 선생님 지시로 뺐다("석스 페이퍼에 액티브 etf 탭 빼주고")
     { id: 'macro', label: '매크로' },
     { id: 'company', label: '개별 기업' },
     { id: 'earnings', label: '실적 분석' },
@@ -97,7 +97,7 @@
       return;
     }
     const ed = state.edition;
-    const avail = TABS.filter((t) => (t.id !== 'earnings' || ed.earnings) && (t.id !== 'column' || ed.column));
+    const avail = TABS.filter((t) => (t.id !== 'earnings' || ed.earnings) && (t.id !== 'column' || ed.column) && (t.id !== 'picks' || (ed.picks || []).length));   // 리포트 탭은 실린 리포트가 있는 지난 호에만(12/1 호부터 리포트는 주간지 인뎁스로 — 선생님 지시 2026-11-29)
     state.tab = avail.some((t) => t.id === h.tab) ? h.tab : avail[0].id;   // 총평이 있으면 총평부터
     state.item = h.item;
     if (!state.calMonth || !sameMonth(state.calMonth, date)) state.calMonth = date.slice(0, 7);
