@@ -862,12 +862,18 @@
     ixic: { name: '나스닥 종합', unit: '', nd: 2 },
     ndx: { name: '나스닥 100', unit: '', nd: 2 },
     dji: { name: '다우존스', unit: '', nd: 2 },
-    kospi: { name: '코스피', unit: '', nd: 2 }
+    kospi: { name: '코스피', unit: '', nd: 2 },
+    /* 원/달러·WTI·금·비트코인(O-paper-지표차트, 선생님 지시 2026-11-29 11:29 "확인하고 붙여. 앞으로도 계속") — 현황판 데이터베이스(seoks scripts/macro_db.py, 야후 일봉)에서,
+       없거나 못 읽으면 그 호의 ed.macro.mini(6개월)로. mini: 그 호 mini 칸의 label */
+    usdkrw: { name: '원/달러 환율', unit: '원', nd: 1, mini: '원/달러', src: '야후 일봉' },
+    wti: { name: 'WTI 유가', pre: '$', unit: '', nd: 2, mini: 'WTI', src: '야후 일봉', note: '뉴욕 WTI 원유 선물 근월물, 배럴당' },
+    gold: { name: '금', pre: '$', unit: '', nd: 1, mini: '금', src: '야후 일봉', note: '뉴욕 금 선물 근월물, 온스당' },
+    btc: { name: '비트코인', pre: '$', unit: '', nd: 0, mini: '비트코인', src: '야후 일봉', note: '주말에도 거래되어 날짜가 매일 있음' }
   };
-  const IND_KEY = { '미 10년물': 'us10y', '달러인덱스': 'dxy', 'S&P 500': 'spx', '나스닥': 'ixic', '다우': 'dji', 'VIX': 'vix', '코스피': 'kospi', '하이일드 스프레드': 'tc_hy' };
-  const SYM_KEY = { '^TNX': 'us10y', 'DX-Y.NYB': 'dxy', '^GSPC': 'spx', '^IXIC': 'ixic', '^NDX': 'ndx', '^DJI': 'dji', '^VIX': 'vix', '^KS11': 'kospi' };
+  const IND_KEY = { '미 10년물': 'us10y', '달러인덱스': 'dxy', 'S&P 500': 'spx', '나스닥': 'ixic', '다우': 'dji', 'VIX': 'vix', '코스피': 'kospi', '하이일드 스프레드': 'tc_hy', '원/달러': 'usdkrw', 'WTI': 'wti', '금': 'gold', '비트코인': 'btc' };
+  const SYM_KEY = { '^TNX': 'us10y', 'DX-Y.NYB': 'dxy', '^GSPC': 'spx', '^IXIC': 'ixic', '^NDX': 'ndx', '^DJI': 'dji', '^VIX': 'vix', '^KS11': 'kospi', 'KRW=X': 'usdkrw', 'CL=F': 'wti', 'GC=F': 'gold', 'BTC-USD': 'btc' };
   const CAT_KEY = [[['신용', '하이일드', '회사채', '스프레드'], ['tc_hy', 'lq_nfci']], [['유동성'], ['lq_nl_level', 'tc_hy']], [['연준', '통화정책', '기준금리'], ['lq_effr_level', 'us10y']],
-    [['금리', '채권', '국채'], ['us10y']], [['달러', '환율'], ['dxy']], [['변동성', '심리', '공포'], ['vix', 'tc_fg']], [['한국', '코스피'], ['kospi']], [['증시', '지수'], ['spx', 'ixic']]];
+    [['금리', '채권', '국채'], ['us10y']], [['달러', '환율'], ['dxy', 'usdkrw']], [['유가', '원유'], ['wti']], [['코인', '비트코인', '암호화폐'], ['btc']], [['변동성', '심리', '공포'], ['vix', 'tc_fg']], [['한국', '코스피'], ['kospi']], [['증시', '지수'], ['spx', 'ixic']]];
   const IND_TIP = '<p class="small muted ind-chart-tip">‘차트 ›’가 붙은 지표를 누르면 증시현황판 데이터베이스로 최근 흐름 차트가 열립니다(현황판과 출처가 다른 칸은 숫자가 조금 다를 수 있음).</p>';
   const SC_RANGES = [['1개월', 31], ['3개월', 92], ['6개월', 183], ['1년', 366], ['3년', 1100], ['5년', 1830], ['전체', 99999]];
   const seoksPts = {}, seoksWait = {};
@@ -888,17 +894,25 @@
       const m = SEOKS[key], sc = m.scale || 1;
       seoksWait[key] = getJson(`../seoks/data/db/${m.db || key}.json`)
         .then((j) => { const vs = m.field ? (j.x || {})[m.field] : j.v; return (j.d || []).map((t, i) => [t, vs ? vs[i] : null]); })
-        .catch(() => {   // 데이터베이스를 못 읽으면 예전 묶음
+        .catch((e) => {   // 데이터베이스를 못 읽으면 예전 묶음(원/달러·WTI·금·비트코인은 예전 묶음에 없어 그 호 mini로 — 아래)
+          if (m.mini) throw e;
           seoksOld = seoksOld || getJson('../seoks/data/series.json');
           return seoksOld.then((o) => (o.dates || []).map((t, i) => [t, ((o.cols || {})[key] || [])[i]]));
         })
         .then((rows) => (seoksPts[key] = rows.filter(([, v]) => typeof v === 'number').map(([t, v]) => [t, v * sc])))
-        .catch((e) => { delete seoksWait[key]; throw e; });
+        .catch((e) => { delete seoksWait[key]; if (miniPts(key).length) return []; throw e; });
     }
     return seoksWait[key];
   }
-  const seoksPoints = (key, until) => (seoksPts[key] || []).filter(([t]) => t < until);
-  const scVal = (key, v) => { const m = SEOKS[key]; return `${Number(v).toLocaleString('ko-KR', { minimumFractionDigits: m.nd, maximumFractionDigits: m.nd })}${m.unit}`; };
+  const miniPts = (key) => {   // 그 호 ed.macro.mini 중 같은 label의 6개월 일봉
+    const lb = (SEOKS[key] || {}).mini, c = lb && (((state.edition || {}).macro || {}).mini || []).find((x) => x.label === lb);
+    return c ? (c.points || []).filter((p) => typeof p[1] === 'number') : [];
+  };
+  const seoksPoints = (key, until) => {   // 데이터베이스 값 + (데이터베이스 마지막 날 뒤로) 그 호 mini 값
+    const pts = (seoksPts[key] || []).filter(([t]) => t < until), last = pts.length ? pts[pts.length - 1][0] : '';
+    return pts.concat(miniPts(key).filter(([t]) => t > last && t < until));
+  };
+  const scVal = (key, v) => { const m = SEOKS[key]; return `${m.pre || ''}${Number(v).toLocaleString('ko-KR', { minimumFractionDigits: m.nd, maximumFractionDigits: m.nd })}${m.unit}`; };
   const scChg = (key, a, b) => {
     const m = SEOKS[key];
     if (m.pp) { const d = a - b; const nd = m.unit === '%' ? 2 : m.nd; return `${d >= 0 ? '+' : ''}${d.toFixed(nd)}${m.unit === '%' ? '%p' : ''}`; }
@@ -915,7 +929,7 @@
     const key = box.dataset.scKey, days = Number(box.dataset.scDays), until = box.dataset.scUntil;
     const all = seoksPoints(key, until);
     const now = box.querySelector('.sc-now'), svgBox = box.querySelector('.sc-svg');
-    if (!all.length) { now.textContent = '현황판에 자료가 없음'; svgBox.innerHTML = ''; return; }
+    if (!all.length) { now.textContent = SEOKS[key].src ? '차트 자료가 없음' : '현황판에 자료가 없음'; svgBox.innerHTML = ''; return; }
     const lastT = all[all.length - 1][0];
     const cut = new Date(new Date(lastT + 'T00:00:00Z').getTime() - days * 864e5).toISOString().slice(0, 10);
     const pts = all.filter(([t]) => t >= cut);
@@ -923,7 +937,7 @@
     const vals = pts.map((p) => p[1]), first = vals[0], last = vals[vals.length - 1];
     const hi = Math.max(...vals), lo = Math.min(...vals), hiI = vals.indexOf(hi), loI = vals.indexOf(lo);
     const chg = scChg(key, last, first);
-    now.innerHTML = `<b>${esc(scVal(key, last))}</b> <span class="muted">${esc(lastT.slice(2).replace(/-/g, '.'))} 현황판 기준</span> · 기간 변화 <b class="${changeClass(chg)}">${esc(chg)}</b>`;
+    now.innerHTML = `<b>${esc(scVal(key, last))}</b> <span class="muted">${esc(lastT.slice(2).replace(/-/g, '.'))} ${esc(SEOKS[key].src || '현황판')} 기준</span> · 기간 변화 <b class="${changeClass(chg)}">${esc(chg)}</b>`;
     const W = Math.round(Math.max(320, Math.min(1100, svgBox.clientWidth || box.clientWidth || 560))), H = Math.round(Math.max(170, Math.min(230, W * 0.34))), L = 6, R = 58, T = 16, B = 22;   // 화면 너비에 맞춰 글자가 작아지지 않게
     const span = (hi - lo) || Math.abs(hi) || 1, ymax = hi + span * 0.14, ymin = lo - span * 0.22;   // 아래에 '저' 글자 자리
     const x = (i) => L + i * (W - L - R) / (pts.length - 1);
