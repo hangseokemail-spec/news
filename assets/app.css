@@ -634,3 +634,10 @@ body.tab-etf .layout { grid-template-columns: minmax(0, 1fr) !important; }
   hyphens: none;
 }
 #content table p, #content table li, .detail-body table p, .detail-body table li, .detail-body th, .detail-body td { text-align: inherit; }
+
+/* 매크로 작은 차트 넷 — 원/달러·WTI·금·비트코인 (2026-12-01 호부터) */
+.mini-charts { display: grid; gap: 10px; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 4px 0 18px; }
+.mini-box { border: 1px solid var(--line, #ddd); border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 2px; background: var(--card, #fff); }
+.mini-box .value { font-size: 18px; }
+.mini-box svg .upl { color: #c0392b; } .mini-box svg .dnl { color: #1f5fbf; }
+@media (min-width: 900px) { .mini-charts { grid-template-columns: repeat(4, minmax(0, 1fr)); } }

@@ -11,8 +11,10 @@
     { id: 'earnings', label: '실적 분석' },
     { id: 'social', label: 'SNS1' },
     { id: 'social2', label: 'SNS2' },
+    { id: 'senti', label: '센티먼트' },   // 12/1 호부터 SNS1·SNS2를 합친 탭(선생님 지시 2026-11-29)
     { id: 'picks', label: '리포트' }
   ];
+  const NEW_LAYOUT = (ed) => String((ed || {}).date || '') >= '2026-12-01';   // 12/1 호부터: 센티먼트 탭 하나, 함께 읽기 없음, 매크로 작은 차트(선생님 지시 2026-11-29)
   const CONF = { confirmed: '확인됨', partial: '일부 확인', rumor: '가설·소문' };
   const DOW = ['일', '월', '화', '수', '목', '금', '토'];
 
@@ -97,7 +99,8 @@
       return;
     }
     const ed = state.edition;
-    const avail = TABS.filter((t) => (t.id !== 'earnings' || ed.earnings) && (t.id !== 'column' || ed.column) && (t.id !== 'picks' || (ed.picks || []).length));   // 리포트 탭은 실린 리포트가 있는 지난 호에만(12/1 호부터 리포트는 주간지 인뎁스로 — 선생님 지시 2026-11-29)
+    const avail = TABS.filter((t) => (t.id !== 'earnings' || ed.earnings) && (t.id !== 'column' || ed.column) && (t.id !== 'picks' || (ed.picks || []).length)
+      && (NEW_LAYOUT(ed) ? !['social', 'social2'].includes(t.id) : t.id !== 'senti'));   // 리포트 탭은 실린 리포트가 있는 지난 호에만(12/1 호부터 리포트는 주간지 인뎁스로 — 선생님 지시 2026-11-29)
     state.tab = avail.some((t) => t.id === h.tab) ? h.tab : avail[0].id;   // 총평이 있으면 총평부터
     state.item = h.item;
     if (!state.calMonth || !sameMonth(state.calMonth, date)) state.calMonth = date.slice(0, 7);
@@ -264,7 +267,7 @@
     const ed = state.edition;
     showEtf(state.tab === 'etf');
     if (state.tab === 'etf') return;
-    const html = { column: columnPage, hot: hotPage, macro: macroPage, company: companyPage, earnings: earningsPage, social: socialPage, social2: social2Page, picks: picksPage }[state.tab](ed);
+    const html = { column: columnPage, hot: hotPage, macro: macroPage, company: companyPage, earnings: earningsPage, social: socialPage, social2: social2Page, senti: sentiPage, picks: picksPage }[state.tab](ed);
     el.content.innerHTML = html;
     fillSeoks(el.content);
   }
@@ -369,6 +372,22 @@
   const fmtRev = (v) => (Math.abs(v) >= 100 ? `${(v / 100).toLocaleString('ko-KR', { maximumFractionDigits: v >= 10000 ? 0 : 1 })}억$` : `${v.toLocaleString('ko-KR')}백만$`);
   const fmtEps = (v) => `${v.toFixed(2)}$`;
 
+  /* 원/달러·WTI·금·비트코인 6개월 흐름(선생님 지시 2026-11-29 — 야후 일봉, build_edition이 ed.macro.mini로) */
+  function miniCharts(list) {
+    if (!(list || []).length) return '';
+    const W = 300, H = 96, P = 4;
+    const box = (c) => {
+      const v = c.points.map((p) => p[1]); const lo = Math.min(...v), hi = Math.max(...v), rg = hi - lo || 1;
+      const X = (i) => P + (i * (W - 2 * P)) / (v.length - 1), Y = (x) => H - P - ((x - lo) * (H - 2 * P)) / rg;
+      const d = v.map((x, i) => `${i ? 'L' : 'M'}${X(i).toFixed(1)},${Y(x).toFixed(1)}`).join('');
+      const last = v[v.length - 1], first = v[0], ch = ((last / first - 1) * 100);
+      const f = (x) => (c.unit === '$' ? '$' : '') + x.toLocaleString('ko-KR', { maximumFractionDigits: c.nd, minimumFractionDigits: c.nd }) + (c.unit === '원' ? '원' : '');
+      return `<div class="mini-box"><span class="small muted">${esc(c.label)} · 6개월</span><strong class="value">${esc(f(last))}</strong>
+        <span class="small change ${ch >= 0 ? 'up' : 'down'}">${ch >= 0 ? '+' : ''}${ch.toFixed(1)}% <span class="muted">(${esc(c.points[0][0].slice(5))}부터)</span></span>
+        <svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}" role="img" aria-label="${esc(c.label)} 6개월 흐름, 마지막 ${esc(f(last))}"><path d="${d}" fill="none" stroke="currentColor" stroke-width="1.6" class="${ch >= 0 ? 'upl' : 'dnl'}"/></svg></div>`;
+    };
+    return `<section class="mini-charts" aria-label="환율·원자재·코인 흐름">${list.map(box).join('')}</section>`;
+  }
   function macroPage(ed) {
     const m = ed.macro;
     return `
@@ -383,6 +402,7 @@
       }).join('')}
       </section>
       <div class="ind-chart" id="indChart">${state.indKey ? seoksBox(state.indKey, ed) : IND_TIP}</div>
+      ${miniCharts(m.mini)}
       <div class="cards">${m.items.map((x, i) => `
         <button type="button" class="card no-rank" data-open="${esc(x.id)}">
           <span class="card-body">
@@ -543,6 +563,9 @@
   }
 
   /* SNS2: 유튜브·블로그 (그리고 GPT·Gemini 조사원이 찾은 SNS 이야기) */
+  function sentiPage(ed) {   // 센티먼트 = 예전 SNS1(논쟁·화제) + SNS2(선생님이 고른 글·블로그·외부) 한 탭
+    return socialPage(ed) + social2Page(ed);
+  }
   function social2Page(ed) {
     const s = ed.social || {};
     const blog = s.blogs || [];
@@ -1019,7 +1042,7 @@
       const FK = { impact: '증시 영향', reach: '조회수', credibility: '신뢰도', coherence: '설명력', breadth: '확산', us: '미국 주식 관련성', novelty: '새로움', confidence: '확인 정도' };
       blocks.push(`<section class="d-block owner-only"><h3>선정 점수 ${esc(it.score)} <span class="small muted">(전체판에만 보임)</span></h3><div class="factor-list">${Object.keys(FK).filter((k) => k in it.factors).map((k) => `<div class="factor"><span>${FK[k]}</span><span class="bar"><i style="width:${Math.round(it.factors[k] * 100)}%"></i></span><span class="num">${Math.round(it.factors[k] * 100)}</span></div>`).join('')}</div></section>`);
     }
-    if (d.related) blocks.push(`<section class="d-block"><h3>함께 읽기</h3>${d.related.map(relatedRow).join('')}</section>`);
+    if (d.related && !NEW_LAYOUT(state.edition)) blocks.push(`<section class="d-block"><h3>함께 읽기</h3>${d.related.map(relatedRow).join('')}</section>`);
 
     el.detailBody.innerHTML = `
       <div style="display:flex;flex-direction:column;gap:10px">
