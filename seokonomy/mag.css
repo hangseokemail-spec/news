@@ -243,3 +243,12 @@ h1, h2, h3, h4, h5, .cover-head, .essay-title, .f-title, .s-head, .pull, .keys s
 .rcard ul { margin: 0; padding-left: 18px; }
 .rcard .r-stance { display: inline-block; margin-top: 6px; font: 600 12px var(--font-body); border: 1px solid var(--line); padding: 1px 8px; border-radius: 999px; }
 @media (min-width: 760px) { .rcards { grid-template-columns: repeat(2, 1fr); } }
+
+/* 리포트 그림 다시 그리기 (12/5부터) */
+.rchart { margin: 18px 0; background: var(--card); border: 1px solid var(--line); padding: 12px 14px; }
+.rchart figcaption { font-size: 14.5px; margin-bottom: 6px; line-height: 1.5; }
+.rchart svg { width: 100%; height: auto; display: block; }
+.rchart .ax { stroke: var(--line); } .rchart .pos { fill: var(--red); opacity: .85; } .rchart .neg { fill: #1f5fbf; opacity: .85; }
+.rchart .ln { fill: none; stroke: var(--red); stroke-width: 2; } .rchart .dot { fill: var(--red); }
+.rchart .vl { font: 600 18px var(--font-body); fill: currentColor; } .rchart .lb { font: 17px var(--font-body); fill: #777; }
+.rchart .src { display: block; font-size: 12px; color: #777; margin-top: 4px; }

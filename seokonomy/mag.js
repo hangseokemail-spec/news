@@ -409,9 +409,31 @@
       <p class="byline">읽는 데 약 ${Math.max(3, Math.round((d.sections || []).reduce((a, s) => a + (s.paras || []).join('').length, 0) / 600))}분 · 문단의 작은 번호를 누르면 근거로 갑니다</p>
       ${cards}
       ${(d.sections || []).map((s, si) => `${s.heading ? `<h4>${esc(s.heading)}</h4>` : ''}${(s.paras || []).map((p) => `<p>${withRefs(p, d.refs)}</p>`).join('')}${si === 0 && (d.numbers || []).length ? numBox(d) : ''}`).join('')}
+      ${(d.charts || []).map(rChart).join('')}
       ${d.takeaway ? `<blockquote class="pull">${esc(d.takeaway)}</blockquote>` : ''}
       ${refList(d.refs, '근거와 더 읽을거리')}
     </article>`;
+  }
+  /* 리포트 그림을 숫자로 다시 그린 것(12/5부터 — 선생님 지시 11/29 "중요한거면 너가 다시 그려주고") */
+  function rChart(c) {
+    const pts = (c.points || []).filter((p) => typeof p.value === 'number');
+    if (pts.length < 2) return '';
+    const W = 640, H = 260, L = 20, R = 20, T = 30, B = 40;
+    const vs = pts.map((p) => p.value), lo = Math.min(0, ...vs), hi = Math.max(0, ...vs), rg = hi - lo || 1;
+    const Y = (v) => T + (H - T - B) * (1 - (v - lo) / rg), step = (W - L - R) / pts.length;
+    const fmt = (v) => `${v.toLocaleString('ko-KR', { maximumFractionDigits: 2 })}${c.unit || ''}`;
+    let g = `<line x1="${L}" x2="${W - R}" y1="${Y(0)}" y2="${Y(0)}" class="ax"/>`;
+    if (c.kind === 'line') {
+      const X = (i) => L + step * (i + 0.5);
+      g += `<path d="${pts.map((p, i) => `${i ? 'L' : 'M'}${X(i).toFixed(1)},${Y(p.value).toFixed(1)}`).join('')}" class="ln"/>`;
+      g += pts.map((p, i) => `<circle cx="${X(i).toFixed(1)}" cy="${Y(p.value).toFixed(1)}" r="3" class="dot"/><text x="${X(i).toFixed(1)}" y="${(Y(p.value) - 7).toFixed(1)}" text-anchor="middle" class="vl">${esc(fmt(p.value))}</text>`).join('');
+    } else {
+      const bw = Math.min(54, step * 0.62);
+      g += pts.map((p, i) => { const x = L + step * i + (step - bw) / 2, y = Math.min(Y(p.value), Y(0)), h = Math.abs(Y(p.value) - Y(0));
+        return `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${Math.max(1, h).toFixed(1)}" class="${p.value < 0 ? 'neg' : 'pos'}"/><text x="${(x + bw / 2).toFixed(1)}" y="${(p.value < 0 ? y + h + 13 : y - 5).toFixed(1)}" text-anchor="middle" class="vl">${esc(fmt(p.value))}</text>`; }).join('');
+    }
+    g += pts.map((p, i) => `<text x="${(L + step * (i + 0.5)).toFixed(1)}" y="${H - 12}" text-anchor="middle" class="lb">${esc(p.label)}</text>`).join('');
+    return `<figure class="rchart"><figcaption><b>${esc(c.title || '')}</b>${c.note ? ` — ${esc(c.note)}` : ''}</figcaption><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(c.title || '')}">${g}</svg>${c.source ? `<span class="src">자료: ${esc(c.source)} · 숫자를 다시 그림</span>` : ''}</figure>`;
   }
   function numBox(d) {
     return `<aside class="numbox"><h5>${esc(d.numbers_title || '숫자로 보기')}</h5><div class="tbox"><table class="tbl"><tbody>${d.numbers.map((n) => `<tr><th scope="row">${esc(n.label)}</th><td class="${chg(n.value)}"><b>${esc(n.value)}</b></td><td class="read">${withRefs(n.note || '', d.refs)}</td></tr>`).join('')}</tbody></table></div></aside>`;
