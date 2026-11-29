@@ -14,7 +14,7 @@
     { id: 'senti', label: '센티먼트' },   // 12/1 호부터 SNS1·SNS2를 합친 탭(선생님 지시 2026-11-29)
     { id: 'picks', label: '리포트' }
   ];
-  const NEW_LAYOUT = (ed) => String((ed || {}).date || '') >= '2026-12-01';   // 12/1 호부터: 센티먼트 탭 하나, 함께 읽기 없음, 매크로 작은 차트(선생님 지시 2026-11-29)
+  const NEW_LAYOUT = (ed) => String((ed || {}).date || '') >= '2026-11-28';   // 11/28 제11호(최근호)부터: 리포트 탭 없음, 센티먼트 탭 하나, 함께 읽기 없음, 매크로 작은 차트(선생님 지시 2026-11-29 10:27 "석스 페이퍼 지금 변경해줘. 최근호만")
   const CONF = { confirmed: '확인됨', partial: '일부 확인', rumor: '가설·소문' };
   const DOW = ['일', '월', '화', '수', '목', '금', '토'];
 
@@ -99,7 +99,7 @@
       return;
     }
     const ed = state.edition;
-    const avail = TABS.filter((t) => (t.id !== 'earnings' || ed.earnings) && (t.id !== 'column' || ed.column) && (t.id !== 'picks' || (ed.picks || []).length)
+    const avail = TABS.filter((t) => (t.id !== 'earnings' || ed.earnings) && (t.id !== 'column' || ed.column) && (t.id !== 'picks' || (!NEW_LAYOUT(ed) && (ed.picks || []).length))
       && (NEW_LAYOUT(ed) ? !['social', 'social2'].includes(t.id) : t.id !== 'senti'));   // 리포트 탭은 실린 리포트가 있는 지난 호에만(12/1 호부터 리포트는 주간지 인뎁스로 — 선생님 지시 2026-11-29)
     state.tab = avail.some((t) => t.id === h.tab) ? h.tab : avail[0].id;   // 총평이 있으면 총평부터
     state.item = h.item;
