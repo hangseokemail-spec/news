@@ -95,7 +95,7 @@
     let first = true;
     const secs = (rd.sections || []).map((s) => `
       ${s.heading ? `<h4>${esc(s.heading)}</h4>` : ''}
-      ${(s.paras || []).map((p, i) => { const c = first ? ' class="drop"' : ''; first = false; return `<p${c}>${withRefs(p, rd.refs)}</p>${s.pull && i === Math.min(1, s.paras.length - 1) ? `<blockquote class="pull">${esc(s.pull)}</blockquote>` : ''}`; }).join('')}`).join('');
+      ${(s.paras || []).map((p, i) => { const c = first ? ' class="drop"' : ''; first = false; return `<p${c}>${tagFR(withRefs(p, rd.refs))}</p>${s.pull && i === Math.min(1, s.paras.length - 1) ? `<blockquote class="pull">${esc(s.pull)}</blockquote>` : ''}`; }).join('')}`).join('');
     const chars = (rd.sections || []).reduce((a, s) => a + (s.paras || []).join('').length, 0);
     return `
       <header class="cover">
@@ -104,6 +104,7 @@
         ${cv.dek ? `<p class="dek">${esc(cv.dek)}</p>` : ''}
       </header>
       ${rd.oneline ? `<section class="oneline"><b>이번 주 한마디</b><p>${esc(rd.oneline)}</p></section>` : ''}
+      ${storyMap(rd.story)}
       ${(rd.glance || []).length ? `<div class="glance">${rd.glance.map((g) => `<div><b>${esc(g.label)}</b><p>${esc(g.text)}</p></div>`).join('')}</div>` : ''}
       <article class="essay">
         <h3 class="essay-title">${esc(rd.title || '')}</h3>
@@ -111,8 +112,39 @@
         <p class="byline">읽는 데 약 ${Math.max(3, Math.round(chars / 600))}분 · 문단의 작은 번호를 누르면 근거로 갑니다</p>
         ${secs}
         ${(rd.next_watch || []).length ? `<div class="panel"><b>다음 주, 판단을 바꿀 것</b><ul>${rd.next_watch.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
+        ${weaveBlocks(rd)}
         ${refList(rd.refs)}
       </article>`;
+  }
+
+  /* 엮어보기·해석층 (O-paper-해석층·엮어보기, 2026-12-02 — 12/5 제3호부터): 이야기 지도·산업 깊이·시장은 믿었나·반대편·내 논리 점검·보는 눈·후보 섹터 3 */
+  function tagFR(html) { return html.replace(/^\s*\[(사실|해석)\]\s*/, (a, t) => `<span class="fr fr-${t === '사실' ? 'f' : 'r'}">${t}</span>`); }
+  function storyMap(st) {
+    const th = (st && st.threads) || [];
+    if (!th.length) return '';
+    return `<section class="story"><b class="lbl">이 주의 이야기 지도</b><div class="story-grid">${th.map((t) => `
+      <div class="thread"><h4>${esc(t.name || t.id || '')}</h4>${t.path ? `<p class="path">${esc(t.path)}</p>` : ''}
+        <ol>${(t.events || []).map((e) => `<li>${esc(e)}</li>`).join('')}</ol></div>`).join('')}</div></section>`;
+  }
+  function weaveBlocks(rd) {
+    const out = [];
+    const ind = rd.industry || {};
+    if (ind.focus) out.push(`<div class="panel weave"><b class="lbl">산업 깊이 점검 · ${esc(ind.focus)}</b>${(ind.items || []).length ? `<dl class="wv-dl">${ind.items.map((x) => `<dt>${esc(x.label)}</dt><dd>${esc(x.text)}</dd>`).join('')}</dl>` : ''}${ind.axes ? `<p>${esc(ind.axes)}</p>` : ''}</div>`);
+    if (rd.belief) out.push(`<div class="panel weave"><b class="lbl">시장은 믿었나</b><p>${esc(rd.belief)}</p></div>`);
+    const cn = rd.counter || {};
+    if (cn.claim) out.push(`<div class="panel weave counter"><b class="lbl">반대편의 가장 강한 해석</b><p>${esc(cn.claim)}</p>${(cn.need || []).length ? `<p class="small"><b>이 해석이 맞으려면 보여야 할 것</b></p><ul>${cn.need.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}</div>`);
+    const sc = rd.selfcheck || {};
+    if ((sc.axes || []).length) out.push(`<div class="panel weave"><b class="lbl">내 논리 점검</b><ul class="wv-axes">${sc.axes.map((a) => `<li><span class="ax">${esc(a.axis)}</span><span class="vd vd-${a.verdict === '강해짐' ? 'up' : a.verdict === '약해짐' ? 'dn' : 'eq'}">${esc(a.verdict)}</span><span>${esc(a.why || '')}${a.distance ? ` <em class="small">깨짐까지: ${esc(a.distance)}</em>` : ''}</span></li>`).join('')}</ul>${sc.last_week ? `<p class="small">지난주 채점 — ${esc(sc.last_week)}</p>` : ''}</div>`);
+    const ln = rd.lens || {};
+    if (ln.name) out.push(`<div class="panel weave lens"><b class="lbl">이번 주의 보는 눈 · ${esc(ln.name)}</b><p>${esc(ln.text || '')}</p></div>`);
+    const ss = rd.sectors || [];
+    if (ss.length) out.push(`<section class="sectors"><b class="lbl">후보 섹터 셋 — 왜 관심받나, 무엇이 깨면 끝나나</b><div class="sec-grid">${ss.map((x) => `
+      <div class="panel sector"><h4>${esc(x.name)}</h4>
+        ${x.why ? `<p><b>왜 관심받나</b> ${esc(x.why)}</p>` : ''}${x.story ? `<p><b>이야기 뼈대</b> ${esc(x.story)}</p>` : ''}${x.breaks ? `<p><b>깨지는 조건</b> ${esc(x.breaks)}</p>` : ''}
+        ${(x.leaders || []).length ? `<p><b>대장주</b></p><ul>${x.leaders.map((l) => `<li><span class="tk">${esc(l.ticker || '')}</span> ${esc(l.why || '')}</li>`).join('')}</ul>` : ''}
+        ${(x.track || []).length ? `<p><b>추적 숫자</b> ${x.track.map(esc).join(' · ')}</p>` : ''}</div>`).join('')}</div>
+      <p class="small muted">대장주 소개는 이야기를 이해하기 위한 것이며 매수 권유가 아닙니다. 비중·시점은 Seok's Bridge에서.</p></section>`);
+    return out.join('');
   }
 
   /* ---------- 02 주간 TOP ---------- */
