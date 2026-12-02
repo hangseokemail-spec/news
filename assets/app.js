@@ -296,7 +296,7 @@
       <section class="panel col-acts"><h3>오늘 투자자가 점검할 것</h3>
         <ol>${c.actions.map((a) => `<li>${a.if ? `<span class="col-if">${esc(a.if)}</span>` : ''}<span>${esc(a.then)}</span></li>`).join('')}</ol>
         <p class="small muted" style="margin:6px 0 0">편집장의 판단을 정리한 것이며 매매를 권하는 글이 아닙니다. 결정은 각자의 상황에 맞게.</p></section>` : '';
-    return `
+    return `${frontBlock(ed.front)}
       <article class="column">
         <header class="col-head">
           <span class="kicker">편집장 총평${c.board ? ` · 참고: Seoks 현황판 ${esc(c.board)}` : ''}</span>
@@ -313,6 +313,30 @@
         <div class="panel col-body">${secs}</div>
         ${acts}
       </article>`;
+  }
+
+  // 1면 해석 (O-paper-해석층, 2026-12-02 선생님 "일간지, 주간지에 해석이 빠지면 안되는데") — 규정·근거·세 축·내일 갈림길
+  function frontBlock(f) {
+    if (!f || !f.define) return '';
+    const ev = (f.evidence || []).map((x) => `<li>${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.text)}</a>` : esc(x.text)}</li>`).join('');
+    const ax = (f.axes || []).map((a) => `<li class="fx-axis${a.touch ? ' on' : ''}"><b>${esc(a.label)}</b><span class="fx-touch">${a.touch ? '닿음' : '무관'}</span><span>${esc(a.line)}</span></li>`).join('');
+    const fk = f.fork;
+    return `
+      <section class="panel front-interp" aria-label="1면 해석">
+        <span class="kicker">1면 해석 · 편집장</span>
+        <p class="fx-define">${esc(f.define)}</p>
+        <div class="fx-grid">
+          ${ev ? `<div><h3>근거</h3><ol class="fx-ev">${ev}</ol></div>` : ''}
+          ${ax ? `<div><h3>세 축에 닿는 뜻</h3><ul class="fx-axes">${ax}</ul></div>` : ''}
+        </div>
+        ${fk && fk.text ? `<div class="fx-fork"><h3>내일 갈림길${fk.thread_name ? ` <span class="chip fx-thread">실 · ${esc(fk.thread_name)}</span>` : ''}</h3><p>${esc(fk.text)}</p>${fk.when ? `<span class="small muted">확인: ${esc(fk.when)}${fk.metric ? ` · ${esc(fk.metric)}` : ''}</span>` : ''}</div>` : ''}
+        <p class="small muted" style="margin:8px 0 0">해석은 편집장의 읽기이며 매매를 권하지 않습니다.</p>
+      </section>`;
+  }
+  // 문단 머리 [사실]/[해석] 표시를 작은 꼬리표로
+  function tagPara(p) {
+    const m = /^\s*\[(사실|해석)\]\s*/.exec(p || '');
+    return m ? `<span class="fx-tag fx-${m[1] === '사실' ? 'fact' : 'read'}">${m[1]}</span>${esc(p.slice(m[0].length))}` : esc(p);
   }
 
   function hotPage(ed) {
@@ -1009,7 +1033,8 @@
       it.where ? `<span class="chip">${esc(it.where)}</span>` : '',
       tickers(it.tickers || (it.ticker ? [it.ticker] : [])),
       badge(it.confidence),
-      paidChip(it)
+      paidChip(it),
+      it.thread_name ? `<span class="chip fx-thread">실 · ${esc(it.thread_name)}</span>` : ''
     ].join('');
     const blocks = [];
     if (it.paid && !state.full && it.paid.url) {
@@ -1026,9 +1051,10 @@
     if (d.thesis) blocks.push(`<section class="d-block span-all d-thesis"><h3>이 리포트가 말하고자 하는 것</h3><p>${esc(d.thesis)}</p></section>`);
     if (d.claims && d.claims.length) blocks.push(`<section class="d-block span-all"><h3>주장과 근거</h3><ol class="claims">${d.claims.map((c) => `<li><strong>${esc(c.claim || c)}</strong>${(c.evidence || []).length ? `<ul>${c.evidence.map((e2) => `<li>${esc(e2)}</li>`).join('')}</ul>` : ''}</li>`).join('')}</ol></section>`);
     if (d.verdict) blocks.push(`<section class="d-block span-all d-meaning"><h3>편집장 총평</h3><p>${esc(d.verdict)}</p></section>`);   // 심층 리포트 총평 (2026-11-20)
+    if (it.sowhat) blocks.push(`<section class="d-block span-all d-meaning d-sowhat"><h3>그래서 뭐</h3><p>${esc(it.sowhat)}</p></section>`);   // 핫이슈마다 해석 한 줄 (O-paper-해석층)
     if (d.meaning) blocks.push(`<section class="d-block span-all d-meaning"><h3>편집장이 본 의미</h3><p>${esc(d.meaning)}</p></section>`);
     if (d.summary) blocks.push(`<section class="d-block"><h3>핵심 요약</h3><ul>${d.summary.map((s) => `<li>${esc(s)}</li>`).join('')}</ul></section>`);
-    if (d.article && d.article.length) blocks.push(`<section class="d-block span-all d-article"><h3>기사</h3>${d.article.map((p) => `<p>${esc(p)}</p>`).join('')}</section>`);   // 핵심 요약 아래 기사 본문 (2026-11-18)
+    if (d.article && d.article.length) blocks.push(`<section class="d-block span-all d-article"><h3>기사</h3>${d.article.map((p) => `<p>${tagPara(p)}</p>`).join('')}</section>`);   // 핵심 요약 아래 기사 본문 (2026-11-18)
     (d.charts || []).forEach((c) => blocks.push(`<section class="d-block"><h3>${esc(c.title)}</h3>${miniChart(c)}${c.note ? `<span class="small muted">${esc(c.note)}</span>` : ''}${c.source ? `<span class="small muted">출처: ${esc(c.source)}</span>` : ''}</section>`));
     (d.sections || []).forEach((sec) => blocks.push(`<section class="d-block"><h3>${esc(sec.title)}</h3>${sec.text ? `<p>${esc(sec.text)}</p>` : ''}${(sec.bullets || []).length ? `<ul>${sec.bullets.map((b) => `<li>${esc(b)}</li>`).join('')}</ul>` : ''}</section>`));
     if (d.points && d.points.length) blocks.push(`<section class="d-block"><h3>투자 포인트</h3><ul>${d.points.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></section>`);

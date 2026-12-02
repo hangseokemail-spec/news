@@ -641,3 +641,22 @@ body.tab-etf .layout { grid-template-columns: minmax(0, 1fr) !important; }
 .mini-box .value { font-size: 18px; }
 .mini-box svg .upl { color: #c0392b; } .mini-box svg .dnl { color: #1f5fbf; }
 @media (min-width: 900px) { .mini-charts { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* 1면 해석 (O-paper-해석층, 2026-12-02) */
+.front-interp { margin: 14px 0 6px; border-left: 4px solid var(--accent, #8a6d3b); }
+.front-interp h3 { font-size: 13px; margin: 0 0 6px; color: var(--muted, #666); font-weight: 700; }
+.fx-define { margin: 4px 0 12px; font-family: var(--font-head); font-weight: 800; font-size: clamp(18px, 2.1vw, 23px); line-height: 1.45; text-wrap: pretty; }
+.fx-grid { display: grid; gap: 14px; }
+@media (min-width: 900px) { .fx-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.fx-ev { margin: 0; padding-left: 20px; line-height: 1.55; }
+.fx-ev li + li { margin-top: 4px; }
+.fx-axes { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.fx-axis { display: grid; grid-template-columns: auto auto minmax(0, 1fr); gap: 8px; align-items: baseline; line-height: 1.5; }
+.fx-touch { font-size: 12px; padding: 1px 7px; border-radius: 999px; background: var(--soft); color: var(--muted, #666); }
+.fx-axis.on .fx-touch { background: var(--accent, #8a6d3b); color: #fff; }
+.fx-fork { margin-top: 12px; padding: 10px 12px; border-radius: 6px; background: var(--accent-soft, rgba(138,109,59,.08)); }
+.fx-fork p { margin: 0 0 4px; font-weight: 600; line-height: 1.55; }
+.fx-thread { font-weight: 600; }
+.fx-tag { display: inline-block; font-size: 11px; font-weight: 700; padding: 0 6px; margin-right: 6px; border-radius: 4px; vertical-align: 1px; }
+.fx-fact { background: var(--soft); color: var(--muted, #555); }
+.fx-read { background: var(--accent, #8a6d3b); color: #fff; }
