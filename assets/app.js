@@ -472,7 +472,7 @@
     const up = (e.upcoming || []).map((r) => `<tr><th scope="row" style="width:110px">${esc(r.date)}${r.time ? ` <span class="small muted">${esc(r.time)}</span>` : ''}</th><td style="text-align:left"><strong>${esc(r.name)}</strong> <span class="ticker">${esc(r.ticker)}</span></td><td class="small muted">${esc(r.marketCap || '')}</td><td class="small">${r.epsEst ? `EPS 컨센 ${esc(r.epsEst)}` : ''}</td><td style="text-align:left" class="small">${esc(r.note || '')}</td></tr>`).join('');
     return `
       <section class="panel lead-panel">
-        <div><span class="kicker">S&amp;P 500 실적 · ${esc(e.range || '')}</span><p class="lead-text">${esc(e.lead || '최근 발표한 S&P 500 기업의 실적을 시장 예상치(컨센서스)와 비교했습니다.')}</p></div>
+        <div><span class="kicker">S&amp;P 500 실적 · ${esc(e.range || '')}</span>${e.lead ? `<p class="lead-text">${esc(e.lead)}</p>` : ''}</div>
         <div class="stats">
           <div class="stat"><strong>${esc(st.count ?? (e.reported || []).length)}</strong><span>발표 기업</span></div>
           <div class="stat"><strong>${esc(st.epsBeat ?? '—')}</strong><span>EPS 예상 상회</span></div>
