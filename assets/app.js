@@ -316,7 +316,17 @@
   }
 
   // 1면 해석 (O-paper-해석층, 2026-12-02 선생님 "일간지, 주간지에 해석이 빠지면 안되는데") — 규정·근거·세 축·내일 갈림길
+  // 2026-12-04 선생님 "편집장은 줄 글로 총평 써줘 … 단순 사실 전달이 아닌 평을 남겨줘" — 제목 + 줄글 본문(body). 옛 호(define)는 옛 모양 그대로
   function frontBlock(f) {
+    if (f && Array.isArray(f.body) && f.body.length) {
+      return `
+      <section class="panel front-interp fx-essay" aria-label="편집장 총평">
+        <span class="kicker">편집장 총평</span>
+        ${f.title ? `<h2 class="fx-title">${esc(f.title)}</h2>` : ''}
+        <div class="fx-text">${f.body.map((p) => `<p>${esc(p)}</p>`).join('')}</div>
+        <p class="small muted fx-note">해석은 편집장의 읽기이며 매매를 권하지 않습니다.</p>
+      </section>`;
+    }
     if (!f || !f.define) return '';
     const ev = (f.evidence || []).map((x) => `<li>${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.text)}</a>` : esc(x.text)}</li>`).join('');
     const ax = (f.axes || []).map((a) => `<li class="fx-axis${a.touch ? ' on' : ''}"><b>${esc(a.label)}</b><span class="fx-touch">${a.touch ? '닿음' : '무관'}</span><span>${esc(a.line)}</span></li>`).join('');
