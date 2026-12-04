@@ -317,13 +317,21 @@
 
   // 1면 해석 (O-paper-해석층, 2026-12-02 선생님 "일간지, 주간지에 해석이 빠지면 안되는데") — 규정·근거·세 축·내일 갈림길
   // 2026-12-04 선생님 "편집장은 줄 글로 총평 써줘 … 단순 사실 전달이 아닌 평을 남겨줘" — 제목 + 줄글 본문(body). 옛 호(define)는 옛 모양 그대로
+  // 숫자·단위 덩어리(5.08%, 1,099자, 3,774억 달러)는 줄 끝에서 쪼개지지 않게 한 덩어리로, 괄호 앞에서는 줄을 바꿀 수 있게 (2026-12-04 14:00)
+  function fxNum(raw) {
+    const re = /[+\-−]?\d[\d,.]*[^\s(]*(?:\s(?:달러|원|엔|유로|위안|포인트|배럴|bp)(?=[\s,.)]|$))?/g;
+    const plain = (t) => esc(t).replace(/(\S)\(/g, '$1<wbr>(');
+    let out = '', last = 0, m;
+    while ((m = re.exec(raw))) { out += plain(raw.slice(last, m.index)) + `<span class="fx-num">${esc(m[0])}</span>`; last = m.index + m[0].length; }
+    return out + plain(raw.slice(last));
+  }
   function frontBlock(f) {
     if (f && Array.isArray(f.body) && f.body.length) {
       return `
       <section class="panel front-interp fx-essay" aria-label="편집장 총평">
         <span class="kicker">편집장 총평</span>
         ${f.title ? `<h2 class="fx-title">${esc(f.title)}</h2>` : ''}
-        <div class="fx-text">${f.body.map((p) => `<p>${esc(p)}</p>`).join('')}</div>
+        <div class="fx-text">${f.body.map((p) => `<p>${fxNum(p)}</p>`).join('')}</div>
         <p class="small muted fx-note">해석은 편집장의 읽기이며 매매를 권하지 않습니다.</p>
       </section>`;
     }

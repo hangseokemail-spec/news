@@ -648,13 +648,15 @@ body.tab-etf .layout { grid-template-columns: minmax(0, 1fr) !important; }
 .fx-define { margin: 4px 0 12px; font-family: var(--font-head); font-weight: 800; font-size: clamp(18px, 2.1vw, 23px); line-height: 1.45; text-wrap: pretty; }
 .fx-grid { display: grid; gap: 14px; }
 @media (min-width: 900px) { .fx-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
-/* 편집장 총평(줄글, 2026-12-04) — 기사 칼럼처럼, 양쪽 정렬 금지(낱말 사이 벌어짐·숫자 쪼개짐 방지) */
+/* 편집장 총평(줄글, 2026-12-04 14:00 선생님 "아래 문단의 가로 길이 맞추고 양쪽 정렬 제대로..단어 단위로..단어 짤리지 않게")
+   제목·본문·끝 줄이 상자 폭 하나를 같이 쓴다(따로 거는 max-width 없음) · 본문은 낱말 사이로 벌어지는 양쪽 정렬, 낱말·숫자 덩어리는 줄 끝에서 자르지 않음 */
 .fx-essay { padding: 22px 24px 18px; }
-.fx-essay .fx-title { font-family: var(--serif, serif); font-weight: 800; font-size: clamp(22px, 2.8vw, 30px); line-height: 1.35; margin: 6px 0 16px; max-width: 720px; text-wrap: pretty; word-break: keep-all; }
-.fx-essay .fx-text { max-width: 720px; }
-#content .fx-essay .fx-text p, .fx-essay .fx-text p { font-size: 17.5px; line-height: 1.75; margin: 0 0 1.05em; text-align: left; word-break: keep-all; overflow-wrap: break-word; hyphens: none; }
+.fx-essay .fx-title { font-family: var(--serif, serif); font-weight: 800; font-size: clamp(22px, 2.8vw, 30px); line-height: 1.35; margin: 6px 0 16px; text-wrap: balance; word-break: keep-all; }
+.fx-essay .fx-text { max-width: none; }
+#content .fx-essay .fx-text p, .fx-essay .fx-text p { font-size: 17.5px; line-height: 1.75; margin: 0 0 1.05em; text-align: justify; text-justify: inter-word; text-align-last: left; word-break: keep-all; overflow-wrap: break-word; hyphens: none; line-break: strict; }
+.fx-essay .fx-num { white-space: nowrap; }
 .fx-essay .fx-note { margin: 6px 0 0; }
-@media (max-width: 600px) { .fx-essay { padding: 18px 16px 14px; } #content .fx-essay .fx-text p { font-size: 17px; } }
+@media (max-width: 600px) { .fx-essay { padding: 18px 16px 14px; } #content .fx-essay .fx-text p { font-size: 16.5px; letter-spacing: -0.01em; } }
 .fx-ev { margin: 0; padding-left: 20px; line-height: 1.55; }
 .fx-ev li + li { margin-top: 4px; }
 .fx-axes { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
