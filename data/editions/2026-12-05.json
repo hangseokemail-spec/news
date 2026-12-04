@@ -1,0 +1,7446 @@
+{
+ "date": "2026-12-05",
+ "sample": false,
+ "full": true,
+ "lead": "오픈AI 매출이 내부 전망을 약 20% 밑돈다는 보도에 AI 인프라주가 오픈AI 의존도 순으로 밀렸고, 일자리가 6천 명 줄었는데도 10년물은 5% 위를 지켰다. AI 수요가 어디까지인지, 금리 바닥은 어디인지를 한날에 다시 묻게 된 금요일이다.",
+ "published": "06:55",
+ "summary": "시장은 AI를 버린 것이 아니라 AI에 걸린 약속을 다시 셈하기 시작했고, 이제 값은 누가 크게 버느냐보다 누가 제 돈으로 버티느냐가 정한다.",
+ "front": {
+  "title": "주문서의 두께가 아니라, 주문한 쪽의 지갑",
+  "body": [
+   "어제 시장이 깎은 것은 AI의 값이 아니라 AI에 걸린 약속의 값이다. 오픈AI 매출이 두 달째 제자리라는 보도 하나에 칩과 클라우드가 함께 밀렸지만, 낙폭은 고르지 않았다. 제 현금으로 설비를 짓는 메타는 -0.29%로 덜 내렸고, 수주잔고 6,640억 달러의 약 45%를 오픈AI 한 곳에 기댄 오라클은 -9.53%였다. 시장이 처음으로 물은 것은 주문서가 얼마나 두꺼운가가 아니라 주문한 쪽의 지갑이 얼마나 깊은가였다.",
+   "왜 하필 지금인가. 답은 금리에 있다. 같은 날 일자리가 줄었다는 고용보고서가 나왔는데도 12월 인상 확률은 92.6%(CME)에서 꿈쩍하지 않았고, 10년물은 나흘째 5% 위에 머물렀다. 나쁜 지표조차 돈의 값을 내려 주지 못하면, 받을 날이 먼 돈일수록 오늘의 값이 크게 깎인다. 2030년에 받기로 한 약속에 기대 빚을 낸 회사부터 차례로 맞은 까닭이다.",
+   "그래서 나는 어제를 AI 거품의 붕괴가 아니라 값을 매기는 기준이 바뀐 날로 읽는다. 돈은 시장을 떠나지 않고 헬스케어와 필수소비재로 자리를 옮겼으며, 신용시장 전체도 아직 조용하다. 다만 시장이 덜 본 것이 하나 있다. 엔비디아에는 수요와 별개로 '이 회사의 숫자를 믿을 수 있는가'라는 두 번째 할인이 붙기 시작했고, 이 할인은 주문이 돌아와도 따로 풀어야 한다. 다음 국면에서 값을 지키는 쪽은 가장 빨리 크는 회사가 아니라 고객이 여럿이고, 제 돈으로 짓고, 제때 공시하는 회사일 것이다.",
+   "이 판단은 다음 주 초에 가려진다. 월요일 장에서 동일가중 지수가 시총가중 지수보다 잘 버티고 하이일드 스프레드가 1년 고점인 3.77% 아래에 머문다면 어제는 재평가였다. 둘이 함께 무너진다면 내가 틀린 것이고, 그때는 자리 옮기기가 아니라 이탈이다."
+  ],
+  "fork": {
+   "text": "12/7(월) 동일가중 S&P500이 시총가중 S&P500보다 잘 버티고 하이일드 스프레드가 3.77% 아래에 머물면, 12/4 하락은 AI 전체의 붕괴가 아니라 고객 신용에 따른 재평가라는 오늘 판단이 맞다",
+   "thread": "sector-rotation",
+   "metric": "12/7 마감 기준 동일가중 S&P500 ETF(RSP) 등락률에서 시총가중 S&P500 ETF(SPY) 등락률을 뺀 값, 그리고 그날 확인되는 최신 미국 하이일드 스프레드(현황판·FRED)",
+   "when": "2026-12-07",
+   "success": "RSP 등락률이 SPY 등락률 이상이고, 최신 하이일드 스프레드가 3.77% 미만",
+   "thread_name": "섹터 순환",
+   "confidence": 0.6
+  }
+ },
+ "hot": [
+  {
+   "title": "오픈AI 매출 두 달째 제자리 — 칩·클라우드 동반 급락",
+   "summary": "오픈AI의 11월 말 연환산 매출이 약 500억 달러로 두 달 전과 같아 4분기 내부 전망을 약 20% 밑돈다고 월스트리트저널(WSJ)이 보도했다. 4일 오라클(-9.53%)·브로드컴(-7.82%)·엔비디아(-7.81%)처럼 오픈AI에 매출을 기대는 회사부터 크게 빠졌다.",
+   "key": [
+    {
+     "label": "오픈AI 연환산 매출(11월 말)",
+     "value": "약 500억 달러"
+    },
+    {
+     "label": "4분기 내부 전망 대비",
+     "value": "약 -20%"
+    },
+    {
+     "label": "2030년까지 컴퓨팅 약정",
+     "value": "약 7,500억 달러"
+    },
+    {
+     "label": "오라클 12/4",
+     "value": "-9.53%"
+    }
+   ],
+   "tickers": [
+    "NVDA",
+    "AVGO",
+    "ORCL",
+    "CRWV",
+    "MSFT",
+    "AMD"
+   ],
+   "confidence": "partial",
+   "thread": "ai-monetization",
+   "paid": null,
+   "detail": {
+    "summary": [
+     "월스트리트저널(WSJ)은 오픈AI의 11월 말 연환산 매출(지금 속도로 1년을 벌면 얼마인지)이 약 500억 달러로 두 달 전과 거의 같아, 4분기 내부 전망을 약 20% 밑돈다고 보도했다. 9월 GPT-6 출시로 크게 늘던 매출이 후속 GPT-6.2의 미지근한 반응에 멈췄다는 설명이다.",
+     "오픈AI가 2030년 무렵까지 맺어 둔 컴퓨팅 약정(앞으로 쓰기로 계약한 서버·칩 사용료)은 약 7,500억 달러로, 지금 연 매출 속도의 15배다.",
+     "4일 주가는 오픈AI 의존도에 따라 갈렸다. 오라클 -9.53%, 브로드컴 -7.82%, 엔비디아 -7.81%, 코어위브 -12%대로 빠진 반면 메타는 -0.29%, 아마존은 -1.65%에 그쳤다."
+    ],
+    "article": [
+     "[사실] 오픈AI의 매출 성장이 두 달째 멈췄다. 월스트리트저널(WSJ)은 3일(현지시간) 저녁 오픈AI의 11월 말 연환산 매출이 약 500억 달러로 두 달 전과 거의 같고, 4분기 내부 전망보다 20% 가까이 낮다고 보도했다. 사라 프라이어 최고재무책임자(CFO)가 11월 인터뷰에서 밝힌 3분기 말 수치('500억 달러 가까이')에서 그대로 멈춰 있다는 얘기다.",
+     "[사실] 원인으로는 최신 모델 GPT-6.2의 미지근한 반응이 꼽혔다. 9월 GPT-6 출시 뒤 크게 늘던 개인·기업 고객 지출이 이후 두 달 동안 회사 기대에 못 미쳤다. 오픈AI 대변인은 '이 기술의 경제적 잠재력을 실현하는 아주 초기 단계'라고만 답했고 숫자는 반박하지 않았다. 디인포메이션은 1일 오픈AI가 올해 현금 소진 전망을 2월 250억 달러에서 450억 달러로 늘리고, 자금 조달 목표 기업가치도 1.25조 달러로 낮췄다고 전했다. 회사는 3분기 말 보유 자금이 1,300억 달러를 넘는다고 밝혔다.",
+     "[사실] 시장이 이 보도를 한 회사의 분기 미달로 넘기지 못한 것은 계산서 때문이다. 2030년 무렵까지 맺은 컴퓨팅 약정 약 7,500억 달러는 지금 연 매출 속도의 15배다. 오픈AI와 맺은 약 3,000억 달러 계약은 오라클 수주잔고 6,640억 달러의 약 45%를 차지한다. 엔비디아는 11월 17일 오픈AI 같은 최전선 AI 연구소가 올해 데이터센터 매출의 약 15%라고 밝혔고, 마이크로소프트의 2026회계연도 오픈AI 관련 매출은 241억 달러로 집계됐다. 오라클은 4일 9.53% 내려 연초 이후 낙폭이 -49.64%로 커졌다.",
+     "[해석] 시장은 'AI 전체'가 아니라 '오픈AI에 얼마나 기대나'로 값을 갈랐다. 오픈AI 약정이 수주잔고에 크게 잡힌 오라클·코어위브·브로드컴·엔비디아는 7~12% 빠졌지만, 자기 현금흐름으로 데이터센터를 짓는 메타는 0.29% 내리는 데 그쳤고 아마존·알파벳은 1~2%대 하락에 머물렀다. 확정 매출처럼 값이 매겨지던 수주잔고를 두고, 시장이 그 돈을 낼 상대방의 신용을 처음 다시 묻기 시작한 셈이다. 월급은 그대로인데 할부를 잔뜩 걸어 둔 가계부를 은행이 다시 들여다보는 장면이다.",
+     "[해석] 다만 이 숫자를 AI 수요 전체의 꺾임으로 단정하기는 이르다. 한 회사의 두 달치 숫자이고, 고객이 앤트로픽 같은 경쟁사로 옮겨 가도 같은 숫자가 나온다는 반론이 많다. 연말 예산 시즌에 기업 지출이 살아나는지, GPT-6.2 개선판이 이용자를 되찾는지, 9일 브로드컴·14일 오라클 실적에서 오픈AI 관련 수주와 선결제 조건이 어떻게 바뀌는지가 해석을 가를 것이다."
+    ],
+    "numbers": [
+     {
+      "label": "오픈AI 연환산 매출(11월 말)",
+      "value": "약 500억 달러",
+      "note": "WSJ 보도",
+      "url": "https://nglobenews.com/en/article/us-openai-revenue-stalls-50-billion-gpt-6-2-2026-12-04"
+     },
+     {
+      "label": "오픈AI 4분기 내부 전망 대비",
+      "value": "약 20% 미달",
+      "note": "WSJ 보도",
+      "url": "https://247wallst.com/investing/2026/12/04/why-nvidia-stock-is-down-today-and-broadcom-oracle-and-amd-are-falling-with-it-after-a-report-that-openais-revenue-stalled-at-50-billion/"
+     },
+     {
+      "label": "오픈AI 컴퓨팅 약정(2030년까지)",
+      "value": "약 7,500억 달러",
+      "note": "연 매출의 15배",
+      "url": "https://247wallst.com/investing/2026/12/04/why-nvidia-stock-is-down-today-and-broadcom-oracle-and-amd-are-falling-with-it-after-a-report-that-openais-revenue-stalled-at-50-billion/"
+     },
+     {
+      "label": "오라클 수주잔고 중 오픈AI 비중",
+      "value": "약 45%(3,000억 달러)",
+      "note": "잔고 6,640억 달러",
+      "url": "https://247wallst.com/investing/2026/12/04/why-nvidia-stock-is-down-today-and-broadcom-oracle-and-amd-are-falling-with-it-after-a-report-that-openais-revenue-stalled-at-50-billion/"
+     },
+     {
+      "label": "오라클 / 브로드컴 12/4",
+      "value": "-9.53% / -7.82%",
+      "note": "12/4 장중 집계",
+      "url": "https://finviz.com/quote.ashx?t=ORCL"
+     },
+     {
+      "label": "메타 / 마이크로소프트 12/4",
+      "value": "-0.29% / -3.66%",
+      "note": "12/4 장중 집계",
+      "url": "https://www.fool.com/investing/2026/12/04/nvidia-is-reportedly-set-to-miss-today-s-deadline-for-a-key-financial-filing-here-s-what-that-means-after-jensen-huang-s-congressional-grilling/"
+     }
+    ],
+    "views": [
+     {
+      "label": "신중",
+      "text": "오픈AI의 약정이 연 매출의 15배인 만큼, 성장이 멈추면 칩·클라우드 회사의 수주잔고 일부는 실제 매출로 이어지지 않을 수 있다."
+     },
+     {
+      "label": "반론",
+      "text": "오픈AI의 둔화는 점유율을 잃은 회사 한 곳의 문제일 수 있고, AI 도입 자체가 꺾였다는 증거는 아니라는 시각도 있다."
+     },
+     {
+      "label": "중립",
+      "text": "엔비디아가 '수요가 공급을 크게 넘는다'고 밝힌 지 3주 만이라, 실제 주문 변화는 다음 실적에서 확인해야 한다는 의견이다."
+     },
+     {
+      "label": "경계",
+      "text": "토큰 단가가 빠르게 내려가고 있어, 사용량이 늘어도 매출이 따라오지 않는 구조가 굳어질 수 있다는 지적이 나온다."
+     }
+    ],
+    "excerpts": [
+     {
+      "channel": "회색인간의 매크로 + 투자",
+      "time": "12:04",
+      "text": "오픈AI 매출이 두 달 전과 비슷한 수준에 머물렀다는 WSJ 보도가 전해지자 나스닥 선물과 국내 증시 하락의 이유로 지목됐다."
+     },
+     {
+      "channel": "습관이 부자를 만든다. 🧘",
+      "time": "19:25",
+      "text": "하이퍼스케일러 전체 수주잔고의 약 3분의 1을 오픈AI 한 곳이 차지한다는 집계가 돌며 급락 이유로 꼽혔다."
+     }
+    ],
+    "meaning": "문제는 한 회사의 분기 미달이 아니다. AI 설비투자 사슬 전체가 '오픈AI가 2030년까지 약 7,500억 달러를 실제로 낸다'는 가정 한 줄에 걸려 있었다는 사실이 드러났다. 칩·클라우드 수주잔고를 확정 매출처럼 값 매겨 온 시장이 그 잔고를 낼 상대방의 신용을 처음 다시 묻기 시작했다.",
+    "watch": [
+     "12/9 브로드컴 실적 — 오픈AI 맞춤 칩 주문 일정",
+     "12/14 오라클 실적 — 수주잔고와 오픈AI 계약 조건",
+     "오픈AI 자금 조달 마감 여부와 기업가치",
+     "연말 기업 고객 지출과 GPT-6.2 개선판 반응"
+    ],
+    "checks": [
+     {
+      "item": "연환산 매출 약 500억 달러",
+      "verdict": "일치"
+     },
+     {
+      "item": "컴퓨팅 약정 약 7",
+      "verdict": "일치"
+     },
+     {
+      "item": "현금 소진 450억 달러·자금 조달 축소",
+      "verdict": "일부 일치"
+     },
+     {
+      "item": "오라클 수주잔고 중 오픈AI 약 45%",
+      "verdict": "일부 일치"
+     },
+     {
+      "item": "12/4 종목 등락(오라클·브로드컴·엔비디아·메타)",
+      "verdict": "일치"
+     },
+     {
+      "item": "오픈AI 공식 반박",
+      "verdict": "일치"
+     }
+    ],
+    "sources": [
+     {
+      "name": "회색인간의 매크로 + 투자",
+      "meta": "12.04 11:50 · 조회 2,429",
+      "url": "https://t.me/mistergray_11/25615"
+     },
+     {
+      "name": "엄브렐라리서치 Jay의 주식투자교실",
+      "meta": "12.04 12:30 · 조회 5,648",
+      "url": "https://t.me/Jstockclass/15620"
+     },
+     {
+      "name": "습관이 부자를 만든다. 🧘",
+      "meta": "12.04 14:56 · 조회 4,454",
+      "url": "https://t.me/habit4117/89524"
+     },
+     {
+      "name": "Fund Easy 잡담모드",
+      "meta": "12.04 13:35 · 조회 1,254",
+      "url": "https://t.me/fundeasy_choi/8893"
+     },
+     {
+      "name": "레드버드 기업분석",
+      "meta": "12.04 11:42 · 조회 682",
+      "url": "https://t.me/redbirdstock/9522"
+     },
+     {
+      "name": "뺀지뤼의 SKLab.(스크랩)",
+      "meta": "12.04 13:07 · 조회 332",
+      "url": "https://t.me/bbanjil/146529"
+     },
+     {
+      "title": "OpenAI is missing its year-end revenue target after GPT-6.2 debut",
+      "url": "https://qz.com/openai-year-end-revenue-target-gpt-6-2-120426",
+      "name": "OpenAI is missing its year-end revenue target after GPT-6.2 debut"
+     },
+     {
+      "title": "Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It",
+      "url": "https://247wallst.com/investing/2026/12/04/why-nvidia-stock-is-down-today-and-broadcom-oracle-and-amd-are-falling-with-it-after-a-report-that-openais-revenue-stalled-at-50-billion/",
+      "name": "Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It"
+     },
+     {
+      "title": "OpenAI revenue stalls at $50 billion run rate as GPT-6.2 cools",
+      "url": "https://nglobenews.com/en/article/us-openai-revenue-stalls-50-billion-gpt-6-2-2026-12-04",
+      "name": "OpenAI revenue stalls at $50 billion run rate as GPT-6.2 cools"
+     },
+     {
+      "title": "Nvidia, AMD, Broadcom Slide as OpenAI Revenue Report Revives Payoff Fears",
+      "url": "https://www.fxleaders.com/news/2026/12/04/nvidia-amd-broadcom-slide-as-openai-revenue-report-revives-payoff-fears/",
+      "name": "Nvidia, AMD, Broadcom Slide as OpenAI Revenue Report Revives Payoff Fears"
+     }
+    ]
+   },
+   "sowhat": "AI 인프라주를 볼 때 수주잔고 크기보다 그 잔고에서 오픈AI 한 곳이 차지하는 몫이 먼저 값에 닿는 국면으로 넘어갔다.",
+   "id": "h1",
+   "kicker": "핫이슈 · TOP 1",
+   "thread_name": "AI 수익화"
+  },
+  {
+   "title": "11월 일자리 6천 개 줄었는데 실업률은 4.0%로 하락",
+   "summary": "미국 11월 비농업 고용이 6천 명 줄어 시장 예상(8만~9만 명 증가)을 크게 밑돌았다. 그런데도 실업률은 4.0%로 2025년 1월 이후 가장 낮았고, 다음 주 연준 인상 전망은 거의 그대로였으며 미 10년물은 5.0%대를 지켰다.",
+   "key": [
+    {
+     "label": "11월 비농업 고용",
+     "value": "-6천 명"
+    },
+    {
+     "label": "실업률",
+     "value": "4.0%"
+    },
+    {
+     "label": "9~10월 수정",
+     "value": "-7.8만 명"
+    },
+    {
+     "label": "미 10년물 12/4",
+     "value": "5.02%"
+    }
+   ],
+   "tickers": [
+    "SPY",
+    "TLT"
+   ],
+   "confidence": "confirmed",
+   "thread": "rates-liquidity",
+   "paid": null,
+   "detail": {
+    "summary": [
+     "미 노동부 노동통계국(BLS)은 11월 비농업 고용(농업을 뺀 일자리 증감)이 6천 명 줄었다고 발표했다. 9·10월 증가분도 합계 7만8천 명 하향 수정돼 최근 3개월 평균은 월 4만7천 명으로 내려왔다.",
+     "반면 실업률은 4.0%로 2025년 1월 이후 가장 낮았다. 일자리가 늘어서라기보다 일하거나 일자리를 찾는 사람이 줄어든 영향이 컸다는 분석이 나왔다.",
+     "다음 주(12월 8~9일) 연준 회의의 0.25%포인트 인상 전망은 발표 뒤에도 꺾이지 않았다. 미 10년물 금리는 5.02%로 하루 0.05%포인트 내리는 데 그쳤다."
+    ],
+    "article": [
+     "[사실] 미국의 11월 일자리가 줄었다. 노동통계국(BLS)은 4일(현지시간) 11월 비농업 고용이 6천 명 감소했다고 발표했다. 시장 예상은 집계에 따라 8만~9만 명 증가였다. 9월과 10월 증가분도 합쳐서 7만8천 명 하향 수정돼 최근 3개월 평균 증가는 월 4만7천 명으로 줄었다. 일자리가 줄어든 것은 7월 이후 처음이자 올해 세 번째다. 노동통계국은 이 정도 변화를 '사실상 변화 없음'으로 표현했다.",
+     "[사실] 업종별로는 헬스케어가 1만7천 명, 제조업이 1만3천 명, 건설이 8천 명 늘었다. 반면 운송·창고가 1만3천 명(택배·배달 2만2천 명 감소 포함), 소매가 6천 명, 금융이 5천 명 줄었다. 건설 안에서도 주택 쪽은 3,700명이 줄었고, 데이터센터·기반시설을 짓는 비주거 쪽은 9,100명이 늘었다. 평균 시간당 임금은 38.10달러로 1년 전보다 3.0% 올라, 9월까지 1년 물가 상승률 3.7%를 밑돌았다.",
+     "[사실] 실업률은 4.0%로 2025년 1월 이후 가장 낮았다. 1년 전 4.5%에서 내려왔고 실업자는 690만 명이다. 일자리를 못 구해 시간제로 일하는 사람은 38만4천 명 줄어 넓은 의미의 실업률(U-6)도 7.9%에서 7.5%로 낮아졌다. 다만 퍼스트아메리칸의 샘 윌리엄슨 이코노미스트는 '실업률 하락은 강한 고용이 아니라 줄어든 경제활동인구와 함께 나타났다'고 짚었다. 시험 응시자가 줄어 평균 점수가 오른 반과 비슷한 모습이다.",
+     "[해석] 이 엇박자가 연준에는 인상을 접을 이유가 되지 못했다. 발표 전 시카고상품거래소(CME) 페드워치의 12월 0.25%포인트 인상 확률은 약 92%였고, 발표 직후 예측 시장 폴리마켓의 인상 가능성은 96%로 오히려 더 높게 나왔다(서로 다른 시장의 수치다). 지난 7월에도 일자리가 줄었지만 연준은 다음 회의인 9월 16일 금리를 올렸다. 물가가 3%대 후반에 머무는 한, 일할 사람이 줄어 실업률이 내려가는 것은 임금과 물가를 누르는 힘이 약하다는 뜻으로 읽히기 때문이다.",
+     "[해석] 채권시장도 '나쁜 지표면 금리가 내린다'는 옛 공식을 따르지 않았다. 미 10년물은 5.02%로 하루 0.05%포인트 내리는 데 그쳐 5%대를 지켰다. 주식에는 성장 둔화와 높은 할인율이 함께 남은 셈이다. 다음 주 8~9일 연준 회의의 인상 폭과 새 점도표, 그리고 11월 소비자물가가 이 해석이 맞는지 가를 첫 시험대다."
+    ],
+    "numbers": [
+     {
+      "label": "11월 비농업 고용",
+      "value": "-6천 명",
+      "note": "예상 8만~9만 명 증가",
+      "url": "https://247wallst.com/investing/2026/12/04/jobs-report-today-shows-the-u-s-lost-6000-jobs-in-november-the-last-time-payrolls-fell-kevin-warshs-fed-raised-rates-anyway/"
+     },
+     {
+      "label": "9~10월 고용 수정 합계",
+      "value": "-7만8천 명",
+      "note": "3개월 평균 4.7만 명",
+      "url": "https://www.housingwire.com/articles/november-payrolls-fall-6000/"
+     },
+     {
+      "label": "11월 실업률",
+      "value": "4.0%",
+      "note": "2025년 1월 이후 최저",
+      "url": "https://247wallst.com/investing/2026/12/04/jobs-report-today-shows-the-u-s-lost-6000-jobs-in-november-the-last-time-payrolls-fell-kevin-warshs-fed-raised-rates-anyway/"
+     },
+     {
+      "label": "11월 시간당 임금 전년비",
+      "value": "+3.0%",
+      "note": "38.10달러",
+      "url": "https://247wallst.com/investing/2026/12/04/jobs-report-today-shows-the-u-s-lost-6000-jobs-in-november-the-last-time-payrolls-fell-kevin-warshs-fed-raised-rates-anyway/"
+     },
+     {
+      "label": "12월 FOMC 0.25%p 인상 확률",
+      "value": "약 92%",
+      "note": "발표 전 CME",
+      "url": "https://247wallst.com/investing/2026/12/04/jobs-report-today-shows-the-u-s-lost-6000-jobs-in-november-the-last-time-payrolls-fell-kevin-warshs-fed-raised-rates-anyway/"
+     },
+     {
+      "label": "미 10년물 금리 12/4",
+      "value": "5.02% (-0.05%p)",
+      "note": "12/4",
+      "url": "https://finance.yahoo.com/quote/%5ETNX/"
+     }
+    ],
+    "views": [
+     {
+      "label": "매파",
+      "text": "실업률이 4.0%까지 내려왔고 물가가 3%대 후반이라, 한 달 고용 감소로 다음 주 인상을 접기는 어렵다는 시각이다."
+     },
+     {
+      "label": "신중",
+      "text": "3개월 평균 증가가 4만7천 명까지 줄어 고용 둔화가 뚜렷해졌으니, 인상 폭은 0.5%포인트보다 0.25%포인트에 가깝고 내년 인상은 조심해야 한다는 의견이다."
+     },
+     {
+      "label": "해석 주의",
+      "text": "실업률 하락은 경제활동인구 감소 영향이 커서 노동시장이 좋아졌다는 신호로 읽으면 안 된다는 지적이 나온다."
+     },
+     {
+      "label": "정치",
+      "text": "트럼프 대통령은 워시 의장과 통화했다며 금리를 내려야 한다고 압박했지만, 시장 확률은 거의 움직이지 않았다."
+     }
+    ],
+    "excerpts": [
+     {
+      "channel": "[하나증권 ETF] 박승진",
+      "time": "00:45",
+      "text": "실업률 하락은 노동 수요 회복보다 노동 공급 감소의 영향이 컸고, 노동시장의 질이 나빠지는 신호로 볼 수 있다는 분석이 나왔다."
+     },
+     {
+      "channel": "[하나증권 ETF] 박승진",
+      "time": "00:45",
+      "text": "AI 설비투자와 닿은 제조업·건설업 고용은 늘고 IT·금융은 부진해 업종별 차별화가 뚜렷하다는 해석이 붙었다."
+     }
+    ],
+    "meaning": "일자리는 줄었는데 실업률이 내린 것은 수요가 식는 동시에 일할 사람도 줄고 있다는 뜻이다. 연준이 인상을 접을 명분으로는 약하다. 발표 뒤에도 12월 인상 확률이 그대로이고 10년물이 5.0%대에 머문 것은 시장이 '나쁜 지표 = 완화'라는 옛 공식을 믿지 않는다는 신호다. 주식에는 성장 둔화와 높은 할인율이 함께 남는다.",
+    "watch": [
+     "12/8~9 FOMC — 인상 폭(0.25%p·0.5%p)과 2027년 점도표",
+     "11월 소비자물가(CPI)",
+     "미 10년물 5% 유지 여부",
+     "주간 신규 실업수당 청구 건수"
+    ],
+    "checks": [
+     {
+      "item": "비농업 -6천 명·실업률 4.0%",
+      "verdict": "일치"
+     },
+     {
+      "item": "시장 예상치",
+      "verdict": "엇갈림"
+     },
+     {
+      "item": "9~10월 합계 7.8만 명 하향, 업종별 증감",
+      "verdict": "일치"
+     },
+     {
+      "item": "10월 16.5만→14.4만",
+      "verdict": "확인 안 됨"
+     },
+     {
+      "item": "12월 인상 확률 발표 전 약 92%",
+      "verdict": "일부 일치"
+     },
+     {
+      "item": "미 10년물 5.018%(-0.06%p)",
+      "verdict": "일부 일치"
+     }
+    ],
+    "sources": [
+     {
+      "name": "미국 주식 인사이더 🇺🇸 (US Stocks Insider)",
+      "meta": "12.04 22:31 · 조회 7,775",
+      "url": "https://t.me/insidertracking/70961"
+     },
+     {
+      "name": "습관이 부자를 만든다. 🧘",
+      "meta": "12.04 15:45 · 조회 3,874",
+      "url": "https://t.me/habit4117/89531"
+     },
+     {
+      "name": "급등일보 미국주식🇺🇸 속보·매크로·리서치",
+      "meta": "12.04 22:45 · 조회 2,746",
+      "url": "https://t.me/FastStockNewsUSA/25090"
+     },
+     {
+      "name": "[미래에셋증권 채권/경제] 민지희, 정형기",
+      "meta": "12.04 22:41 · 조회 728",
+      "url": "https://t.me/miraebond/3624"
+     },
+     {
+      "name": "인상주의 투자 인생 업그레이드노트",
+      "meta": "12.04 22:32 · 조회 513",
+      "url": "https://t.me/insangnism/29885"
+     },
+     {
+      "name": "[하나증권 ETF] 박승진",
+      "meta": "12.05 00:45 · 조회 337",
+      "url": "https://t.me/globaletfi/22989"
+     },
+     {
+      "title": "Jobs Report Today Shows the U.S. Lost 6,000 Jobs in November",
+      "url": "https://247wallst.com/investing/2026/12/04/jobs-report-today-shows-the-u-s-lost-6000-jobs-in-november-the-last-time-payrolls-fell-kevin-warshs-fed-raised-rates-anyway/",
+      "name": "Jobs Report Today Shows the U.S. Lost 6,000 Jobs in November"
+     },
+     {
+      "title": "November payrolls dipped, what it means for the Fed next week",
+      "url": "https://www.housingwire.com/articles/november-payrolls-fall-6000/",
+      "name": "November payrolls dipped, what it means for the Fed next week"
+     },
+     {
+      "title": "November payrolls fell by 6,000; jobless rate 4.0% (live updates)",
+      "url": "https://unusualwhales.com/news/jobs-report-live-updates-november-2026",
+      "name": "November payrolls fell by 6,000; jobless rate 4.0% (live updates)"
+     },
+     {
+      "title": "Jobs report November 2026: Payrolls drop 6,000, unemployment 4%",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "name": "Jobs report November 2026: Payrolls drop 6,000, unemployment 4%"
+     },
+     {
+      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "name": "10-year Treasury yield slides after unexpected November decline in jobs"
+     }
+    ]
+   },
+   "sowhat": "고용이 나빠도 금리가 내려오지 않는 한, 성장주는 실적 둔화와 높은 할인율을 함께 견뎌야 한다.",
+   "id": "h2",
+   "kicker": "핫이슈 · TOP 2",
+   "thread_name": "금리·유동성"
+  },
+  {
+   "title": "엔비디아 -7.81%, 수요 걱정에 10-Q 지연 보도까지",
+   "summary": "엔비디아가 4일 7.81% 내려 138달러 선으로 밀렸다. 오픈AI 보도로 장 전 3.5% 빠진 데 이어, 청문회 다음 날 분기 보고서(10-Q)를 마감일에 못 낼 것이라는 보도까지 나오며 낙폭이 두 배로 커졌다.",
+   "key": [
+    {
+     "label": "엔비디아 12/4",
+     "value": "-7.81%"
+    },
+    {
+     "label": "한 달 등락",
+     "value": "-30.46%"
+    },
+    {
+     "label": "10-Q 마감 → 연장 시",
+     "value": "12/4 → 12/9"
+    },
+    {
+     "label": "52주 고점 대비",
+     "value": "-42.81%"
+    }
+   ],
+   "tickers": [
+    "NVDA"
+   ],
+   "confidence": "partial",
+   "thread": "export-control",
+   "paid": null,
+   "detail": {
+    "summary": [
+     "엔비디아는 4일 7.81% 내려 138달러 선에서 마감했다. 장 전 오픈AI 보도로 3.5% 하락했던 주가는 분기 보고서(10-Q) 지연 보도 뒤 하락 폭이 8%대로 커졌다.",
+     "세마포는 엔비디아가 마감일인 4일까지 10-Q를 내지 못할 것이라고 보도했다. 제때 내지 못하면 약 20년 만의 일이다. 회사는 공식 입장을 내지 않았다.",
+     "3일 상원 은행위원회 청문회에서 젠슨 황 최고경영자(CEO)는 칩이 중국으로 새어 나갔을 가능성을 인정했고, 의원들은 이사회 소환장과 문서 보존까지 거론했다."
+    ],
+    "article": [
+     "[사실] 엔비디아가 4일(현지시간) 7.81% 내려 138달러 선으로 밀렸다. 10월 6일 최고 종가 239.24달러에서 40% 넘게 내려왔고, 한 달 하락률은 30%를 넘었다. 하락은 두 단계로 왔다. 오픈AI 매출 정체를 다룬 월스트리트저널(WSJ) 보도 뒤 개장 전(동부 시간 오전 5시 30분) 주가는 3.5% 내린 145.32달러였고, 분기 보고서 지연 보도가 나오자 하락 폭이 8%대로 커졌다.",
+     "[사실] 미국 매체 세마포는 4일 엔비디아가 이날 마감인 3분기 10-Q(분기 보고서)를 제때 내지 못할 것이라고 보도했다. 분기는 10월 25일 끝났고 대형 기업은 40일 안에 10-Q를 내야 하는데, 회사는 11월 17일 실적 발표 때도 이를 내지 않았다. 콜레트 크레스 최고재무책임자(CFO)는 1일 UBS 행사에서 '위험 공시를 더 꼼꼼히 확인할 필요가 있었다'고 말했다. 늦어지면 지연 통지(NT 10-Q)를 내고 9일까지 닷새를 더 받을 수 있다. 한국 시간 5일 새벽까지 미 증권거래위원회(SEC) 공시 목록에는 둘 다 올라오지 않았고, 지연 이유는 알려지지 않았다.",
+     "[사실] 하루 전인 3일 젠슨 황 CEO는 상원 은행위원회 수출 통제 청문회에 홀로 나와 3시간 넘게 질문을 받았다. 황 CEO는 엔비디아 칩이 든 서버가 공급망 틈으로 중국에 들어갔을 가능성은 인정했지만 '메가스피드가 칩을 중국으로 빼돌린다고 보지 않았다'고 답했고, SEC와 소통하고 있으나 조사 내용은 모른다고 했다. 의원들은 이사회 소환장과 문서 보존을 거론했다. 트럼프 대통령은 4일 '범죄로 볼 만한 것은 없다'며 청문회를 끝내야 한다고 했지만, 공화당 의원들의 조사는 막지 않겠다고 했다는 뉴욕타임스 보도도 나왔다.",
+     "[해석] 두 원인은 성격이 다르다. 오픈AI 걱정은 엔비디아의 내년 실적 추정치를 건드리지만, 10-Q 연기 보도와 SEC 소통, 의회 조사는 '이 회사의 숫자와 경영을 얼마나 믿을 수 있나'라는 할인율을 건드린다. 청문회 당일 하락이 0.8%에 그친 것도 시장이 청문회보다 그 뒤 공시 위험을 기다렸다는 뜻으로 읽힌다. 선행 주가수익비율(PER, 내년 예상 이익에 견준 주가 수준)이 8배대까지 내려온 것은 업황보다 신뢰 쪽 값이 먼저 빠지고 있다는 신호다.",
+     "[해석] 이 부분은 수요가 돌아와도 따로 풀어야 할 숙제다. 예측 시장 폴리마켓에서 황 CEO의 연내 사임 확률이 13%, 내년 말까지 40%로 올랐다는 수치가 돌았지만 참고치일 뿐이다. 엔비디아가 일부 직원에게 2년 뒤 받는 일회성 주식 보상을 주기로 했다는 보도도 나왔다. 앞으로는 지연 통지 제출과 사유, 9일까지 나올 10-Q의 위험 공시·숫자 수정 여부, 9일 하원 정보위원회 비공개 청문회와 17일 러트닉 상무장관 청문회를 봐야 한다."
+    ],
+    "numbers": [
+     {
+      "label": "엔비디아 12/4 등락",
+      "value": "-7.81% (138.81달러)",
+      "note": "12/4 장중 집계",
+      "url": "https://finviz.com/quote.ashx?t=NVDA"
+     },
+     {
+      "label": "엔비디아 12/4 장 전(오픈AI 보도 뒤)",
+      "value": "-3.5% (145.32달러)",
+      "note": "동부 오전 5:30",
+      "url": "https://247wallst.com/investing/2026/12/04/why-nvidia-stock-is-down-today-and-broadcom-oracle-and-amd-are-falling-with-it-after-a-report-that-openais-revenue-stalled-at-50-billion/"
+     },
+     {
+      "label": "엔비디아 10-Q 제출 기한",
+      "value": "12/4 (연장 시 12/9)",
+      "note": "분기 말 10/25",
+      "url": "https://parameter.io/nvidia-nvda-stock-falls-7-as-report-says-10-q-filing-will-miss-deadline/"
+     }
+    ],
+    "views": [
+     {
+      "label": "신중",
+      "text": "10-Q 지연 자체보다 위험 공시가 늘거나 숫자를 고쳐야 하는지가 관건이라, 실제 서류가 나올 때까지 불확실성이 이어진다는 시각이다."
+     },
+     {
+      "label": "반론",
+      "text": "규정상 지연 통지 뒤 닷새를 더 쓸 수 있어 늦는 것 자체는 큰 일이 아니며, 선행 PER 8배대는 이미 많은 걱정을 반영했다는 의견도 있다."
+     },
+     {
+      "label": "경계",
+      "text": "의회가 이사회 소환장과 내부 조사 결과 공개까지 거론해, 정치 일정이 이어지는 동안 주가가 실적과 따로 움직일 수 있다는 지적이다."
+     },
+     {
+      "label": "정치",
+      "text": "트럼프 대통령은 황을 감쌌지만 공화당 조사를 허용했다는 보도가 함께 나와, 정부의 보호막을 믿기 어렵다는 반응이 나왔다."
+     }
+    ],
+    "excerpts": [
+     {
+      "channel": "양파농장",
+      "time": "23:02",
+      "text": "제때 제출이 어렵지 않겠느냐는 의구심이 나오던 엔비디아 10-Q가 결국 지연될 것으로 보인다는 소식이 전해졌다."
+     },
+     {
+      "channel": "생각 정리하는 방",
+      "time": "23:03",
+      "text": "세마포를 인용해 엔비디아가 10-Q 제출을 미룰 것으로 예상된다는 속보가 돌았다."
+     }
+    ],
+    "meaning": "수요 걱정(오픈AI)은 실적 추정치를 건드리지만, 청문회 뒤의 일들(10-Q 지연 보도·법무부와 의회의 조사)은 '이 회사 숫자와 경영을 얼마나 믿을 수 있나'라는 할인율을 건드린다. 한 달 -30%는 업황보다 신뢰 쪽 값이 먼저 빠지고 있다는 뜻이다. 이 부분은 수요가 돌아와도 따로 풀려야 한다.",
+    "watch": [
+     "NT 10-Q 제출과 지연 사유",
+     "12/9까지 10-Q 제출 — 위험 공시·숫자 수정 여부",
+     "12/9 하원 정보위 비공개 청문회, 12/17 러트닉 상무장관 청문회",
+     "SEC 회계 조사 관련 공식 확인"
+    ],
+    "checks": [
+     {
+      "item": "10-Q 마감일(12/4) 미제출 예상 보도",
+      "verdict": "일치"
+     },
+     {
+      "item": "회사 공식 입장·NT 10-Q 제출",
+      "verdict": "확인 안 됨"
+     },
+     {
+      "item": "12/4 등락 -7.6%, 장 전 -3.5%",
+      "verdict": "일치"
+     },
+     {
+      "item": "청문회 3시간·중국 유출 가능성 인정·소환장 거론",
+      "verdict": "일부 일치"
+     },
+     {
+      "item": "트럼프 '공화당 자유롭게 조사'·워런 분할 주장",
+      "verdict": "확인 안 됨"
+     },
+     {
+      "item": "폴리마켓 사임 확률 13%·40%, 일회성 주식 보상",
+      "verdict": "확인 안 됨"
+     }
+    ],
+    "sources": [
+     {
+      "name": "미국 주식 인사이더 🇺🇸 (US Stocks Insider)",
+      "meta": "12.04 06:02 · 조회 3,092",
+      "url": "https://t.me/insidertracking/70871"
+     },
+     {
+      "name": "습관이 부자를 만든다. 🧘",
+      "meta": "12.04 13:21 · 조회 6,805",
+      "url": "https://t.me/habit4117/89511"
+     },
+     {
+      "name": "생각 정리하는 방",
+      "meta": "12.04 23:03 · 조회 2,359",
+      "url": "https://t.me/Thoughts_BFox/4393"
+     },
+     {
+      "name": "양파농장",
+      "meta": "12.04 23:02 · 조회 1,356",
+      "url": "https://t.me/Onionfarmer/18718"
+     },
+     {
+      "name": "Fund Easy 잡담모드",
+      "meta": "12.04 07:20 · 조회 1,139",
+      "url": "https://t.me/fundeasy_choi/8889"
+     },
+     {
+      "name": "뺀지뤼의 SKLab.(스크랩)",
+      "meta": "12.04 13:27 · 조회 594",
+      "url": "https://t.me/bbanjil/146537"
+     },
+     {
+      "title": "Exclusive: Nvidia likely to delay quarterly filing in midst of CEO Jensen Huang's DC testimony",
+      "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony",
+      "name": "Exclusive: Nvidia likely to delay quarterly filing in midst of CEO Jensen Huang's DC testimony"
+     },
+     {
+      "title": "Nvidia Is Reportedly Set To Miss Today's Deadline for a Key Financial Filing",
+      "url": "https://www.fool.com/investing/2026/12/04/nvidia-is-reportedly-set-to-miss-today-s-deadline-for-a-key-financial-filing-here-s-what-that-means-after-jensen-huang-s-congressional-grilling/",
+      "name": "Nvidia Is Reportedly Set To Miss Today's Deadline for a Key Financial Filing"
+     },
+     {
+      "title": "Nvidia (NVDA) Stock Falls 7% as Report Says 10-Q Filing Will Miss Deadline",
+      "url": "https://parameter.io/nvidia-nvda-stock-falls-7-as-report-says-10-q-filing-will-miss-deadline/",
+      "name": "Nvidia (NVDA) Stock Falls 7% as Report Says 10-Q Filing Will Miss Deadline"
+     },
+     {
+      "title": "Nvidia shares fell 9%: the company may delay filing its key Form 10-Q report",
+      "url": "https://en.oninvest.com/article/nvidia-shares-fell-9-the-company-may-delay-the-release-of-an-important-report",
+      "name": "Nvidia shares fell 9%: the company may delay filing its key Form 10-Q report"
+     },
+     {
+      "title": "Nvidia's Jensen Huang to testify before Senate Banking Committee on AI chip export controls",
+      "url": "https://cryptobriefing.com/jensen-huang-senate-banking-testimony-export-controls/",
+      "name": "Nvidia's Jensen Huang to testify before Senate Banking Committee on AI chip export controls"
+     }
+    ]
+   },
+   "sowhat": "엔비디아의 값은 당분간 칩 수요가 아니라 12월 9일까지 분기 보고서가 나오느냐에 걸려 있다.",
+   "id": "h3",
+   "kicker": "핫이슈 · TOP 3",
+   "thread_name": "칩 수출 통제·대중 정책"
+  },
+  {
+   "thread": "memory-cycle",
+   "title": "메모리, 하루 만에 되돌림 — 골드만 '매수' 다음 날 반도체 -6%",
+   "summary": "골드만삭스의 마이크론 '매수' 상향에 3일 필라델피아 반도체지수가 3.90% 올랐지만, 4일 오픈AI 매출 정체 보도에 6% 넘게 밀렸다. 마이크론은 4.47% 내려 상향 전 주가 위에 머문 반면 SK하이닉스·삼성전자는 6%대 급락으로 마감했다.",
+   "key": [
+    {
+     "label": "반도체지수 12/3",
+     "value": "+3.90%"
+    },
+    {
+     "label": "반도체지수 12/4",
+     "value": "-6.40%"
+    },
+    {
+     "label": "SK하이닉스 12/4",
+     "value": "-6.28%"
+    }
+   ],
+   "tickers": [
+    "MU",
+    "SNDK",
+    "WDC",
+    "STX"
+   ],
+   "confidence": "confirmed",
+   "paid": null,
+   "detail": {
+    "summary": [
+     "골드만삭스는 3일 마이크론을 '중립'에서 '매수'로 올리고 목표주가를 1,250달러에서 1,100달러로 낮췄다. 근거는 2027년 내내 이어질 D램 공급 부족과 AI 데이터센터 증설(2027년 약 35GW→2028년 57GW)이다.",
+     "그날 필라델피아 반도체지수는 3.90% 올라 10,002로 마감했고 마이크론 5.78%, 샌디스크 12.27%가 뛰었다.",
+     "4일 월스트리트저널(WSJ)이 오픈AI의 연환산 매출이 약 500억 달러로 두 달째 제자리이고 내부 목표보다 약 20% 낮다고 보도하자 반도체지수는 6.40% 밀렸다.",
+     "미국 메모리주는 덜 빠졌다. 마이크론은 727달러대로 상향 전 종가(719.51달러) 위였고 샌디스크는 오히려 1%대 올랐다. 반면 SK하이닉스(-6.28%)·삼성전자(-6.07%)·키옥시아(약 -6%)는 크게 내렸다."
+    ],
+    "article": [
+     "[사실] 메모리 반도체주가 하루 사이 올라간 계단을 그대로 내려왔다. 골드만삭스가 3일(현지시간) 마이크론 투자의견을 '중립'에서 '매수'로 올리자 필라델피아 반도체지수는 3.90% 올라 3주 만에 10,000선을 되찾았다. 그러나 4일 오픈AI의 매출이 목표에 못 미친다는 보도가 나오면서 같은 지수는 6.40% 떨어졌다.",
+     "[사실] 골드만의 논리는 공급 쪽에 있다. 제임스 슈나이더 애널리스트는 서버 수요가 앞으로 18개월 동안 견조하고 D램 수급은 2027년 내내 빠듯할 것으로 봤다. 신규 AI 데이터센터 규모는 2027년 약 35GW에서 2028년 57GW로 늘어난다고 가정했다. 다만 2028년 수요가 불확실하다며 목표주가는 1,250달러에서 1,100달러로 낮췄다.",
+     "[사실] 되돌림은 수요 쪽에서 왔다. 월스트리트저널(WSJ)은 오픈AI의 11월 말 연환산 매출(한 달 매출에 12를 곱한 값)이 약 500억 달러로 두 달 전과 비슷하고, 내부 4분기 목표보다 약 20% 낮다고 보도했다. AI 칩을 가장 많이 사들이는 고객의 지갑이 예상보다 얇을 수 있다는 신호에 엔비디아·AMD·브로드컴이 7~8%대 급락했다. 아시아에서는 충격이 더 컸다. SK하이닉스는 6.28% 내린 125만3,000원, 삼성전자는 6.07% 내린 18만8,800원에 마감했고 코스피는 5.01% 떨어졌다. 급등락 때 프로그램 매매를 5분 멈추는 사이드카가 발동됐다는 전언도 나왔다.",
+     "[해석] 미국 메모리주만 놓고 보면 그림이 조금 다르다. 마이크론은 727달러대로 4.47% 내리는 데 그쳐 골드만 상향 전 종가(719.51달러)를 지켰고, 샌디스크는 오히려 1%대 올랐다. 공급 부족이라는 업종 고유의 숫자는 하루 만에 바뀌지 않았다는 뜻이다. 가격 지표도 아직 꺾이지 않았다. 트렌드포스는 11월 27일 D램 계약가 상승 폭이 2027년에 점점 좁아져 하반기에 보합을 보이고, 하락은 2028년에 시작될 것으로 내다봤다. 다만 업계에서는 현물 가격이 소비자용 수요 약세로 고점에서 조금씩 밀리고 있다는 말이 돈다.",
+     "[해석] 골드만의 상향 근거와 오픈AI 보도는 같은 변수를 두고 나온 낙관판과 비관판이다. 그 변수는 AI 설비투자다. '2027년까지 메모리가 모자란다'는 것은 공급 쪽 사실이지만 주가는 수요 전망이 정한다. 이번 되돌림은 사이클이 꺾였다는 증거라기보다 메모리 주가가 AI 설비투자 전망에 얼마나 크게 묶여 있는지 보여 준 시험에 가깝다. 앞으로는 17일(현지시간) 마이크론 실적 발표에서 나올 다음 분기 가격·물량 전망과 대형 클라우드 기업의 내년 설비투자 숫자가 방향을 가를 전망이다."
+    ],
+    "numbers": [
+     {
+      "label": "필라델피아 반도체지수 12/3 종가",
+      "value": "10,002.29 (+3.90%)",
+      "note": "골드만 상향 당일",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?range=10d&interval=1d"
+     },
+     {
+      "label": "필라델피아 반도체지수 12/4",
+      "value": "9,362.48 (-6.40%)",
+      "note": "종가",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?range=10d&interval=1d"
+     },
+     {
+      "label": "마이크론 12/4 주가",
+      "value": "727.08달러 (-4.47%)",
+      "note": "종가, 상향 전 719.51달러",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MU?range=10d&interval=1d"
+     },
+     {
+      "label": "골드만 마이크론 목표주가",
+      "value": "1,100달러 (1,250달러에서 하향)",
+      "note": "의견은 중립→매수",
+      "url": "https://www.vlsi.kr/en/goldman-2027-outlook-reshuffle-en/"
+     },
+     {
+      "label": "골드만 AI 데이터센터 가정",
+      "value": "2027년 약 35GW → 2028년 57GW",
+      "note": "유력 시나리오",
+      "url": "https://www.vlsi.kr/en/goldman-2027-outlook-reshuffle-en/"
+     },
+     {
+      "label": "SK하이닉스·삼성전자 12/4 종가",
+      "value": "125만3,000원(-6.28%)·18만8,800원(-6.07%)",
+      "note": "코스피 -5.01%",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/000660.KS?range=10d&interval=1d"
+     }
+    ],
+    "views": [
+     {
+      "label": "낙관",
+      "text": "골드만은 최근 메모리 가격 상승 둔화를 업황 하락 전환으로 보지 않으며, D램 수급이 2027년 내내 빠듯하고 마이크론이 2027년 예상 이익 대비 싸다고 본다."
+     },
+     {
+      "label": "신중",
+      "text": "2028년 수요 불확실성과 증설이 위험이라는 점은 골드만도 인정했다. 트렌드포스도 서버 출하가 둔화하면 계약가가 2027년 4분기부터 내릴 수 있다는 하방 시나리오를 함께 냈다."
+     },
+     {
+      "label": "수급",
+      "text": "3일 급등에는 약세 포지션 청산이 섞여 있어 추세 전환으로 보기 이르다는 시각이 국내외 시장 참가자 사이에서 나왔다."
+     },
+     {
+      "label": "한국",
+      "text": "하이닉스·삼성전자가 미국 메모리주보다 더 빠진 것은 한 주 사이 급반등에 대한 차익 실현과 외국인 매도가 겹친 결과라는 분석이 많다."
+     }
+    ],
+    "meaning": "골드만의 상향 근거(데이터센터 2027년 35GW→2028년 57GW)와 오픈AI 보도는 같은 변수를 두고 나온 낙관판과 비관판이다. '2027년까지 메모리 부족'은 공급 쪽 사실이지만 주가는 수요 전망이 정한다. 그래서 이번 되돌림은 사이클이 꺾였다는 증거가 아니라, 메모리 주가가 AI 설비투자 전망에 얼마나 단단히 묶여 있는지 보여 준 시험이다.",
+    "watch": [
+     "12.17 마이크론 회계 1분기 실적(가격·물량 전망)",
+     "D램 현물가·계약가 12월 집계",
+     "대형 클라우드 기업 2027년 설비투자 계획",
+     "오픈AI 매출 추가 보도·자금 조달 소식"
+    ],
+    "checks": [
+     {
+      "item": "골드만 마이크론 매수 상향·목표 1,100달러",
+      "verdict": "일치"
+     },
+     {
+      "item": "데이터센터 35GW→57GW 가정",
+      "verdict": "일부 일치"
+     },
+     {
+      "item": "12/4 반도체지수 -6%대",
+      "verdict": "일부 일치"
+     },
+     {
+      "item": "오픈AI 연환산 매출 약 500억 달러",
+      "verdict": "일치"
+     },
+     {
+      "item": "마이크론, 상향 전 값 아래로?",
+      "verdict": "일치"
+     },
+     {
+      "item": "12/4 사이드카 발동 시각·외국인 순매도",
+      "verdict": "확인 안 됨"
+     },
+     {
+      "item": "키옥시아 최대 2.2조엔 자사주 매입",
+      "verdict": "확인 안 됨"
+     }
+    ],
+    "sources": [
+     {
+      "name": "IT의 신 이형수",
+      "meta": "12.04 06:11 · 조회 4,439",
+      "url": "https://t.me/hslpartners/9896"
+     },
+     {
+      "name": "키움 반도체,이차전지 PRIME☀️",
+      "meta": "12.04 07:34 · 조회 529",
+      "url": "https://t.me/kiwoom_semibat/19082"
+     },
+     {
+      "name": "습관이 부자를 만든다. 🧘",
+      "meta": "12.04 07:46 · 조회 5,083",
+      "url": "https://t.me/habit4117/89495"
+     },
+     {
+      "name": "주식소리통 NEO by Bilanx Research",
+      "meta": "12.04 08:37 · 조회 2,953",
+      "url": "https://t.me/davidstocknew/54688"
+     },
+     {
+      "name": "한국투자증권/기관영업부/이민근",
+      "meta": "12.04 06:56 · 조회 1,433",
+      "url": "https://t.me/mk81_koreainvestment/23586"
+     },
+     {
+      "name": "🗽엄브렐라(Umbrella Research) 리서치+ 네프콘 옆집부자형 since 2020",
+      "meta": "12.04 07:05 · 조회 903",
+      "url": "https://t.me/umbrellaresearch/43828"
+     },
+     {
+      "name": "📈실시간 특징주 뉴스 속보📈 [그로쓰리서치]",
+      "meta": "12.04 06:48 · 조회 674",
+      "url": "https://t.me/rocket_news1/39265"
+     },
+     {
+      "name": "Particle News",
+      "meta": "12.04 08:56 · 조회 111",
+      "url": "https://t.me/ParticleNews/4107"
+     }
+    ]
+   },
+   "sowhat": "메모리 사이클의 공급 논리는 그대로지만, 주가는 AI 설비투자 전망 한 줄에 하루 만에 뒤집힐 만큼 묶여 있다.",
+   "id": "h4",
+   "kicker": "핫이슈 · TOP 4",
+   "thread_name": "메모리 사이클"
+  },
+  {
+   "thread": "rates-liquidity",
+   "title": "비트코인 5만 달러 아래로 — AI주와 같은 날 빠졌다",
+   "summary": "비트코인이 4일(현지시간) 5만 달러를 내주고 4만9천 달러 안팎으로 밀려 1주 새 17.6% 떨어졌다. 3일 하루 손실 실현액은 약 40억 달러로 2022년 6월 기록을 넘었고, 같은 날 미국 현물 ETF에서 7억1,560만 달러가 빠졌다.",
+   "key": [
+    {
+     "label": "비트코인 1주",
+     "value": "-17.6%"
+    },
+    {
+     "label": "12/3 손실 실현",
+     "value": "약 40억 달러"
+    },
+    {
+     "label": "12/3 현물 ETF",
+     "value": "-7억1,560만 달러"
+    }
+   ],
+   "tickers": [
+    "IBIT",
+    "MSTR",
+    "COIN"
+   ],
+   "confidence": "confirmed",
+   "paid": null,
+   "detail": {
+    "summary": [
+     "비트코인은 4일(현지시간) 5만 달러 아래로 내려가 미국 장중 4만8,900달러대를 기록했다. 1주 하락률은 17.6%다.",
+     "글래스노드 집계로 3일 하루 손실 실현액은 약 40억 달러로, 종전 최대였던 2022년 6월(약 32억 달러)을 넘었다. '사상 최대 투매'의 기준이 이 지표다.",
+     "3일 미국 비트코인 현물 ETF에서는 7억1,560만 달러가 순유출됐다(IBIT 4억2,040만 달러). 암호화폐 청산은 20억 달러를 넘었다.",
+     "보유 기업도 흔들렸다. 메타플래닛은 보유분의 약 15%(약 6,600 BTC) 매각 검토를 밝혔고, 스트래티지 주가는 9% 넘게 빠졌다."
+    ],
+    "article": [
+     "[사실] 비트코인이 4일(현지시간) 5만 달러 선을 내줬다. 미국 장중 4만8,900달러대까지 밀려 1주일 동안 17.6% 떨어졌다. 3일에는 AI가 현행 암호 체계를 위협할 수 있다는 미국 정부의 양자내성 암호(양자컴퓨터로도 풀기 어려운 암호) 전환 권고가 급락의 이유였다. 4일에는 사정이 달랐다. 오픈AI 매출 정체 보도로 나스닥이 2%대, 엔비디아가 7%대 떨어진 날 비트코인도 함께 밀렸다.",
+     "[사실] 손실을 확정하고 판 물량은 기록적이었다. 온체인 분석업체 글래스노드는 3일 하루 비트코인 보유자들이 실현한 손실이 약 40억 달러로, 종전 최대였던 2022년 6월의 약 32억 달러를 25%가량 웃돌았다고 집계했다. 같은 날 미국 현물 ETF에서는 7억1,560만 달러가 빠져나갔고 이 가운데 블랙록 IBIT가 4억2,040만 달러, 피델리티 FBTC가 2억360만 달러였다. 빌린 돈으로 산 자리가 강제로 정리되는 청산도 20억 달러를 넘었다.",
+     "[사실] 비트코인을 재무 자산으로 쌓아 온 기업들도 흔들렸다. 세계 2위 보유 기업인 일본 메타플래닛은 2026년 말까지 10만 BTC를 모으겠다는 목표를 철회하고 보유분 4만4,000 BTC의 약 15%를 필요에 따라 나눠 팔 수 있다고 밝혔다. 메타플래닛 주가는 4일 도쿄에서 12.5% 내렸다. 최대 보유 기업 스트래티지의 평균 매입가는 BTC당 7만5,424달러(11월 말 기준)로 지금 시세보다 50% 넘게 높다. 스트래티지 주가는 4일 9.24% 떨어졌다.",
+     "[해석] 3일에는 양자 공포라는 비트코인만의 이유가 있었지만, 4일에는 AI 주도주와 같은 날 함께 빠졌다. 위험을 줄이는 손이 자산을 가리지 않는다는 뜻이다. 다만 아직 강제 매도로 번진 증거는 보이지 않는다. 메타플래닛은 매각 검토가 재무 유연성을 위한 선택이라고 설명했고, 스트래티지는 우선주 배당에 쓸 달러 준비금 37억1,000만 달러를 쌓아 두고 있다. 양자 논란으로 급등했던 보안주도 4일 팔로알토(+1.02%)·사이버보안 ETF HACK(장중 +0.6%)가 강보합을 지켜 3일 상승분을 대부분 유지했다.",
+     "[해석] 주식 투자자에게 남는 물음은 1주 -17.6%의 청산이 주식 쪽 증거금과 기업 보유분으로 번지느냐다. 볼 지표는 세 가지다. 현물 ETF의 유출이 멈추는지, 보유 기업이 실제 매도 공시를 내는지, 비트코인 진영의 양자내성 서명 전환 논의가 구체적인 일정으로 이어지는지다."
+    ],
+    "numbers": [
+     {
+      "label": "비트코인 12/4 가격",
+      "value": "약 4만8,900달러",
+      "note": "미국 장중, 1주 -17.6%",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=10d&interval=1d"
+     },
+     {
+      "label": "비트코인 12/3 손실 실현액",
+      "value": "약 40억 달러",
+      "note": "글래스노드, 종전 2022.6 약 32억",
+      "url": "https://coinpaper.com/39892/bitcoin-crashes-below-50-000-as-investors-record-4-billion-in-realized-losses"
+     },
+     {
+      "label": "미국 비트코인 현물 ETF 12/3 순유출",
+      "value": "7억1,560만 달러",
+      "note": "IBIT 4억2,040만 달러",
+      "url": "https://coinpaper.com/39892/bitcoin-crashes-below-50-000-as-investors-record-4-billion-in-realized-losses"
+     },
+     {
+      "label": "메타플래닛 매각 검토 물량",
+      "value": "보유분 약 15%(약 6,600 BTC)",
+      "note": "보유 4만4,000 BTC",
+      "url": "https://coingape.com/markets/how-low-could-bitcoin-price-go-as-metaplanet-weighs-selling-15-of-its-btc-holdings/"
+     },
+     {
+      "label": "스트래티지 비트코인 평균 매입가",
+      "value": "7만5,424달러",
+      "note": "11월 29일 기준 85만2,500 BTC",
+      "url": "https://theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662"
+     },
+     {
+      "label": "스트래티지(MSTR) 12/4 주가",
+      "value": "64.40달러 (-9.24%)",
+      "note": "종가, 1주 -21%",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSTR?range=10d&interval=1d"
+     }
+    ],
+    "views": [
+     {
+      "label": "바닥론",
+      "text": "실현가격(시장 전체 평균 매입가) 아래로 내려간 것은 과거 약세장 바닥마다 나타난 현상이라며 매수 기회로 보는 쪽이 있다."
+     },
+     {
+      "label": "추가 하락",
+      "text": "롱 포지션 청산이 5년 만에 최대였던 만큼 레버리지 정리가 덜 끝났고, 4만2천~4만5천 달러대까지 열어 둬야 한다는 시각이 나온다."
+     },
+     {
+      "label": "과민 반응",
+      "text": "실제로 해킹된 지갑은 없고 당국도 즉각적 위협이 아니라고 밝힌 만큼 헤드라인에 대한 반응일 뿐이라는 평가도 있다."
+     },
+     {
+      "label": "유동성",
+      "text": "비트코인은 유동성에 민감해 나스닥보다 먼저 움직인다며, 같은 날 AI주와 함께 빠진 점을 위험 회피 확산 신호로 보는 쪽이 있다."
+     }
+    ],
+    "meaning": "어제는 양자 공포라는 비트코인만의 이유였지만, 오늘은 AI 주도주와 같은 날 함께 빠졌다. 위험을 줄이는 손이 자산을 가리지 않는다는 뜻이다. 주식 투자자에게 남는 물음은 1주 -17.6%의 청산이 주식 쪽 증거금과 기업 보유분(메타플래닛 매각 검토)으로 번지느냐다.",
+    "watch": [
+     "미국 비트코인 현물 ETF 일별 자금 흐름",
+     "메타플래닛·스트래티지 매도·자금 조달 공시",
+     "비트코인 양자내성 서명 전환 논의의 일정",
+     "12월 FOMC 앞 유동성 지표"
+    ],
+    "checks": [
+     {
+      "item": "비트코인 5만 달러 하회",
+      "verdict": "일치"
+     },
+     {
+      "item": "12/3 손실 실현 40억 달러 사상 최대",
+      "verdict": "엇갈림"
+     },
+     {
+      "item": "12/3 현물 ETF 7억1,560만 달러 유출",
+      "verdict": "일치"
+     },
+     {
+      "item": "메타플래닛 15% 매각 검토",
+      "verdict": "일부 일치"
+     },
+     {
+      "item": "보유 기업 강제 매도 조건 보도",
+      "verdict": "확인 안 됨"
+     },
+     {
+      "item": "보안주 12/4 버팀",
+      "verdict": "일치"
+     }
+    ],
+    "sources": [
+     {
+      "name": "신영증권 박소연",
+      "meta": "12.04 07:57 · 조회 9,616",
+      "url": "https://t.me/sypark_strategy/18126"
+     },
+     {
+      "name": "SOL ETF",
+      "meta": "12.04 07:38 · 조회 228",
+      "url": "https://t.me/soletf/3645"
+     },
+     {
+      "name": "습관이 부자를 만든다. 🧘",
+      "meta": "12.04 06:33 · 조회 3,461",
+      "url": "https://t.me/habit4117/89485"
+     },
+     {
+      "name": "변창호 코인사관학교 BCH",
+      "meta": "12.04 20:10 · 조회 2,073",
+      "url": "https://t.me/BChoSN/34540"
+     },
+     {
+      "name": "COINNESS News Feed (코인니스)",
+      "meta": "12.04 17:26 · 조회 1,339",
+      "url": "https://t.me/coinnesskr/240479"
+     },
+     {
+      "name": "📈실시간 특징주 뉴스 속보📈 [그로쓰리서치]",
+      "meta": "12.04 16:50 · 조회 635",
+      "url": "https://t.me/rocket_news1/39372"
+     }
+    ]
+   },
+   "sowhat": "비트코인이 AI주와 같은 날 빠진 것은 고유 악재가 아니라 위험 줄이기라는 뜻이다. 남은 물음은 이 매도가 주식 쪽 증거금과 기업 보유분으로 번지느냐다.",
+   "id": "h5",
+   "kicker": "핫이슈 · TOP 5",
+   "thread_name": "금리·유동성"
+  },
+  {
+   "thread": "sector-rotation",
+   "title": "나스닥 -2%인 날 헬스케어 +1.56% — 돈은 떠나지 않고 자리를 옮겼다",
+   "summary": "4일(현지시간) 나스닥이 2.37% 내린 날 헬스케어 업종 ETF는 1.56%, 필수소비재는 0.7% 올랐다. 동일가중 S&P500은 보합에 머물러 시총가중 S&P500(-1.47%)과 차이가 컸고, 러셀2000도 0.21% 내리는 데 그쳤다.",
+   "key": [
+    {
+     "label": "헬스케어 XLV",
+     "value": "+1.56%"
+    },
+    {
+     "label": "기술 XLK",
+     "value": "-3.79%"
+    },
+    {
+     "label": "하이일드 스프레드",
+     "value": "3.48%"
+    }
+   ],
+   "tickers": [
+    "XLV",
+    "XLP",
+    "RSP",
+    "XLK"
+   ],
+   "confidence": "partial",
+   "paid": null,
+   "detail": {
+    "summary": [
+     "4일(현지시간) 기술 업종 ETF(XLK)는 3.79% 내렸지만 헬스케어(XLV) 1.56%, 부동산(XLRE) 0.84%(장중), 필수소비재(XLP) 0.74%(장중)는 올랐다.",
+     "종목을 같은 비중으로 담는 동일가중 S&P500 ETF(RSP)는 장중 0.05% 내리는 데 그쳐 시총가중 S&P500(-1.47%)과 1.4%포인트 넘게 벌어졌다. 러셀2000은 -0.21%였다.",
+     "하이일드 스프레드는 3일 3.48%로 1주 전보다 낮다. 신용시장에는 위험 신호가 보이지 않는다.",
+     "다만 코스트코·암젠·P&G 등 '신고가'로 거론된 종목은 4일 장중 52주 고점 아래에 있었다. 신고가 행진은 이번 주 초까지의 이야기다."
+    ],
+    "article": [
+     "[사실] 4일(현지시간) 미국 증시에서 지수와 업종이 정반대로 움직였다. 오픈AI 매출 정체 보도에 나스닥은 2.37%, S&P500은 1.47% 내렸다. 그러나 헬스케어 업종 ETF(XLV)는 1.56%, 부동산(XLRE)은 0.84%, 필수소비재(XLP)는 0.74% 올랐다. 기술 업종 ETF(XLK)만 3.79% 떨어지며 지수를 끌어내렸다.",
+     "[사실] 시장 전체가 빠진 날이 아니었다는 증거는 지수를 만드는 방식의 차이에 있다. 500개 종목을 같은 비중으로 담는 동일가중 S&P500 ETF(RSP)는 장중 0.05% 내리는 데 그쳤다. 덩치 큰 종목일수록 비중이 큰 시총가중 S&P500과의 격차는 1.4%포인트를 넘었다. 중소형주 지수 러셀2000도 0.21% 하락으로 사실상 보합이었다.",
+     "[사실] 같은 날 발표된 11월 고용도 방어주 쪽에 힘을 보탰다. 비농업 고용이 6,000명 줄었다는 발표에 미국 10년물 국채 금리는 5.02%로 내려왔다. 금리에 민감한 부동산과 경기를 덜 타는 헬스케어·필수소비재가 동시에 오른 배경이다. 변동성지수(VIX)는 장중 20대로 올랐지만 신용시장은 차분했다. 투기등급 회사채의 가산금리인 하이일드 스프레드는 3일 3.48%로 1주 전(3.68%)보다 낮았다.",
+     "[해석] 돈은 시장을 떠난 게 아니라 AI 인프라에서 나와 옆자리로 옮겨 앉았다. 하이일드 스프레드 3.48%와 러셀2000 보합은 이번 하락이 신용 사건이 아니라 보유 비중 조정이라는 점을 보여 준다. 다만 지수에서 AI 묶음의 비중이 커서, 순환이 건강해도 지수는 내릴 수 있다는 점이 아직 덜 반영돼 있다. 한 가지는 바로잡아 둔다. 이번 주 신고가로 거론된 코스트코(1,105달러)·암젠(484달러)·P&G(175달러)는 4일 장중 52주 고점보다 1~2% 아래에 있었다. 오름세는 이어졌지만 '신고가 행진'은 이번 주 초까지의 일이다.",
+     "[해석] 순환이 계속되는지는 다음 주가 가늠자다. 동일가중 지수가 시총가중 지수를 계속 앞서는지, 하이일드 스프레드가 3%대 중반에 머무는지를 보면 된다. 10일(현지시간) 코스트코 실적과 다음 주 소비자물가(CPI)·연방공개시장위원회(FOMC)가 방어주와 금리 민감주의 다음 방향을 정할 전망이다."
+    ],
+    "numbers": [
+     {
+      "label": "헬스케어 ETF(XLV) 12/4",
+      "value": "185.36달러 (+1.56%)",
+      "note": "종가",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLV?range=10d&interval=1d"
+     },
+     {
+      "label": "기술 ETF(XLK) 12/4",
+      "value": "160.76달러 (-3.79%)",
+      "note": "장중",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLK?range=10d&interval=1d"
+     },
+     {
+      "label": "동일가중 S&P500(RSP) 12/4",
+      "value": "-0.05%",
+      "note": "장중, 시총가중 S&P500 종가 -1.47%",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/RSP?range=10d&interval=1d"
+     },
+     {
+      "label": "러셀2000 12/4",
+      "value": "2,772.90 (-0.21%)",
+      "note": "장중",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ERUT?range=10d&interval=1d"
+     },
+     {
+      "label": "하이일드 스프레드",
+      "value": "3.48%",
+      "note": "12/3 기준, 1주 전 3.68%",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
+     },
+     {
+      "label": "코스트코 12/4 주가",
+      "value": "1,105.04달러",
+      "note": "종가, 52주 고점 1,123.67달러",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/COST?range=10d&interval=1d"
+     }
+    ],
+    "views": [
+     {
+      "label": "주도주 교체",
+      "text": "AI 인프라가 쉬는 동안 헬스케어·소비·경기민감주가 오르는 흐름이 이어져 주도주가 바뀌는 중이라는 시각이 있다."
+     },
+     {
+      "label": "방어",
+      "text": "고용 감소와 AI 수요 의심이 겹친 날 방어주로 피신한 것일 뿐, 경기 낙관에 기댄 순환은 아니라는 반론도 나온다."
+     },
+     {
+      "label": "계절성",
+      "text": "S&P500이 12월에 3년 연속 하락한 적은 없다며, 매일 저가 매수가 들어오는 점을 긍정적으로 보는 쪽도 있다."
+     }
+    ],
+    "meaning": "돈은 시장을 떠난 게 아니라 AI 인프라에서 나와 옆자리로 옮겨 앉았다. 동일가중 S&P500과 러셀2000이 보합권에 머물고 하이일드 스프레드가 3.48%로 조용한 것은 이번 하락이 신용 사건이 아니라 보유 비중 조정이라는 점을 보여 준다. 다만 신고가 행진은 12/3까지의 이야기이고 12/4에는 방어주도 고점 바로 아래에서 버틴 정도였다. 순환이 건강해도 AI 묶음의 비중 탓에 지수는 내릴 수 있다는 점은 아직 덜 반영돼 있다.",
+    "watch": [
+     "12.10 코스트코 실적",
+     "다음 주 미국 CPI·FOMC",
+     "동일가중 대 시총가중 S&P500 격차",
+     "하이일드 스프레드 3%대 중반 유지 여부"
+    ],
+    "checks": [
+     {
+      "item": "12/4 헬스케어·필수소비재 강세",
+      "verdict": "일치"
+     },
+     {
+      "item": "러셀2000 보합",
+      "verdict": "일치"
+     },
+     {
+      "item": "코스트코·P&G·암젠 신고가",
+      "verdict": "엇갈림"
+     },
+     {
+      "item": "하이일드 스프레드 3.48%",
+      "verdict": "일치"
+     },
+     {
+      "item": "VIX 장중 20.49",
+      "verdict": "일부 일치"
+     },
+     {
+      "item": "신고가·신저가 종목 수",
+      "verdict": "확인 안 됨"
+     }
+    ],
+    "sources": [
+     {
+      "name": "그로쓰리서치(Growth Research) [독립리서치]",
+      "meta": "12.04 08:48 · 조회 2,566",
+      "url": "https://t.me/growthresearch/31771"
+     },
+     {
+      "name": "매경 월가월부",
+      "meta": "12.04 23:54 · 조회 230",
+      "url": "https://t.me/mkglobalinvest/7514"
+     }
+    ]
+   },
+   "x": [
+    "https://x.com/macropaperr/status/2128466223184961721",
+    "https://x.com/Barchart/status/2128745509904945541"
+   ],
+   "sowhat": "지수가 내린 날에도 시장의 절반은 버텼다. 지수 하락을 시장 전체의 약세로 읽으면 틀리는 날이었다.",
+   "id": "h6",
+   "kicker": "핫이슈 · TOP 6",
+   "thread_name": "섹터 순환"
+  },
+  {
+   "title": "앤트로픽 나스닥100 편입, 엿새 앞 락업 해제가 변수",
+   "summary": "나스닥이 앤트로픽(ANT)을 12월 21일 개장 전 나스닥100에 넣는다고 공식 발표했다. 엿새 앞선 15일에는 최대 3억 300만 주의 매도 제한이 풀려, 지수 추종 매수(JP모건 추정 약 127억 달러)와 풀린 물량이 같은 주에 맞부딪친다.",
+   "key": [
+    {
+     "label": "편입 효력",
+     "value": "12/21 개장 전"
+    },
+    {
+     "label": "12/15 락업 해제",
+     "value": "최대 3억 300만 주"
+    },
+    {
+     "label": "공모가 대비(12/4 장중)",
+     "value": "+45%"
+    }
+   ],
+   "tickers": [
+    "ANT",
+    "QQQ"
+   ],
+   "confidence": "confirmed",
+   "thread": "ai-monetization",
+   "sowhat": "12월 15일부터 21일까지 앤트로픽 주가는 사업이 아니라 풀리는 물량과 지수 매수의 힘겨루기를 보여 줄 뿐이다.",
+   "paid": null,
+   "detail": {
+    "summary": [
+     "나스닥은 12월 3일 앤트로픽을 '패스트 엔트리(신규 상장 대형주 조기 편입)' 규정에 따라 12월 21일 개장 전 나스닥100에 넣는다고 발표했다. 상장 약 한 달 만이다.",
+     "나머지 편입·편출 종목은 12월 11일 장 마감 뒤 연례 정기 변경과 함께 나온다. 코어위브·네비우스가 빠질 것이라는 전망도 있지만 나스닥은 아직 밝히지 않았다.",
+     "편입 엿새 전인 12월 15일 최대 3억 300만 주의 락업(상장 뒤 일정 기간 주식을 팔지 못하게 묶어 둔 약속)이 풀린다. 공모 물량(약 9억 8,000만 주)의 3분의 1 가까운 규모다.",
+     "지수 추종 매수 추정은 JP모건 약 127억 달러, 다른 추정 약 60억 달러로 두 배 차이가 난다. 오픈AI 악재가 덮친 12월 4일에도 앤트로픽은 4.10% 올랐다."
+    ],
+    "article": [
+     "[사실] 나스닥은 12월 3일(현지시간) 앤트로픽(ANT)을 12월 21일 개장 전 나스닥100 지수에 편입한다고 발표했다. 신규 상장 대형주를 정기 변경을 기다리지 않고 넣는 '패스트 엔트리' 규정을 적용했고, 11월 18일 공모가 83달러에 상장한 지 약 한 달 만이다. 나스닥100을 따르는 투자 상품은 200개가 넘고 운용 자산은 8,000억 달러 이상이다. 다른 편입·편출 종목을 포함한 정기 변경 결과는 12월 11일 장 마감 뒤 나온다.",
+     "[사실] 변수는 편입 엿새 전에 풀리는 물량이다. 최종 투자설명서 기준으로 12월 15일 최대 3억 300만 주(A주 1억 7,400만 주, 전략적 투자자에게 준 N주 1억 2,900만 주)의 매도 제한이 풀린다. 공모 물량 약 9억 8,000만 주와 비교하면 3분의 1에 가깝다. 락업은 모두 23차례에 걸쳐 풀리게 짜여 있고, 지분 0.5%를 넘는 대주주는 2027년 3분기 실적 발표나 상장 365일째까지 기다려야 한다. 아마존과 구글 같은 대형 주주는 이번 물량과 거리가 멀다는 뜻이다.",
+     "[사실] 지수 편입에 따른 매수 규모 추정은 엇갈린다. JP모건은 11월 30일 종가(106.45달러)를 기준으로 추종 자금이 약 127억 달러어치를 사야 한다고 봤다고 로이터가 전했다. 반면 유통 주식이 적어 지수 비중이 제한된다는 점을 들어 전체 매수를 약 60억 달러, 인베스코 QQQ 몫은 45억 달러 미만으로 잡은 추정도 있다. 낮게 잡으면 15일에 풀리는 물량 가치의 5분의 1 수준에 그친다.",
+     "[해석] 주가는 이미 기대를 상당 부분 반영했다. 앤트로픽은 12월 3일 8.28% 오른 121.04달러로 마감해 사상 최고가를 새로 썼고, 공모가보다 45% 높은 수준이다. 오픈AI 매출 목표 미달 보도로 엔비디아·코어위브가 크게 밀린 12월 4일에도 126달러로 4.10% 올랐다. 'AI로 돈 벌기에 실패했다'는 이야기가 업계 전체가 아니라 회사마다 다르게 적용된다는 반례로 읽힌다. 다만 앞으로 2주의 값은 실적보다 수급이 먼저 정한다.",
+     "[해석] 볼 일정은 셋이다. 12월 11일 정기 변경 발표에서 코어위브·네비우스가 빠지는지, 12월 15일 락업 해제 당일 거래량, 그리고 지수 펀드가 실제로 사들이는 12월 18일 금요일 종가다. 이 구간의 주가를 앤트로픽 사업의 성적표로 읽으면 틀리기 쉽다. 해제 물량이 쏟아져 내려도, 지수 매수에 끌려 올라가도 사업 가치와는 다른 이야기다."
+    ],
+    "numbers": [
+     {
+      "label": "앤트로픽 나스닥100 편입 효력",
+      "value": "12월 21일 개장 전",
+      "note": "나스닥 12/3 발표",
+      "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual"
+     },
+     {
+      "label": "앤트로픽 12/15 락업 해제 최대 물량",
+      "value": "3억 300만 주",
+      "note": "A주+N주 합계",
+      "url": "https://cryptobriefing.com/anthropic-303m-share-unlock-december-15/"
+     },
+     {
+      "label": "JP모건 지수 추종 매수 추정",
+      "value": "약 127억 달러",
+      "note": "11/30 종가 기준",
+      "url": "https://fourweekmba.com/ai-jpm-sees-12-7b-index-buying-if-anthropic-joins-nasdaq-100/"
+     },
+     {
+      "label": "나스닥100 추종 운용 자산",
+      "value": "8,000억 달러 이상",
+      "note": "상품 200개 이상",
+      "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual"
+     },
+     {
+      "label": "앤트로픽 주가",
+      "value": "126.00달러 (+4.10%)",
+      "note": "12/4 장중",
+      "url": "https://finance.yahoo.com/quote/ANT/"
+     },
+     {
+      "label": "앤트로픽 공모가",
+      "value": "83달러",
+      "note": "11/18 상장",
+      "url": "https://cryptobriefing.com/anthropic-303m-share-unlock-december-15/"
+     }
+    ],
+    "views": [
+     {
+      "label": "낙관",
+      "text": "QQQ 등 지수 추종 자금이 편입일에 시장가로 사야 해 대규모 매수 수요가 생긴다는 시각이다."
+     },
+     {
+      "label": "신중",
+      "text": "유통 주식이 적어 지수 비중이 제한되고, 15일 풀리는 물량이 지수 매수보다 클 수 있다는 지적이다."
+     },
+     {
+      "label": "기타",
+      "text": "보안 이슈로 하이퍼스케일러가 오를 것으로 봤으나 앤트로픽을 선두로 AMD·네오클라우드·메모리가 올랐다는 관찰도 나왔다."
+     }
+    ],
+    "meaning": "오픈AI 악재와 같은 날 나온 소식이라, 'AI 수익화 전체의 실패'가 아니라 '회사별로 갈린다'는 반례가 된다. 다만 이 구간의 값은 실적보다 수급(락업 해제 물량 대 지수 편입 매수)이 먼저 정한다. 12/15~12/21의 주가를 사업 성적표로 읽으면 틀리기 쉽다.",
+    "background": "앤트로픽은 11월 18일 공모가 83달러, 조달액 약 810억 달러로 역대 최대 공모를 치렀다. 상장 초기 유통 주식은 전체의 7~8% 수준으로 추정된다.",
+    "watch": [
+     "12/11 장 마감 뒤 나스닥100 정기 변경 발표(코어위브·네비우스 편출 여부)",
+     "12/15 락업 해제(최대 3억 300만 주) 당일 거래량",
+     "12/18 금요일 종가 — 지수 펀드 매수일",
+     "12/21 개장 전 편입 효력"
+    ],
+    "checks": [
+     {
+      "item": "12/21 개장 전 나스닥100 편입",
+      "verdict": "일치"
+     },
+     {
+      "item": "편입 반영일 12/18이라는 자료",
+      "verdict": "엇갈림"
+     },
+     {
+      "item": "12/15 최대 3억 300만 주 락업 해제",
+      "verdict": "일치"
+     },
+     {
+      "item": "지수 매수 120억 달러 이상",
+      "verdict": "엇갈림"
+     },
+     {
+      "item": "주가 공모가 대비 약 45% 높음",
+      "verdict": "일치"
+     },
+     {
+      "item": "12/4 오픈AI 보도에도 보합권",
+      "verdict": "일치"
+     }
+    ],
+    "sources": [
+     {
+      "name": "[삼성 이영진] 글로벌 AI/SW",
+      "meta": "12.04 10:05 · 조회 12,385",
+      "url": "https://t.me/Samsung_Global_AI_SW/5222"
+     },
+     {
+      "name": "[하나증권 ETF] 박승진",
+      "meta": "12.04 10:43 · 조회 6,136",
+      "url": "https://t.me/globaletfi/22973"
+     },
+     {
+      "name": "한화PLUS 김수연",
+      "meta": "12.04 10:03 · 조회 2,605",
+      "url": "https://t.me/haribo_market/1186"
+     },
+     {
+      "name": "연수르 해외주식",
+      "meta": "12.04 12:41 · 조회 956",
+      "url": "https://t.me/yeonsour/6080"
+     }
+    ]
+   },
+   "id": "h7",
+   "kicker": "핫이슈 · TOP 7",
+   "thread_name": "AI 수익화"
+  },
+  {
+   "title": "네비우스 뉴저지 지연, 돈보다 전력이 먼저 막혔다",
+   "summary": "네비우스가 마이크로소프트에 줄 뉴저지 바이넬랜드 용량 가운데 나머지를 2027년 2분기로 미뤘고, 연간 반복 매출 70억 달러 돌파 시점도 12월에서 2월로 늦췄다. 300MW 캠퍼스는 허가 없이 돌린 가스 발전기 62대로 100만 달러 넘는 벌금을 맞았고 주민 소송까지 겹쳤다.",
+   "key": [
+    {
+     "label": "MS 나머지 용량",
+     "value": "2027년 2분기"
+    },
+    {
+     "label": "ARR 70억 달러 돌파",
+     "value": "12월→2월"
+    },
+    {
+     "label": "네비우스 12/4 장중",
+     "value": "-9.20%"
+    }
+   ],
+   "tickers": [
+    "NBIS",
+    "CRWV",
+    "MSFT",
+    "BE"
+   ],
+   "confidence": "partial",
+   "thread": "power-grid",
+   "sowhat": "네오클라우드는 고객이 돈을 못 낼 위험과 전기가 제때 안 들어올 위험을 한 장부에 함께 지고 있다.",
+   "paid": null,
+   "detail": {
+    "summary": [
+     "네비우스는 11월 12일 실적 발표에서 마이크로소프트에 줄 바이넬랜드 용량 가운데 절반 남짓만 올해 말까지 넘기고, 나머지는 2027년 2분기로 미룬다고 밝혔다.",
+     "연간 반복 매출 70억 달러 돌파 시점을 12월에서 2월로 늦췄고 2026년 매출은 30억~34억 달러 범위의 하단을 예상했다.",
+     "원인은 칩이 아니라 전기다. 현장 운영사 DataOne은 허가 없이 가스 발전기 62대를 돌려 뉴저지 환경보호국에서 100만 달러가 넘는 벌금을 맞았고, 블룸에너지 연료전지로 바꾸는 중이다.",
+     "오픈AI 매출 보도가 겹친 12월 4일 네비우스는 장중 9.2%, 코어위브는 종가 기준 12.23% 밀렸다."
+    ],
+    "article": [
+     "[사실] 네비우스(NBIS)의 뉴저지 바이넬랜드 데이터센터가 전력 문제로 일정이 밀렸다. 회사는 11월 12일 3분기 실적을 내며 마이크로소프트와 맺은 최대 194억 달러 계약 용량 가운데 절반 남짓만 올해 말까지 넘기고, 나머지는 2027년 2분기로 넘어간다고 밝혔다. 9월 말 64억 달러였던 연간 반복 매출(ARR)이 70억 달러를 넘는 시점도 12월에서 2월로 두 달 늦췄고, 2026년 매출은 30억~34억 달러 범위의 하단을 예상했다.",
+     "[사실] 회사가 든 이유는 현장을 소유·운영하는 DataOne이 임시 발전 설비를 예상보다 일찍 철거했다는 것이다. 그 임시 설비가 문제였다. 뉴저지 환경보호국은 9월 DataOne이 허가 없이 가스 발전기 62대를 돌렸다며 100만 달러가 넘는 벌금을 매겼다. 300MW 규모로 계획된 캠퍼스는 블룸에너지 연료전지를 주 전원으로 바꾸고 있다. 한 반도체 조사기관은 허가받은 현장 발전 용량이 약 80MW, 전력망 공급은 25MW에 그쳤다고 분석했지만 회사가 확인한 숫자는 아니다.",
+     "[사실] 법적 압박도 쌓였다. 인근 주민들은 5월 소음을 이유로 DataOne을 상대로 연방법원에 집단소송을 냈고, 환경단체는 10월 청정대기법 위반으로 DataOne과 네비우스를 제소하겠다고 통보했다. 주민들이 12월 3일 마이크로소프트까지 피고에 넣어 새 집단소송을 냈다는 분석도 나왔으나 공식 보도로는 확인되지 않았다. 계약상 마이크로소프트는 일정이 어긋나고 대체 용량이 없으면 유예 기간 뒤 해당 서비스를 끊을 수 있고, 늦은 납품에는 위약금이 붙는다.",
+     "[해석] 같은 날 시장은 수요 쪽 악재(오픈AI 매출 목표 미달)와 공급 쪽 악재(제때 못 짓는 데이터센터)를 함께 받았다. 12월 4일 장중 네비우스는 9.2%, 코어위브는 종가 기준 12.23% 떨어졌다. 네오클라우드(AI 전용 클라우드 업체)는 고객의 지급 능력과 전력 인허가라는 두 위험을 동시에 지는 자리라는 점이 드러났다. 입주 날짜는 잡아 놓았는데 전기가 들어오지 않는 새 아파트와 비슷하다. 네비우스는 고객 선지급금과 계약을 담보로 한 대출로 투자 자금을 대는데, 공사가 밀리면 매출 인식만 늦어지는 게 아니라 그 용량을 근거로 빌린 돈의 상환 일정까지 압박을 받는다.",
+     "[해석] 회사는 직접 짓는 데이터센터는 일정대로거나 앞서 있다고 강조한다. 반면 블룸버그는 마이크로소프트가 네비우스·IREN·Nscale 등 제3자가 운영하는 사업의 감독을 강화하고 있다고 보도했다. 12월 11일 나스닥100 정기 변경에서 코어위브·네비우스가 빠질 수 있다는 전망까지 겹쳐 있다. 연료전지 전환 속도와 2월 ARR 70억 달러 달성 여부가 다음 확인 지점이다."
+    ],
+    "numbers": [
+     {
+      "label": "네비우스·마이크로소프트 계약 규모",
+      "value": "최대 194억 달러",
+      "note": "바이넬랜드 용량",
+      "url": "https://letsdatascience.com/news/nebius-plans-40-billion-2027-spend-amid-microsoft-delays-2b2511a7"
+     },
+     {
+      "label": "네비우스 2026년 매출 전망",
+      "value": "30억~34억 달러 하단",
+      "note": "11/12 발표",
+      "url": "https://www.stocktitan.net/articles/nebius-q3-2026-earnings-revenue-arr-targets"
+     },
+     {
+      "label": "네비우스 9월 말 ARR",
+      "value": "64억 달러",
+      "note": "70억 돌파 2월 예상",
+      "url": "https://www.stocktitan.net/articles/nebius-q3-2026-earnings-revenue-arr-targets"
+     },
+     {
+      "label": "바이넬랜드 캠퍼스 전력 규모",
+      "value": "300MW",
+      "note": "계획 기준",
+      "url": "https://whyy.org/articles/vineland-data-center-fined/"
+     },
+     {
+      "label": "무허가 가스 발전기 벌금",
+      "value": "100만 달러 이상",
+      "note": "뉴저지 환경보호국 9월",
+      "url": "https://whyy.org/articles/vineland-data-center-fined/"
+     },
+     {
+      "label": "네비우스 주가",
+      "value": "104.28달러 (-9.20%)",
+      "note": "12/4 장중",
+      "url": "https://finance.yahoo.com/quote/NBIS/"
+     }
+    ],
+    "views": [
+     {
+      "label": "신중",
+      "text": "뉴저지 일정은 처음부터 밀리고 있었고 2026년 말 ARR 70억~90억 달러 목표는 지나치게 낙관적이었다는 평가다. 처음 50MW에 4개월을 잡았지만 10~11개월이 걸렸다고 봤다."
+     },
+     {
+      "label": "회사",
+      "text": "지연은 제3자 운영 현장의 일이고, 직접 짓는 데이터센터는 일정대로거나 앞서 있으며 연료전지 첫 설비가 이미 전기를 만들고 있다는 입장이다."
+     },
+     {
+      "label": "중립",
+      "text": "AI는 거대한 기업 가치를 만들었지만 필요한 전기를 만드는 법은 아직 찾지 못했다는 지적이 나왔다."
+     }
+    ],
+    "meaning": "수요가 흔들린다는 소식(오픈AI)과 공급이 제때 지어지지 못한다는 소식이 같은 날 나왔다. 네오클라우드는 고객 신용과 전력 인허가라는 두 위험을 함께 지는 자리다. 지연이 매출 인식 시점뿐 아니라 그 용량을 담보로 빌린 돈의 상환 일정까지 민다는 점은 아직 덜 읽혔다(허가 전력 수치는 외부 분석이고 회사가 확인한 숫자는 아니다).",
+    "background": "네비우스는 2025년 10월 마이크로소프트와 바이넬랜드 데이터센터 전용 용량 공급 계약(최대 194억 달러)을 맺었다. 2026년 설비투자는 약 270억 달러로 기존 범위(200억~250억 달러)보다 늘렸다.",
+    "watch": [
+     "12/11 나스닥100 정기 변경(코어위브·네비우스 편출 여부)",
+     "바이넬랜드 블룸에너지 연료전지 가동 속도",
+     "2027년 2월 ARR 70억 달러 돌파 여부",
+     "주민 집단소송·환경단체 청정대기법 소송 진행"
+    ],
+    "checks": [
+     {
+      "item": "MS 나머지 용량 2027년 2분기로",
+      "verdict": "일치"
+     },
+     {
+      "item": "ARR 70억 달러 시점 12월→2월",
+      "verdict": "일치"
+     },
+     {
+      "item": "가스 발전기 62대·벌금 100만 달러↑",
+      "verdict": "일치"
+     },
+     {
+      "item": "허가 80MW·전력망 25MW",
+      "verdict": "확인 안 됨"
+     },
+     {
+      "item": "12/3 주민 집단소송(MS 포함)",
+      "verdict": "일부 일치"
+     },
+     {
+      "item": "12/4 네비우스·코어위브 급락",
+      "verdict": "일치"
+     }
+    ],
+    "sources": [
+     {
+      "name": "퀄리티기업연구소",
+      "meta": "12.04 12:28 · 조회 798",
+      "url": "https://t.me/QualityInvestingLaboratory/21758"
+     }
+    ]
+   },
+   "id": "h8",
+   "kicker": "핫이슈 · TOP 8",
+   "thread_name": "전력·데이터센터 인프라"
+  }
+ ],
+ "macro": {
+  "indicators": [
+   {
+    "label": "미 10년물",
+    "value": "5.02%",
+    "change": "-0.05%p",
+    "key": "us10y"
+   },
+   {
+    "label": "달러인덱스",
+    "value": "104.93",
+    "change": "-0.11%",
+    "key": "dxy"
+   },
+   {
+    "label": "원/달러",
+    "value": "1,317.19",
+    "change": "-0.63%",
+    "key": "usdkrw"
+   },
+   {
+    "label": "S&P 500",
+    "value": "7,297.07",
+    "change": "-1.47%",
+    "key": "spx"
+   },
+   {
+    "label": "나스닥",
+    "value": "24,187",
+    "change": "-2.37%",
+    "key": "ixic"
+   },
+   {
+    "label": "VIX",
+    "value": "21.82",
+    "change": "+18.20%",
+    "key": "vix"
+   },
+   {
+    "label": "WTI",
+    "value": "$83.09",
+    "change": "-1.51%",
+    "key": "wti"
+   },
+   {
+    "label": "금",
+    "value": "$3,808.40",
+    "change": "+0.99%",
+    "key": "gold"
+   },
+   {
+    "label": "비트코인",
+    "value": "$48,427",
+    "change": "-8.21%",
+    "key": "btc"
+   },
+   {
+    "label": "코스피",
+    "value": "5,241.55",
+    "change": "-5.01%",
+    "key": "kospi"
+   },
+   {
+    "label": "하이일드 스프레드",
+    "value": "3.48%",
+    "change": "-0.03%p",
+    "key": "tc_hy",
+    "asof": "12/03",
+    "source": "현황판"
+   }
+  ],
+  "items": [
+   {
+    "category": "연준",
+    "title": "FOMC 나흘 앞 — 고용 -6천 명에도 12월 인상 확률 92.6%",
+    "now": "11월 비농업 고용이 6천 명 줄었지만, CME 페드워치의 12월 0.25%p 인상 확률은 발표 뒤에도 92.6%였고 동결 확률은 0%였다. 시장은 고용보다 10월 근원 PCE(식품·에너지를 뺀 개인소비지출 물가) 3.3%에 더 무게를 뒀다.",
+    "read": "12월 인상은 이미 가격에 반영됐고, 남은 변수는 1월에 한 번 더 올리느냐다. 고용 부진으로 식은 것은 내년 추가 인상 기대 정도다.",
+    "next": "12.9(한국 10일 새벽) FOMC 결정·워시 의장 회견",
+    "confidence": "confirmed",
+    "series": [
+     "lq_effr_level",
+     "us10y"
+    ],
+    "key": [
+     {
+      "label": "12월 0.25%p 인상",
+      "value": "92.6%"
+     },
+     {
+      "label": "0.5%p 인상",
+      "value": "7.4%"
+     },
+     {
+      "label": "동결",
+      "value": "0%"
+     },
+     {
+      "label": "10월 근원 PCE",
+      "value": "3.3%"
+     }
+    ],
+    "detail": {
+     "summary": [
+      "4일 고용보고서 뒤 CME 페드워치의 12월 0.25%p 인상 확률은 92.6%, 0.5%p는 7.4%, 동결은 0%였다.",
+      "고용은 6천 명 줄었지만 실업률이 4.0%로 내려가 '경기가 급히 식는다'는 신호로 읽히지 않았다.",
+      "인상을 떠받치는 것은 물가다. 10월 PCE 물가는 1년 전보다 3.8%, 근원 PCE는 3.3% 올랐다.",
+      "다음 관심은 1월이다. 1월 회의까지 누적 0.5%p 이상 오를 확률은 67.8%로 집계됐다."
+     ],
+     "article": [
+      "미국 11월 고용이 예상과 달리 줄었지만 다음 주 연준의 금리 인상 전망은 거의 그대로였다. 미 노동통계국이 4일(현지시간) 발표한 11월 비농업 고용은 6천 명 감소했다. CME 페드워치 집계로 발표 뒤 12월 회의의 0.25%p 인상 확률은 92.6%, 0.5%p 인상은 7.4%였고 동결 확률은 0%였다. 금리를 올린다는 데는 이견이 없고, 폭만 갈린 셈이다.",
+      "고용 숫자가 인상 기대를 꺾지 못한 이유는 두 가지다. 일자리는 줄었는데 실업률은 4.0%로 오히려 내려갔고, 시간당 임금은 1년 전보다 3.0% 올랐다. 물가는 더 끈질기다. 10월 PCE 물가는 1년 전보다 3.8%, 연준이 중시하는 근원 PCE는 3.3% 올랐다. 물가가 목표치 2%와 거리가 먼데 고용 한 달치로 방향을 틀기는 어렵다고 시장은 판단했다.",
+      "그래도 고용보고서가 남긴 흔적은 있다. 로이터는 고용 발표 뒤 2027년 추가 인상 기대가 조금 식었다고 전했다. 9·10월 고용이 합계 7만 8천 명 하향 수정된 점도 노동시장이 생각보다 일찍 식고 있다는 근거로 거론된다. 1월 회의까지 누적 0.5%p 이상 오를 확률은 67.8%로, 시장은 여전히 인상이 12월 한 번에 그치지 않을 가능성을 크게 본다.",
+      "연준 실효금리는 2일 기준 3.89%다. KB증권 이은택 전략가는 2025년 9월 증시 랠리가 연준의 금리 인하 전환에서 시작됐다며, 지금 주식시장이 한 번 더 크게 오르려면 결국 연준의 방향 전환이 필요하다고 짚었다. 인상이 이어지는 동안에는 주가 반등에도 한계가 있다는 뜻으로 읽힌다.",
+      "연방공개시장위원회(FOMC)는 8~9일(현지시간) 회의를 열고 9일 오후 2시, 한국 시간 10일 새벽 4시에 결정을 발표한다. 인상 폭보다 워시 의장이 1월 이후 경로를 어떻게 말하느냐가 금리와 주가를 함께 움직일 것으로 보인다."
+     ],
+     "numbers": [
+      {
+       "label": "12월 0.25%p 인상 확률",
+       "value": "92.6%",
+       "note": "CME 페드워치, 12/4",
+       "url": "https://en.bloomingbit.io/feed/news/125915"
+      },
+      {
+       "label": "12월 0.5%p 인상 확률",
+       "value": "7.4%",
+       "note": "동결 0%, 12/4",
+       "url": "https://en.bloomingbit.io/feed/news/125915"
+      },
+      {
+       "label": "1월까지 누적 0.5%p↑ 확률",
+       "value": "67.8%",
+       "note": "CME 페드워치",
+       "url": "https://www.tradingkey.com/analysis/commodities/metal/262335505-us-december-fomc-preview-weak-payrolls-fed-hike-expectations-gold-tradingkey"
+      },
+      {
+       "label": "10월 근원 PCE(전년비)",
+       "value": "3.3%",
+       "note": "PCE 전체 3.8%",
+       "url": "https://www.tradingkey.com/analysis/commodities/metal/262335505-us-december-fomc-preview-weak-payrolls-fed-hike-expectations-gold-tradingkey"
+      },
+      {
+       "label": "11월 비농업 고용",
+       "value": "-6천 명",
+       "note": "실업률 4.0%",
+       "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+      },
+      {
+       "label": "연준 실효금리",
+       "value": "3.89%",
+       "note": "12/2 관측, 증시현황판",
+       "url": "https://hangseokemail-spec.github.io/seoks/"
+      }
+     ],
+     "views": [
+      {
+       "label": "매파",
+       "text": "고용 한 달치로는 추세를 판단할 수 없고, 다음 주 인상은 예정대로 갈 것이라는 시각이 우세하다."
+      },
+      {
+       "label": "신중",
+       "text": "9·10월 고용이 크게 하향 수정된 만큼 1월 추가 인상은 장담하기 어렵다는 평가도 나온다."
+      },
+      {
+       "label": "주식 관점",
+       "text": "증시가 다시 크게 오르려면 결국 연준의 방향 전환이 필요하다는 증권가 시각(이은택 KB증권)이 있다."
+      }
+     ],
+     "checks": [
+      {
+       "item": "11월 고용 -6천 명·실업률 4.0%",
+       "verdict": "일치"
+      },
+      {
+       "item": "12월 0.25%p 인상 확률 90%대",
+       "verdict": "일부 일치"
+      },
+      {
+       "item": "12월 인상 전부 반영",
+       "verdict": "일치"
+      },
+      {
+       "item": "FOMC 결정 12월 9일",
+       "verdict": "일치"
+      }
+     ],
+     "watch": [
+      "12.9 FOMC 결정과 점도표(한국 10일 04:00)",
+      "1월 인상 확률 변화",
+      "12월 소비자물가"
+     ],
+     "sources": [
+      {
+       "name": "회색인간의 매크로 + 투자",
+       "meta": "12.04 23:06 · 조회 1,242",
+       "url": "https://t.me/mistergray_11/25632"
+      },
+      {
+       "name": "미 노동통계국 고용보고서",
+       "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+      },
+      {
+       "name": "CME 페드워치 인용 보도",
+       "url": "https://en.bloomingbit.io/feed/news/125915"
+      },
+      {
+       "name": "트레이딩키 FOMC 미리보기",
+       "url": "https://www.tradingkey.com/analysis/commodities/metal/262335505-us-december-fomc-preview-weak-payrolls-fed-hike-expectations-gold-tradingkey"
+      },
+      {
+       "name": "로이터 외환 시황",
+       "url": "https://www.marketscreener.com/news/dollar-drops-after-jobs-report-but-still-up-for-the-week-ce7851d2dd8ff12d"
+      }
+     ]
+    },
+    "id": "m1",
+    "kicker": "매크로 · 연준"
+   },
+   {
+    "category": "금리",
+    "title": "고용 감소에도 10년물 5.0%대 — 하루 5bp만 내렸다",
+    "now": "미 10년물은 4일 5.02%로 전날보다 0.05%p 내리는 데 그쳤다. 1일부터 나흘째 5% 위다.",
+    "read": "채권시장은 '나쁜 고용'보다 '끈질긴 물가와 남은 인상'에 주목했다. 금리가 5% 위에 머무는 동안 성장주의 몸값 부담은 줄지 않는다.",
+    "next": "12.9 FOMC · 12월 국채 입찰",
+    "confidence": "confirmed",
+    "series": [
+     "us10y"
+    ],
+    "key": [
+     {
+      "label": "10년물(장중)",
+      "value": "5.02%"
+     },
+     {
+      "label": "하루 변화",
+      "value": "-0.05%p"
+     },
+     {
+      "label": "5% 위",
+      "value": "나흘째"
+     },
+     {
+      "label": "10년-2년(12/3)",
+      "value": "0.22%p"
+     }
+    ],
+    "detail": {
+     "summary": [
+      "미 10년물 금리는 4일 5.02%로 전날(5.08%·재무부 기준)보다 소폭 내렸다.",
+      "5년물은 4.86%로 0.06%p, 30년물은 5.38%로 0.04%p 내려 하락 폭이 크지 않았다.",
+      "실업률 하락, 임금 3.0% 상승, 근원 PCE 3.3%, 12월 인상 확정적 — 금리를 끌어내릴 재료가 약했다.",
+      "10년물은 1일 5.06%로 5%를 넘긴 뒤 나흘째 5% 위에 머물고 있다."
+     ],
+     "article": [
+      "미국 고용이 예상과 달리 줄었는데도 국채 금리는 크게 내리지 않았다. 4일(현지시간) 10년물 국채 금리는 5.02% 안팎으로 전날보다 0.05%p가량 낮았다. 5년물은 4.86%, 30년물은 5.38%로 각각 0.06%p, 0.04%p 내렸다.",
+      "미 재무부 집계로 10년물은 1일 5.06%, 2일 5.07%, 3일 5.08%로 사흘 연속 5%를 넘었고, 4일에도 5% 위를 지켜 나흘째가 됐다. 11월 말까지 4.9%대였던 금리가 한 주 만에 다시 5%대로 올라섰다. 3일 기준 2년물은 4.86%로, 10년물과의 차이는 0.22%p다.",
+      "금리가 덜 내린 이유는 고용보고서 안에 있었다. 일자리는 줄었지만 실업률은 4.0%로 내려갔고 임금은 1년 전보다 3.0% 올랐다. 10월 근원 PCE 물가도 3.3%로 목표치와 거리가 멀다. 다음 주 연준의 인상이 사실상 확정된 만큼, 단기 금리를 끌어내릴 여지도 크지 않았다.",
+      "시장에서는 5%대 장기 금리가 주식의 가장 큰 부담이라는 지적이 꾸준하다. 금리는 주식에 중력처럼 작용한다. 금리가 높으면 먼 미래 이익의 현재 가치가 줄어 기술주처럼 기대가 큰 종목부터 값이 깎인다. 4일 나스닥이 2% 넘게 빠진 날에도 금리가 버팀목이 되지 못했다는 점이 부담을 키웠다.",
+      "다음 관심은 9일 FOMC다. 연준이 1월 이후 추가 인상 가능성을 열어 두면 10년물이 다시 5.1% 위로 오를 수 있고, 인상 마무리를 시사하면 5% 아래로 내려올 계기가 된다."
+     ],
+     "numbers": [
+      {
+       "label": "미 10년물(4일 장중)",
+       "value": "5.02%",
+       "note": "전날 대비 -0.05%p",
+       "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?range=10d&interval=1d"
+      },
+      {
+       "label": "미 10년물(3일 종가)",
+       "value": "5.08%",
+       "note": "재무부 기준",
+       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+      },
+      {
+       "label": "미 2년물(3일 종가)",
+       "value": "4.86%",
+       "note": "재무부 기준",
+       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+      },
+      {
+       "label": "미 5년물(4일 장중)",
+       "value": "4.86%",
+       "note": "전날 대비 -0.06%p",
+       "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EFVX?range=10d&interval=1d"
+      },
+      {
+       "label": "미 30년물(4일 장중)",
+       "value": "5.38%",
+       "note": "전날 대비 -0.04%p",
+       "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETYX?range=10d&interval=1d"
+      },
+      {
+       "label": "미 10년물(증시현황판)",
+       "value": "5.07%",
+       "note": "12/2 관측, 1주 +0.16%p",
+       "url": "https://hangseokemail-spec.github.io/seoks/"
+      }
+     ],
+     "views": [
+      {
+       "label": "신중",
+       "text": "실업률이 내려가고 임금이 3%대로 오르는 한 장기 금리가 크게 내리기 어렵다는 시각이다."
+      },
+      {
+       "label": "낙관",
+       "text": "고용 하향 수정이 이어지면 내년 인상 경로가 짧아지고 금리도 정점을 지날 수 있다는 기대가 있다."
+      },
+      {
+       "label": "주식 관점",
+       "text": "10년물 5%는 성장주 가치평가의 상한선처럼 작용해, 금리가 내려오기 전까지 기술주 반등이 제한된다는 지적이 나온다."
+      }
+     ],
+     "checks": [
+      {
+       "item": "10년물 12/1~3 5% 위",
+       "verdict": "일치"
+      },
+      {
+       "item": "4일 10년물 5.0%대 소폭 하락",
+       "verdict": "일부 일치"
+      },
+      {
+       "item": "현황판 10년물 5.07%",
+       "verdict": "일치"
+      }
+     ],
+     "watch": [
+      "4일 마감 수익률",
+      "12.9 FOMC 뒤 10년물 5% 지지 여부",
+      "다음 주 국채 입찰 수요"
+     ],
+     "sources": [
+      {
+       "name": "석학들의 마켓 (인)사이트 PRO",
+       "meta": "12.04 07:04 · 조회 167",
+       "url": "https://t.me/getfeed/157838"
+      },
+      {
+       "name": "미 재무부 일별 수익률",
+       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+      },
+      {
+       "name": "미 노동통계국 고용보고서",
+       "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+      }
+     ]
+    },
+    "id": "m2",
+    "kicker": "매크로 · 금리"
+   },
+   {
+    "category": "신용·유동성",
+    "title": "하이일드 스프레드 3.48% — 지수는 조용한데 오라클 CDS는 사상 최고",
+    "now": "미국 하이일드 스프레드는 2일 기준 3.48%로 1주 새 0.24%p 좁아졌다. 반면 오라클 5년 CDS는 4일 384.87bp로 하루 21bp 넘게 뛰어 사상 최고를 찍었다.",
+    "read": "신용시장 전체는 아직 위험을 크게 반영하지 않았지만, 오픈AI에 기대는 AI 인프라 발행사만 따로 벌어지기 시작했다. 위험이 지수 아래 개별 종목에 숨어 있는 모양새다.",
+    "next": "12.9 FOMC · 하이일드 스프레드 3.77%(1년 고점) 돌파 여부",
+    "confidence": "partial",
+    "series": [
+     "tc_hy",
+     "lq_nfci"
+    ],
+    "key": [
+     {
+      "label": "하이일드 스프레드",
+      "value": "3.48%"
+     },
+     {
+      "label": "1주 변화",
+      "value": "-0.24%p"
+     },
+     {
+      "label": "오라클 5년 CDS",
+      "value": "384.87bp"
+     },
+     {
+      "label": "금융여건지수",
+      "value": "-0.407"
+     }
+    ],
+    "detail": {
+     "summary": [
+      "ICE BofA 미국 하이일드 스프레드는 2일 3.48%로 1주 -0.24%p, 1달 +0.05%p다. 3달 전보다는 0.82%p 높다.",
+      "시카고 연준 금융여건지수(NFCI)는 -0.407(11/27)로 평균보다 느슨하고, 연준 순유동성은 5.83조 달러(11/25)다.",
+      "개별 종목은 다르다. 오라클 5년 CDS는 4일 21.27bp 오른 384.87bp로 사상 최고를 기록했다.",
+      "코어위브의 43억 달러 대출에는 100억 달러 넘는 주문이 몰려, 돈줄 자체는 아직 막히지 않았다."
+     ],
+     "article": [
+      "주식시장이 AI 걱정에 흔들린 4일에도 미국 신용시장 전체는 비교적 조용했다. 증시현황판 자료로 ICE BofA 미국 하이일드 스프레드(투기등급 회사채 금리가 국채보다 얼마나 높은지)는 2일 기준 3.48%로, 1주 전보다 0.24%p 좁아졌다. 다만 이 값은 4일 급락 전 수치라 이번 주 후반 흐름은 다음 주에 반영된다.",
+      "긴 흐름으로 보면 경계는 이미 쌓여 있다. 스프레드는 3달 전보다 0.82%p 높고, 1년 범위(2.60~3.77%)의 위쪽에 있다. 시카고 연준 금융여건지수는 -0.407(11/27)로 0보다 낮아 여전히 느슨한 편이지만, 3달 새 0.140 올라 조금씩 빡빡해지고 있다. 연준 순유동성은 5.83조 달러(11/25)로 한 달 새 1.46% 늘었다.",
+      "균열은 개별 종목에서 먼저 보인다. 오라클의 5년 만기 신용부도스와프(CDS, 부도 위험에 대비한 보험료) 프리미엄은 4일 21.27bp 오른 384.87bp로 사상 최고를 기록했고, 여러 달러 채권의 수익률도 최고치를 새로 썼다. 오픈AI 매출 목표 미달 보도로 오픈AI와 거래가 큰 클라우드 기업의 부담이 부각된 탓이다.",
+      "그렇다고 돈줄이 막힌 것은 아니다. 코어위브가 메타와 연결된 43억 달러 규모 대출을 모집하자 100억 달러 넘는 주문이 몰려 2.3배 넘게 초과 청약됐다. 주가는 같은 날 크게 떨어졌지만 채권 투자자는 담보와 계약 상대를 보고 여전히 돈을 댄 셈이다. 지수는 조용한데 개별 종목만 벌어지는 지금 모습은 위험이 시장 전체로 번지기 전 단계로 읽힌다.",
+      "볼 것은 두 가지다. 하이일드 스프레드가 1년 고점인 3.77%를 넘어서는지, 그리고 오라클·코어위브 같은 AI 인프라 발행사의 CDS가 다른 기술 기업으로 옮겨붙는지다. 둘 중 하나라도 나타나면 주식시장의 AI 조정은 신용 문제로 성격이 바뀐다."
+     ],
+     "numbers": [
+      {
+       "label": "미 하이일드 스프레드",
+       "value": "3.48%",
+       "note": "12/2 관측, 증시현황판",
+       "url": "https://hangseokemail-spec.github.io/seoks/"
+      },
+      {
+       "label": "하이일드 스프레드 1주 변화",
+       "value": "-0.24%p",
+       "note": "3달 +0.82%p",
+       "url": "https://hangseokemail-spec.github.io/seoks/"
+      },
+      {
+       "label": "오라클 5년 CDS",
+       "value": "384.87bp",
+       "note": "12/4, 하루 +21.27bp",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-coreweave-nebius-nvidia-sentinelone-openai-spacex-anthropic-meta-tesla-treasury-yield-news-4th-december-2026/liveblog/136455914.cms"
+      },
+      {
+       "label": "코어위브 대출 주문",
+       "value": "100억 달러+",
+       "note": "모집액 43억 달러",
+       "url": "https://cryptobriefing.com/coreweave-gpu-loan-10-billion-orders-stock-falls/"
+      },
+      {
+       "label": "금융여건지수(NFCI)",
+       "value": "-0.407",
+       "note": "11/27 관측, 증시현황판",
+       "url": "https://hangseokemail-spec.github.io/seoks/"
+      },
+      {
+       "label": "연준 순유동성",
+       "value": "5.83조 달러",
+       "note": "11/25 관측, 증시현황판",
+       "url": "https://hangseokemail-spec.github.io/seoks/"
+      }
+     ],
+     "views": [
+      {
+       "label": "안도",
+       "text": "하이일드 스프레드가 3%대 중반에 머무는 한 주식 조정은 신용 위기가 아니라 가치평가 조정이라는 시각이다."
+      },
+      {
+       "label": "경계",
+       "text": "오라클 CDS가 사상 최고로 오른 것은 AI 투자 비용을 누가 떠안는지 채권시장이 묻기 시작했다는 신호라는 지적이다."
+      },
+      {
+       "label": "중립",
+       "text": "코어위브 대출에 주문이 몰린 것을 보면 담보가 있는 AI 금융은 아직 소화되고 있다는 평가도 있다."
+      }
+     ],
+     "checks": [
+      {
+       "item": "하이일드 스프레드 3.48%(12/2)",
+       "verdict": "일치"
+      },
+      {
+       "item": "오라클 5년 CDS 사상 최고",
+       "verdict": "일부 일치"
+      },
+      {
+       "item": "코어위브 대출 100억 달러 주문",
+       "verdict": "일부 일치"
+      },
+      {
+       "item": "투자등급 스프레드 최신 값",
+       "verdict": "확인 안 됨"
+      }
+     ],
+     "watch": [
+      "하이일드 스프레드 3.77%(1년 고점) 돌파 여부",
+      "오라클·코어위브 CDS 추이",
+      "12월 회사채 발행 시장"
+     ],
+     "sources": [
+      {
+       "name": "증시현황판",
+       "url": "https://hangseokemail-spec.github.io/seoks/"
+      },
+      {
+       "name": "이코노믹타임스 실시간 시황",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-coreweave-nebius-nvidia-sentinelone-openai-spacex-anthropic-meta-tesla-treasury-yield-news-4th-december-2026/liveblog/136455914.cms"
+      },
+      {
+       "name": "크립토브리핑",
+       "url": "https://cryptobriefing.com/coreweave-gpu-loan-10-billion-orders-stock-falls/"
+      }
+     ]
+    },
+    "id": "m3",
+    "kicker": "매크로 · 신용·유동성"
+   },
+   {
+    "category": "달러·원화",
+    "title": "달러인덱스 104.9 — 고용 뒤 꺾였지만 6주째 강세, 원화는 버텼다",
+    "now": "달러인덱스는 고용 발표 뒤 0.22% 내린 104.86을 기록했지만, 이날 장 초반에는 21개월 최고를 찍었고 주간으로는 6주 연속 상승 흐름이다. 원/달러는 4일 1,317원 안팎으로 오히려 내렸다.",
+    "read": "미국 금리 인상이 이어지는 한 달러 강세는 쉽게 꺾이지 않는다. 다만 코스피가 5% 빠진 날 원화가 약해지지 않은 것은 외국인 매도가 환율 불안으로 번지지 않았다는 뜻이다.",
+    "next": "12.9 FOMC · 엔/달러 160엔 개입 경계",
+    "confidence": "confirmed",
+    "series": [
+     "dxy",
+     "usdkrw"
+    ],
+    "key": [
+     {
+      "label": "달러인덱스",
+      "value": "104.86"
+     },
+     {
+      "label": "올해 달러",
+      "value": "약 +7%"
+     },
+     {
+      "label": "원/달러(장중)",
+      "value": "1,317원"
+     },
+     {
+      "label": "엔/달러",
+      "value": "160.64엔"
+     }
+    ],
+    "detail": {
+     "summary": [
+      "달러인덱스는 고용 발표 뒤 0.22% 내린 104.86(로이터)이었지만, 같은 날 앞서 21개월 최고를 기록했다.",
+      "달러는 올해 7% 가까이 올랐고 6주 연속 주간 상승을 이어 가는 흐름이다.",
+      "엔/달러는 160.64엔으로 일본 당국의 개입 경계선으로 꼽히는 160엔 위에 있다.",
+      "원/달러는 4일 장중 1,317원 안팎으로 하루 전보다 낮아, 코스피 급락에도 원화가 버텼다."
+     ],
+     "article": [
+      "미국 고용이 예상보다 나쁘게 나오자 달러가 잠시 숨을 골랐다. 4일(현지시간) 달러인덱스는 고용 발표 뒤 0.22% 내린 104.86을 기록했다고 로이터가 전했다. 다만 이날 장 초반에는 21개월 만의 최고치까지 올랐고, 주간으로는 6주 연속 상승을 이어 가는 흐름이다. 달러는 올해 들어서만 7% 가까이 올랐다.",
+      "달러 강세의 뿌리는 금리 차이다. 연준이 다음 주 금리를 올릴 것이 확실시되는 반면 유럽과 일본은 그만큼 긴축하지 못하고 있다. 유로는 1.0834달러로 한 주 새 0.8% 떨어졌고, 엔/달러는 160.64엔으로 일본 당국의 시장 개입 경계선으로 꼽히는 160엔 위에 머물렀다. 증시현황판 기준 달러인덱스는 3일 105.06으로 1년 범위(96.22~105.06)의 맨 꼭대기였다.",
+      "원화는 결이 달랐다. 코스피가 5% 넘게 떨어지고 외국인이 유가증권시장에서 9,579억 원어치를 순매도했는데도, 원/달러 환율은 4일 1,317원 안팎으로 전날보다 낮았다. 현황판 집계로도 원/달러는 1,323.3원으로 1년 최저권에 있다. 주식을 판 돈이 곧바로 달러로 빠져나가지 않았고, 고용 발표 뒤 달러 약세가 겹친 결과로 풀이된다.",
+      "환율이 안정적이라는 점은 한국 증시 급락이 '자금 이탈'보다 '차익 실현'에 가깝다는 근거다. 반대로 달러가 다시 강해지고 원화가 1,350원 위로 밀리면 외국인 매도는 환차손 부담까지 겹쳐 길어질 수 있다.",
+      "다음 주 FOMC에서 연준이 1월 이후 인상 가능성을 강하게 시사하면 달러인덱스가 105를 다시 넘어설 수 있다. 엔/달러가 160엔대에서 더 오르면 일본 당국의 개입도 변수다."
+     ],
+     "numbers": [
+      {
+       "label": "달러인덱스(고용 발표 뒤)",
+       "value": "104.86",
+       "note": "전날 대비 -0.13%",
+       "url": "https://www.marketscreener.com/news/dollar-drops-after-jobs-report-but-still-up-for-the-week-ce7851d2dd8ff12d"
+      },
+      {
+       "label": "달러인덱스(증시현황판)",
+       "value": "105.06",
+       "note": "12/3 관측, 1년 최고",
+       "url": "https://hangseokemail-spec.github.io/seoks/"
+      },
+      {
+       "label": "원/달러(4일 장중)",
+       "value": "1,316.93원",
+       "note": "전날 대비 -0.63%",
+       "url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=10d&interval=1d"
+      },
+      {
+       "label": "엔/달러",
+       "value": "160.64엔",
+       "note": "고용 발표 뒤",
+       "url": "https://www.marketscreener.com/news/dollar-drops-after-jobs-report-but-still-up-for-the-week-ce7851d2dd8ff12d"
+      },
+      {
+       "label": "유로/달러",
+       "value": "1.0834달러",
+       "note": "주간 -0.8%",
+       "url": "https://www.marketscreener.com/news/dollar-drops-after-jobs-report-but-still-up-for-the-week-ce7851d2dd8ff12d"
+      },
+      {
+       "label": "외국인 코스피 순매도",
+       "value": "9,579억원",
+       "note": "12/4",
+       "url": "https://www.hankyung.com/article/202612040346i"
+      }
+     ],
+     "views": [
+      {
+       "label": "달러 강세",
+       "text": "연준만 금리를 올리는 구도가 이어지는 한 달러 강세는 쉽게 끝나지 않는다는 시각이다."
+      },
+      {
+       "label": "원화 안정",
+       "text": "주식 급락에도 환율이 내려간 것은 외국인이 한국을 떠나는 것이 아니라 차익을 챙긴 것이라는 해석이다."
+      },
+      {
+       "label": "경계",
+       "text": "엔/달러가 160엔을 넘어선 상태라 일본의 개입이 나오면 달러가 갑자기 흔들릴 수 있다는 지적도 있다."
+      }
+     ],
+     "checks": [
+      {
+       "item": "달러인덱스 104.86·6주 연속 상승 흐름",
+       "verdict": "일치"
+      },
+      {
+       "item": "원/달러 4일 하락",
+       "verdict": "일부 일치"
+      },
+      {
+       "item": "외국인 코스피 순매도 규모",
+       "verdict": "엇갈림"
+      }
+     ],
+     "watch": [
+      "12.9 FOMC 뒤 달러인덱스 105 재돌파 여부",
+      "엔/달러 160엔대와 일본 개입",
+      "원/달러 1,350원선"
+     ],
+     "sources": [
+      {
+       "name": "로이터 외환 시황",
+       "url": "https://www.marketscreener.com/news/dollar-drops-after-jobs-report-but-still-up-for-the-week-ce7851d2dd8ff12d"
+      },
+      {
+       "name": "증시현황판",
+       "url": "https://hangseokemail-spec.github.io/seoks/"
+      }
+     ]
+    },
+    "id": "m4",
+    "kicker": "매크로 · 달러·원화"
+   },
+   {
+    "category": "한국 증시",
+    "title": "코스피 5,241(-5.01%)·코스닥 711(-5.92%) — 오전 급등, 오후 사이드카",
+    "now": "코스피는 오전 10시 59분 5,682.55까지 오른 뒤 11시 44분께 하락으로 돌아서 5.01% 내린 5,241.55에 마감했다. 코스닥은 5.92% 떨어졌고, 두 시장에 2주 만에 동반 매도 사이드카가 걸렸다.",
+    "read": "한국 증시 급락은 오픈AI 매출 걱정이 메모리 기대를 한나절 만에 뒤집은 결과다. 7거래일 랠리 뒤 차익 실현 성격이 짙지만, 반도체 비중이 큰 탓에 미국 AI 뉴스에 더 크게 흔들리는 구조가 다시 드러났다.",
+    "next": "12.10 FOMC 결과(한국 새벽)·선물옵션 동시 만기",
+    "confidence": "confirmed",
+    "series": [
+     "kospi",
+     "usdkrw"
+    ],
+    "key": [
+     {
+      "label": "코스피",
+      "value": "-5.01%"
+     },
+     {
+      "label": "코스닥",
+      "value": "-5.92%"
+     },
+     {
+      "label": "장중 고점→종가",
+      "value": "-7.8%"
+     },
+     {
+      "label": "외국인 순매도",
+      "value": "9,579억원"
+     }
+    ],
+    "detail": {
+     "summary": [
+      "코스피는 5,619.51로 출발해 오전 10시 59분 5,682.55까지 올랐다가 5,241.55(-5.01%)로 마감했다. 7거래일 만의 하락이다.",
+      "오후 2시 13분 코스닥, 2시 43분 유가증권시장에 매도 사이드카가 걸렸다. 동반 발동은 11월 20일 이후 2주 만이다.",
+      "유가증권시장에서 외국인이 9,579억 원, 개인이 4,442억 원을 순매도했고 기관만 4,633억 원을 순매수했다.",
+      "오전 4%대·7%대 올랐던 삼성전자와 SK하이닉스는 나란히 6%대 하락으로 끝났다."
+     ],
+     "article": [
+      "4일 한국 증시가 오전 상승분을 모두 내주고 5% 넘게 떨어졌다. 코스피는 5,619.51로 오르며 출발해 오전 10시 59분 5,682.55까지 올랐지만, 11시 44분께 하락으로 돌아선 뒤 낙폭을 키워 전 거래일보다 5.01% 내린 5,241.55에 마감했다. 장중 고점과 종가의 차이는 7.8%에 이른다. 코스닥은 5.92% 내린 711.39였다. 코스피가 내린 것은 7거래일 만이다. 오전에 신고가를 넘보던 장이 오후에는 브레이크를 밟은 셈이다.",
+      "오후 들어 매물이 쏟아지면서 2시 13분 코스닥시장, 2시 43분 유가증권시장에 잇따라 매도 사이드카가 발동됐다. 사이드카는 선물 가격이 급히 움직일 때 프로그램 매도 주문을 5분간 멈추는 장치다. 두 시장에 동시에 걸린 것은 11월 20일 이후 2주 만이다.",
+      "지수를 끌어내린 것은 외국인이다. 유가증권시장에서 외국인은 9,579억 원, 개인은 4,442억 원을 순매도했고 기관만 4,633억 원을 순매수했다. 최근 닷새 동안 유가증권시장에서 7조 원 가까이 사들였던 외국인이 하루 만에 매도로 돌아섰다. 오전 한때 4%대, 7%대 급등했던 삼성전자와 SK하이닉스는 나란히 6%대 하락한 채 장을 마쳤다.",
+      "급반전의 계기는 미국발 AI 걱정이었다. 오픈AI의 매출이 내부 목표에 못 미쳤다는 보도와 AI가 암호 체계를 위협할 수 있다는 우려가 겹치면서 반도체·전력·로봇주에 차익 실현 매물이 몰렸다. 같은 날 일본 니케이지수도 2.7% 내린 59,944.73으로 마감했다. 시장에서는 1주 동안 17% 넘게 오른 코스피가 쉬어 갈 이유를 찾았다는 해석과, 반도체에 쏠린 한국 증시가 미국 AI 뉴스에 가장 먼저 흔들린다는 해석이 엇갈린다.",
+      "다음 주에는 한국 시간 10일 새벽 미국 FOMC 결과가 나오고, 같은 날 국내 선물·옵션 동시 만기가 겹친다. 변동성이 한 번 더 커질 수 있는 구간이다."
+     ],
+     "numbers": [
+      {
+       "label": "코스피 종가",
+       "value": "5,241.55",
+       "note": "-5.01%, 12/4",
+       "url": "https://www.hankyung.com/article/202612040346i"
+      },
+      {
+       "label": "코스닥 종가",
+       "value": "711.39",
+       "note": "-5.92%, 12/4",
+       "url": "https://www.hankyung.com/article/202612040346i"
+      },
+      {
+       "label": "코스피 장중 고점",
+       "value": "5,682.55",
+       "note": "오전 10시 59분",
+       "url": "https://www.hankyung.com/article/202612040346i"
+      },
+      {
+       "label": "외국인 순매도(유가증권)",
+       "value": "9,579억원",
+       "note": "기관 +4,633억원",
+       "url": "https://www.hankyung.com/article/202612040346i"
+      },
+      {
+       "label": "니케이225 종가",
+       "value": "59,944.73",
+       "note": "-2.7%, 12/4",
+       "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?range=10d&interval=1d"
+      },
+      {
+       "label": "코스피 1주 변화",
+       "value": "+17.47%",
+       "note": "12/3까지, 증시현황판",
+       "url": "https://hangseokemail-spec.github.io/seoks/"
+      }
+     ],
+     "views": [
+      {
+       "label": "차익 실현",
+       "text": "7거래일 동안 가파르게 오른 만큼 큰 악재 없이도 쉬어 갈 수 있는 자리였다는 시각이다."
+      },
+      {
+       "label": "구조적 취약",
+       "text": "반도체 비중이 큰 한국 증시는 미국 AI 수요 의심이 나올 때마다 가장 크게 흔들린다는 지적이다."
+      },
+      {
+       "label": "경계",
+       "text": "FOMC와 선물·옵션 만기가 같은 날 겹쳐 다음 주까지 변동성이 이어질 수 있다는 의견도 있다."
+      }
+     ],
+     "checks": [
+      {
+       "item": "코스피 -5.01%·코스닥 -5.92%",
+       "verdict": "일치"
+      },
+      {
+       "item": "사이드카 코스닥 14:13·코스피 14:43",
+       "verdict": "일부 일치"
+      },
+      {
+       "item": "동반 매도 사이드카 2주 만",
+       "verdict": "일부 일치"
+      },
+      {
+       "item": "외국인 순매도 규모",
+       "verdict": "엇갈림"
+      }
+     ],
+     "watch": [
+      "12.10 새벽 FOMC 결과",
+      "12.10 선물·옵션 동시 만기",
+      "외국인 순매도 지속 여부"
+     ],
+     "sources": [
+      {
+       "name": "신한 리서치",
+       "meta": "12.04 11:15 · 조회 1,229",
+       "url": "https://t.me/shinhanresearch/53928"
+      },
+      {
+       "name": "한국경제 장마감 시황",
+       "url": "https://www.hankyung.com/article/202612040346i"
+      },
+      {
+       "name": "한국경제",
+       "url": "https://www.hankyung.com/article/202612040207i"
+      }
+     ]
+    },
+    "id": "m5",
+    "kicker": "매크로 · 한국 증시"
+   },
+   {
+    "category": "유가·중동",
+    "title": "WTI 83달러(-1.51%) — 봉쇄 163척·유조선 화재에도 내린 유가",
+    "now": "WTI는 4일 83.09달러로 1.51% 내렸다. 미국의 이란 해상봉쇄가 163척을 돌려세우고 아랍에미리트 푸자이라 앞바다에서 유조선 화재가 났지만, 고용 감소와 재고 증가가 더 크게 작용했다.",
+    "read": "유가는 중동 공급 차질보다 수요 둔화와 공급 과잉 쪽 이야기에 더 민감하게 반응하고 있다. 한 달 새 6% 빠진 유가는 물가 부담을 덜어 주는 몇 안 되는 재료다.",
+    "next": "12.9 미국 주간 원유 재고(전략비축유 포함)",
+    "confidence": "partial",
+    "series": [
+     "wti"
+    ],
+    "key": [
+     {
+      "label": "WTI(장중)",
+      "value": "83.09달러"
+     },
+     {
+      "label": "하루 변화",
+      "value": "-1.32%"
+     },
+     {
+      "label": "WTI 1달",
+      "value": "-6.0%"
+     },
+     {
+      "label": "전략비축유",
+      "value": "2억 7,046만 배럴"
+     }
+    ],
+    "detail": {
+     "summary": [
+      "WTI는 4일 83.09달러(-1.51%), 브렌트는 91.56달러(-1.48%)였다. 증시현황판 기준 WTI는 한 달 새 6.0% 내렸다.",
+      "미 중부사령부는 12월 3일 기준 이란 봉쇄로 선박 163척의 항로를 바꿨다고 밝혔다.",
+      "4일 푸자이라 동쪽 9해리 해상에서 유조선 기관실 화재가 보고됐지만 원인은 확인되지 않았다.",
+      "미국 전략비축유는 11월 27일 주간 2억 7,046만 배럴로 1주 새 약 300만 배럴 줄었다."
+     ],
+     "article": [
+      "중동 해상 긴장이 이어졌지만 국제 유가는 내렸다. 4일(현지시간) 뉴욕 WTI 선물은 배럴당 83.09달러로 전날보다 1.51% 낮았고, 브렌트유는 91.56달러로 1.48% 내렸다. 증시현황판 기준 WTI는 한 달 새 6.0%, 석 달 새 9.5% 떨어졌다.",
+      "공급 쪽 악재는 적지 않았다. 미 중부사령부는 이란 항구를 드나드는 상선에 대한 해상봉쇄를 이어 가며 12월 3일 기준 163척의 항로를 바꿨다고 밝혔다. 4일에는 영국 해사무역기구(UKMTO)가 아랍에미리트 푸자이라 동쪽 9해리 해상에서 유조선 기관실 화재가 났다는 보고를 받고 주변 선박에 주의를 당부했다. 일부 선원이 다쳤고 원인은 아직 확인되지 않았다.",
+      "그런데도 유가가 내린 것은 수요 걱정이 더 컸기 때문이다. 미국 11월 고용이 6천 명 줄면서 경기 둔화 우려가 커졌고, 앞서 발표된 미국 원유·석유제품 재고 증가도 가격을 눌렀다. 월가에서 내년 원유 공급 과잉 경고가 잇따르는 점도 투자자들이 중동 뉴스에 덜 반응하는 이유로 꼽힌다.",
+      "미국 정부의 비상 재고는 빠르게 줄고 있다. 미 에너지정보청(EIA) 집계로 전략비축유는 11월 27일 주간 2억 7,046만 배럴로 1주 새 약 300만 배럴, 4주 새 약 1,200만 배럴 감소했다. 1982년 이후 최저 수준에 거의 다가섰다는 분석도 나온다. 공급 충격이 실제로 터지면 정부가 꺼낼 여력이 그만큼 줄어든다는 뜻이다.",
+      "유가 하락은 물가에 기댄 연준의 긴축 명분을 조금이나마 약하게 만든다. 다만 봉쇄가 길어지고 비축유가 바닥에 가까워질수록 작은 사건에도 유가가 튈 수 있다. 다음 주 9일 발표되는 미국 주간 원유 재고가 첫 확인 지점이다."
+     ],
+     "numbers": [
+      {
+       "label": "WTI 선물(4일 장중)",
+       "value": "83.09달러",
+       "note": "전날 대비 -1.51%",
+       "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?range=10d&interval=1d"
+      },
+      {
+       "label": "브렌트유(4일 장중)",
+       "value": "91.56달러",
+       "note": "전날 대비 -1.48%",
+       "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?range=10d&interval=1d"
+      },
+      {
+       "label": "WTI 1달 변화",
+       "value": "-6.01%",
+       "note": "12/4, 증시현황판",
+       "url": "https://hangseokemail-spec.github.io/seoks/"
+      },
+      {
+       "label": "미 전략비축유",
+       "value": "2억 7,046만 배럴",
+       "note": "11/27 주간",
+       "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCSSTUS1&f=W"
+      },
+      {
+       "label": "전략비축유 1주 변화",
+       "value": "약 -300만 배럴",
+       "note": "11/27 주간",
+       "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCSSTUS1&f=W"
+      }
+     ],
+     "views": [
+      {
+       "label": "수요 걱정",
+       "text": "고용 감소와 재고 증가가 중동 공급 위험보다 크게 작용해 유가 반등이 어렵다는 시각이다."
+      },
+      {
+       "label": "공급 경계",
+       "text": "전략비축유가 40여 년 만의 최저 수준에 다가선 만큼 봉쇄가 길어지면 유가가 갑자기 튈 수 있다는 지적이다."
+      },
+      {
+       "label": "물가 관점",
+       "text": "한 달 새 6% 빠진 유가는 내년 물가 전망을 낮춰 연준의 추가 인상 부담을 덜 수 있다는 평가도 있다."
+      }
+     ],
+     "checks": [
+      {
+       "item": "WTI 4일 1%대 하락",
+       "verdict": "일치"
+      },
+      {
+       "item": "전략비축유 2억 7,050만 배럴",
+       "verdict": "일치"
+      },
+      {
+       "item": "봉쇄로 163척 항로 변경",
+       "verdict": "확인 안 됨"
+      },
+      {
+       "item": "푸자이라 앞 유조선 화재",
+       "verdict": "확인 안 됨"
+      },
+      {
+       "item": "유가 하락 원인 재고 증가",
+       "verdict": "일부 일치"
+      }
+     ],
+     "watch": [
+      "12.9 미국 주간 원유 재고·전략비축유",
+      "이란 봉쇄와 호르무즈 해협 선박 사고",
+      "WTI 80달러 지지 여부"
+     ],
+     "sources": [
+      {
+       "name": "미국 주식 인사이더 🇺🇸 (US Stocks Insider)",
+       "meta": "12.04 05:59 · 조회 5,765",
+       "url": "https://t.me/insidertracking/70869"
+      },
+      {
+       "name": "미 에너지정보청 전략비축유",
+       "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCSSTUS1&f=W"
+      },
+      {
+       "name": "증시현황판",
+       "url": "https://hangseokemail-spec.github.io/seoks/"
+      }
+     ]
+    },
+    "id": "m6",
+    "kicker": "매크로 · 유가·중동"
+   },
+   {
+    "category": "금·신흥국",
+    "title": "금 3,800달러대(+0.9%)·인도 깜짝 0.5%p 인상 — 비트코인과 엇갈린 금",
+    "now": "금 선물은 4일 3,811.5달러로 0.99% 올라 2주 연속 주간 상승 흐름을 이어 갔다. 같은 날 비트코인은 2024년 이후 처음 5만 달러 아래로 내려갔고, 인도중앙은행은 예상(0.25%p)의 두 배인 0.5%p 인상으로 기준금리를 6%로 올렸다.",
+    "read": "같은 '대체 자산'이라도 위험 회피 국면에서 돈은 비트코인이 아닌 금으로 갔다. 인도의 큰 폭 인상은 미국 고금리·강달러가 신흥국 물가와 통화에 주는 압박이 아직 끝나지 않았다는 신호다.",
+    "next": "12.9 FOMC · 신흥국 통화정책 회의",
+    "confidence": "confirmed",
+    "series": [
+     "gold",
+     "btc"
+    ],
+    "key": [
+     {
+      "label": "금 선물(장중)",
+      "value": "3,811.5달러"
+     },
+     {
+      "label": "금 이번 주",
+      "value": "+3.1%"
+     },
+     {
+      "label": "비트코인(장중)",
+      "value": "4만 8,895달러"
+     },
+     {
+      "label": "인도 기준금리",
+      "value": "6.00%"
+     }
+    ],
+    "detail": {
+     "summary": [
+      "금 현물은 4일 오후 12시 31분(미 동부) 1% 오른 3,768.97달러로, 장 초반 2% 넘게 빠졌다가 고용 발표 뒤 되올랐다. 이번 주 상승률은 3.1%다.",
+      "금 선물은 3,811.5달러(+0.99%), 은 선물은 46.28달러(+0.76%)였다.",
+      "비트코인은 장중 4만 8,895달러까지 밀려 2024년 이후 처음 5만 달러 아래로 내려갔다.",
+      "인도중앙은행은 레포금리를 0.5%p 올려 6%로 정했다. 시장 예상은 5.75%였고, 10월에 이은 두 번째 인상이다."
+     ],
+     "article": [
+      "4일(현지시간) 금과 비트코인이 정반대로 움직였다. 금 현물은 미 동부 시간 오후 12시 31분 1% 오른 온스당 3,768.97달러를 기록했다. 장 초반 2% 넘게 떨어졌다가 미국 고용 감소 발표로 금리 부담이 줄자 되올랐고, 이번 주 상승률은 3.1%로 2주 연속 오름세를 이어 갔다. 금 선물은 3,811.5달러, 은 선물은 46.28달러로 각각 0.99%, 0.76% 올랐다.",
+      "비트코인은 반대로 장중 4만 8,895달러까지 밀리며 2024년 이후 처음 5만 달러 아래로 내려갔다. AI와 양자컴퓨터가 지금의 암호 체계를 위협할 수 있다는 논쟁이 이틀째 이어지고, AI 주식이 함께 빠지면서 위험 자산에서 돈이 빠졌다. 같은 대체 자산이라도 불안한 날 돈은 금으로 간다는 점이 다시 확인됐다.",
+      "신흥국에서는 인도가 눈에 띄었다. 인도중앙은행(RBI)은 4일 기준금리인 레포금리를 0.5%p 올려 6%로 정했다. 시장 예상은 0.25%p 인상(5.75%)이었다. 10월 0.25%p를 올려 5.50%로 올린 데 이은 두 번째 인상으로, 통화정책위원 6명 가운데 5명이 금리 조정에 찬성했고, 그중 1명은 0.25%p 인상을 주장했다.",
+      "로이터는 물가가 허용 범위를 넘어서자 인도 당국이 물가 억제에 힘을 더 싣고 있다고 전했다. 발표 뒤 루피와 인도 주가는 올랐고 채권 가격은 떨어졌다. 미국의 고금리와 강달러가 길어지면서 신흥국이 통화 가치를 지키려 금리를 올리는 압박을 받고 있다는 해석이 나온다. 다만 다른 신흥국으로 큰 폭 인상이 번지는 조짐은 아직 확인되지 않았다.",
+      "금은 실질 금리가 내려갈 때 강해진다. 다음 주 연준이 인상 마무리를 시사하면 금이 3,800달러 위에 자리 잡을 수 있지만, 추가 인상을 강조하면 다시 흔들릴 수 있다."
+     ],
+     "numbers": [
+      {
+       "label": "금 현물(4일 12:31 ET)",
+       "value": "3,768.97달러",
+       "note": "+1%, 주간 +3.1%",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-coreweave-nebius-nvidia-sentinelone-openai-spacex-anthropic-meta-tesla-treasury-yield-news-4th-december-2026/liveblog/136455914.cms"
+      },
+      {
+       "label": "금 선물(4일 장중)",
+       "value": "3,811.5달러",
+       "note": "전날 대비 +0.99%",
+       "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=10d&interval=1d"
+      },
+      {
+       "label": "은 선물(4일 장중)",
+       "value": "46.28달러",
+       "note": "전날 대비 +0.76%",
+       "url": "https://query1.finance.yahoo.com/v8/finance/chart/SI%3DF?range=10d&interval=1d"
+      },
+      {
+       "label": "비트코인(4일 장중)",
+       "value": "4만 8,895달러",
+       "note": "1주 약 -18%",
+       "url": "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=10d&interval=1d"
+      },
+      {
+       "label": "인도 레포금리",
+       "value": "6.00%",
+       "note": "+0.5%p, 예상 5.75%",
+       "url": "https://x.com/Investingcom/status/2128730414172811701"
+      },
+      {
+       "label": "인도 10월 인상 뒤 금리",
+       "value": "5.50%",
+       "note": "10월 +0.25%p",
+       "url": "https://www.deccanherald.com/business/rbi-mpc-meeting-2026-repo-rate-hiked-by-25-basis-points-to-55-newsalert-4173194"
+      }
+     ],
+     "views": [
+      {
+       "label": "금 강세",
+       "text": "고용 둔화로 금리 정점이 가까워졌다는 기대가 금을 밀어 올린다는 시각이다."
+      },
+      {
+       "label": "신흥국 경계",
+       "text": "인도의 큰 폭 인상은 강달러가 신흥국 물가와 통화를 압박하고 있다는 경고로 읽힌다."
+      },
+      {
+       "label": "비트코인 신중",
+       "text": "양자 암호 논쟁은 당장의 위협이 아니라는 평가도 많아, 비트코인 급락은 위험 회피가 겹친 결과라는 해석이다."
+      }
+     ],
+     "checks": [
+      {
+       "item": "금 현물 +1%·주간 +3.1%",
+       "verdict": "일치"
+      },
+      {
+       "item": "인도 레포금리 0.5%p 올려 6%",
+       "verdict": "일치"
+      },
+      {
+       "item": "위원 6명 중 5명 금리 조정 찬성",
+       "verdict": "일부 일치"
+      },
+      {
+       "item": "비트코인 5만 달러 아래",
+       "verdict": "일치"
+      },
+      {
+       "item": "현황판 금 값과 차이",
+       "verdict": "엇갈림"
+      }
+     ],
+     "watch": [
+      "12.9 FOMC 뒤 금 3,800달러 안착 여부",
+      "인도 루피·채권 금리",
+      "비트코인 5만 달러 회복 여부"
+     ],
+     "sources": [
+      {
+       "name": "이코노믹타임스 실시간 시황",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-coreweave-nebius-nvidia-sentinelone-openai-spacex-anthropic-meta-tesla-treasury-yield-news-4th-december-2026/liveblog/136455914.cms"
+      },
+      {
+       "name": "로이터 속보(X)",
+       "url": "https://x.com/Reuters/status/2128758751041626189"
+      }
+     ]
+    },
+    "id": "m7",
+    "kicker": "매크로 · 금·신흥국"
+   }
+  ],
+  "mini": [
+   {
+    "sym": "KRW=X",
+    "label": "원/달러",
+    "unit": "원",
+    "nd": 1,
+    "points": [
+     [
+      "2026-06-05",
+      1533.0699
+     ],
+     [
+      "2026-06-08",
+      1554.48
+     ],
+     [
+      "2026-06-09",
+      1528.88
+     ],
+     [
+      "2026-06-10",
+      1525.8101
+     ],
+     [
+      "2026-06-11",
+      1525.05
+     ],
+     [
+      "2026-06-12",
+      1517.38
+     ],
+     [
+      "2026-06-15",
+      1509.5
+     ],
+     [
+      "2026-06-16",
+      1513.3101
+     ],
+     [
+      "2026-06-17",
+      1510.96
+     ],
+     [
+      "2026-06-18",
+      1525.42
+     ],
+     [
+      "2026-06-19",
+      1537.5601
+     ],
+     [
+      "2026-06-22",
+      1531.33
+     ],
+     [
+      "2026-06-23",
+      1539.05
+     ],
+     [
+      "2026-06-24",
+      1535.25
+     ],
+     [
+      "2026-06-25",
+      1542.76
+     ],
+     [
+      "2026-06-26",
+      1546.48
+     ],
+     [
+      "2026-06-29",
+      1535.24
+     ],
+     [
+      "2026-06-30",
+      1541.73
+     ],
+     [
+      "2026-07-01",
+      1548.61
+     ],
+     [
+      "2026-07-02",
+      1551.8101
+     ],
+     [
+      "2026-07-03",
+      1542.13
+     ],
+     [
+      "2026-07-06",
+      1531.0
+     ],
+     [
+      "2026-07-07",
+      1528.76
+     ],
+     [
+      "2026-07-08",
+      1519.86
+     ],
+     [
+      "2026-07-09",
+      1503.35
+     ],
+     [
+      "2026-07-10",
+      1505.91
+     ],
+     [
+      "2026-07-13",
+      1498.48
+     ],
+     [
+      "2026-07-14",
+      1497.7
+     ],
+     [
+      "2026-07-15",
+      1487.88
+     ],
+     [
+      "2026-07-16",
+      1486.2
+     ],
+     [
+      "2026-07-17",
+      1478.85
+     ],
+     [
+      "2026-07-20",
+      1487.39
+     ],
+     [
+      "2026-07-21",
+      1475.01
+     ],
+     [
+      "2026-07-22",
+      1479.72
+     ],
+     [
+      "2026-07-23",
+      1475.63
+     ],
+     [
+      "2026-07-24",
+      1474.04
+     ],
+     [
+      "2026-07-27",
+      1458.01
+     ],
+     [
+      "2026-07-28",
+      1464.4399
+     ],
+     [
+      "2026-07-29",
+      1453.16
+     ],
+     [
+      "2026-07-30",
+      1442.28
+     ],
+     [
+      "2026-07-31",
+      1420.6
+     ],
+     [
+      "2026-08-03",
+      1435.7
+     ],
+     [
+      "2026-08-04",
+      1428.5
+     ],
+     [
+      "2026-08-05",
+      1428.4301
+     ],
+     [
+      "2026-08-06",
+      1421.16
+     ],
+     [
+      "2026-08-07",
+      1422.3
+     ],
+     [
+      "2026-08-10",
+      1407.0
+     ],
+     [
+      "2026-08-11",
+      1417.3101
+     ],
+     [
+      "2026-08-12",
+      1412.1801
+     ],
+     [
+      "2026-08-13",
+      1416.46
+     ],
+     [
+      "2026-08-14",
+      1416.85
+     ],
+     [
+      "2026-08-17",
+      1415.37
+     ],
+     [
+      "2026-08-18",
+      1414.73
+     ],
+     [
+      "2026-08-19",
+      1413.58
+     ],
+     [
+      "2026-08-20",
+      1389.4
+     ],
+     [
+      "2026-08-21",
+      1390.79
+     ],
+     [
+      "2026-08-24",
+      1384.98
+     ],
+     [
+      "2026-08-25",
+      1380.76
+     ],
+     [
+      "2026-08-26",
+      1381.49
+     ],
+     [
+      "2026-08-27",
+      1383.49
+     ],
+     [
+      "2026-08-28",
+      1380.45
+     ],
+     [
+      "2026-08-31",
+      1377.11
+     ],
+     [
+      "2026-09-01",
+      1366.62
+     ],
+     [
+      "2026-09-02",
+      1372.86
+     ],
+     [
+      "2026-09-03",
+      1358.39
+     ],
+     [
+      "2026-09-04",
+      1355.41
+     ],
+     [
+      "2026-09-07",
+      1345.0601
+     ],
+     [
+      "2026-09-08",
+      1343.5699
+     ],
+     [
+      "2026-09-09",
+      1339.21
+     ],
+     [
+      "2026-09-10",
+      1339.17
+     ],
+     [
+      "2026-09-11",
+      1348.17
+     ],
+     [
+      "2026-09-14",
+      1344.64
+     ],
+     [
+      "2026-09-15",
+      1345.61
+     ],
+     [
+      "2026-09-16",
+      1363.5699
+     ],
+     [
+      "2026-09-17",
+      1376.6
+     ],
+     [
+      "2026-09-18",
+      1379.53
+     ],
+     [
+      "2026-09-21",
+      1384.86
+     ],
+     [
+      "2026-09-22",
+      1373.6801
+     ],
+     [
+      "2026-09-23",
+      1350.36
+     ],
+     [
+      "2026-09-24",
+      1362.5
+     ],
+     [
+      "2026-09-25",
+      1367.36
+     ],
+     [
+      "2026-09-28",
+      1354.51
+     ],
+     [
+      "2026-09-29",
+      1359.5601
+     ],
+     [
+      "2026-09-30",
+      1350.5
+     ],
+     [
+      "2026-10-01",
+      1356.84
+     ],
+     [
+      "2026-10-02",
+      1360.59
+     ],
+     [
+      "2026-10-05",
+      1342.5601
+     ],
+     [
+      "2026-10-06",
+      1343.75
+     ],
+     [
+      "2026-10-07",
+      1339.74
+     ],
+     [
+      "2026-10-08",
+      1339.08
+     ],
+     [
+      "2026-10-09",
+      1342.99
+     ],
+     [
+      "2026-10-12",
+      1340.84
+     ],
+     [
+      "2026-10-13",
+      1334.13
+     ],
+     [
+      "2026-10-14",
+      1340.3101
+     ],
+     [
+      "2026-10-15",
+      1339.35
+     ],
+     [
+      "2026-10-16",
+      1340.95
+     ],
+     [
+      "2026-10-19",
+      1333.4301
+     ],
+     [
+      "2026-10-20",
+      1330.0
+     ],
+     [
+      "2026-10-21",
+      1323.9399
+     ],
+     [
+      "2026-10-22",
+      1325.59
+     ],
+     [
+      "2026-10-23",
+      1325.99
+     ],
+     [
+      "2026-10-26",
+      1321.76
+     ],
+     [
+      "2026-10-27",
+      1324.77
+     ],
+     [
+      "2026-10-28",
+      1326.8101
+     ],
+     [
+      "2026-10-29",
+      1340.34
+     ],
+     [
+      "2026-10-30",
+      1337.98
+     ],
+     [
+      "2026-11-02",
+      1325.52
+     ],
+     [
+      "2026-11-03",
+      1344.8101
+     ],
+     [
+      "2026-11-04",
+      1342.9
+     ],
+     [
+      "2026-11-05",
+      1340.0699
+     ],
+     [
+      "2026-11-06",
+      1356.34
+     ],
+     [
+      "2026-11-09",
+      1362.7
+     ],
+     [
+      "2026-11-10",
+      1343.84
+     ],
+     [
+      "2026-11-11",
+      1341.91
+     ],
+     [
+      "2026-11-12",
+      1336.26
+     ],
+     [
+      "2026-11-13",
+      1333.78
+     ],
+     [
+      "2026-11-16",
+      1333.25
+     ],
+     [
+      "2026-11-17",
+      1335.67
+     ],
+     [
+      "2026-11-18",
+      1333.01
+     ],
+     [
+      "2026-11-19",
+      1330.4
+     ],
+     [
+      "2026-11-20",
+      1334.79
+     ],
+     [
+      "2026-11-23",
+      1344.3101
+     ],
+     [
+      "2026-11-24",
+      1341.02
+     ],
+     [
+      "2026-11-25",
+      1342.65
+     ],
+     [
+      "2026-11-26",
+      1342.97
+     ],
+     [
+      "2026-11-27",
+      1343.53
+     ],
+     [
+      "2026-11-30",
+      1331.47
+     ],
+     [
+      "2026-12-01",
+      1323.98
+     ],
+     [
+      "2026-12-02",
+      1327.48
+     ],
+     [
+      "2026-12-03",
+      1325.58
+     ],
+     [
+      "2026-12-04",
+      1317.1899
+     ]
+    ]
+   },
+   {
+    "sym": "CL=F",
+    "label": "WTI",
+    "unit": "$",
+    "nd": 2,
+    "points": [
+     [
+      "2026-06-05",
+      90.54
+     ],
+     [
+      "2026-06-08",
+      91.3
+     ],
+     [
+      "2026-06-09",
+      88.2
+     ],
+     [
+      "2026-06-10",
+      90.03
+     ],
+     [
+      "2026-06-11",
+      87.71
+     ],
+     [
+      "2026-06-12",
+      84.88
+     ],
+     [
+      "2026-06-15",
+      80.75
+     ],
+     [
+      "2026-06-16",
+      76.05
+     ],
+     [
+      "2026-06-17",
+      76.79
+     ],
+     [
+      "2026-06-18",
+      76.6
+     ],
+     [
+      "2026-06-22",
+      74.82
+     ],
+     [
+      "2026-06-23",
+      73.21
+     ],
+     [
+      "2026-06-24",
+      70.34
+     ],
+     [
+      "2026-06-25",
+      71.92
+     ],
+     [
+      "2026-06-26",
+      69.23
+     ],
+     [
+      "2026-06-29",
+      70.75
+     ],
+     [
+      "2026-06-30",
+      69.5
+     ],
+     [
+      "2026-07-01",
+      68.58
+     ],
+     [
+      "2026-07-02",
+      68.69
+     ],
+     [
+      "2026-07-06",
+      68.55
+     ],
+     [
+      "2026-07-07",
+      70.44
+     ],
+     [
+      "2026-07-08",
+      73.52
+     ],
+     [
+      "2026-07-09",
+      72.08
+     ],
+     [
+      "2026-07-10",
+      71.41
+     ],
+     [
+      "2026-07-13",
+      78.14
+     ],
+     [
+      "2026-07-14",
+      79.34
+     ],
+     [
+      "2026-07-15",
+      79.6
+     ],
+     [
+      "2026-07-16",
+      78.95
+     ],
+     [
+      "2026-07-17",
+      82.49
+     ],
+     [
+      "2026-07-20",
+      83.23
+     ],
+     [
+      "2026-07-21",
+      84.91
+     ],
+     [
+      "2026-07-22",
+      86.83
+     ],
+     [
+      "2026-07-23",
+      92.19
+     ],
+     [
+      "2026-07-24",
+      89.31
+     ],
+     [
+      "2026-07-27",
+      82.61
+     ],
+     [
+      "2026-07-28",
+      79.26
+     ],
+     [
+      "2026-07-29",
+      84.46
+     ],
+     [
+      "2026-07-30",
+      83.59
+     ],
+     [
+      "2026-07-31",
+      84.67
+     ],
+     [
+      "2026-08-03",
+      80.34
+     ],
+     [
+      "2026-08-04",
+      75.77
+     ],
+     [
+      "2026-08-05",
+      75.22
+     ],
+     [
+      "2026-08-06",
+      77.29
+     ],
+     [
+      "2026-08-07",
+      78.18
+     ],
+     [
+      "2026-08-10",
+      82.13
+     ],
+     [
+      "2026-08-11",
+      83.2
+     ],
+     [
+      "2026-08-12",
+      83.27
+     ],
+     [
+      "2026-08-13",
+      81.25
+     ],
+     [
+      "2026-08-14",
+      82.4
+     ],
+     [
+      "2026-08-17",
+      84.5
+     ],
+     [
+      "2026-08-18",
+      84.94
+     ],
+     [
+      "2026-08-19",
+      85.83
+     ],
+     [
+      "2026-08-20",
+      87.83
+     ],
+     [
+      "2026-08-21",
+      87.06
+     ],
+     [
+      "2026-08-24",
+      85.01
+     ],
+     [
+      "2026-08-25",
+      82.36
+     ],
+     [
+      "2026-08-26",
+      82.23
+     ],
+     [
+      "2026-08-27",
+      83.53
+     ],
+     [
+      "2026-08-28",
+      83.4
+     ],
+     [
+      "2026-08-31",
+      85.76
+     ],
+     [
+      "2026-09-01",
+      90.22
+     ],
+     [
+      "2026-09-02",
+      91.01
+     ],
+     [
+      "2026-09-03",
+      91.3
+     ],
+     [
+      "2026-09-04",
+      91.48
+     ],
+     [
+      "2026-09-08",
+      93.03
+     ],
+     [
+      "2026-09-09",
+      96.05
+     ],
+     [
+      "2026-09-10",
+      102.48
+     ],
+     [
+      "2026-09-11",
+      100.05
+     ],
+     [
+      "2026-09-14",
+      101.39
+     ],
+     [
+      "2026-09-15",
+      105.83
+     ],
+     [
+      "2026-09-16",
+      102.43
+     ],
+     [
+      "2026-09-17",
+      101.91
+     ],
+     [
+      "2026-09-18",
+      100.3
+     ],
+     [
+      "2026-09-21",
+      95.78
+     ],
+     [
+      "2026-09-22",
+      94.59
+     ],
+     [
+      "2026-09-23",
+      92.16
+     ],
+     [
+      "2026-09-24",
+      94.61
+     ],
+     [
+      "2026-09-25",
+      92.41
+     ],
+     [
+      "2026-09-28",
+      92.6
+     ],
+     [
+      "2026-09-29",
+      89.38
+     ],
+     [
+      "2026-09-30",
+      90.42
+     ],
+     [
+      "2026-10-01",
+      92.87
+     ],
+     [
+      "2026-10-02",
+      91.11
+     ],
+     [
+      "2026-10-05",
+      89.43
+     ],
+     [
+      "2026-10-06",
+      89.44
+     ],
+     [
+      "2026-10-07",
+      88.28
+     ],
+     [
+      "2026-10-08",
+      91.49
+     ],
+     [
+      "2026-10-09",
+      91.85
+     ],
+     [
+      "2026-10-12",
+      93.74
+     ],
+     [
+      "2026-10-13",
+      94.14
+     ],
+     [
+      "2026-10-14",
+      95.09
+     ],
+     [
+      "2026-10-15",
+      97.97
+     ],
+     [
+      "2026-10-16",
+      101.41
+     ],
+     [
+      "2026-10-19",
+      103.66
+     ],
+     [
+      "2026-10-20",
+      101.79
+     ],
+     [
+      "2026-10-21",
+      97.15
+     ],
+     [
+      "2026-10-22",
+      99.47
+     ],
+     [
+      "2026-10-23",
+      103.27
+     ],
+     [
+      "2026-10-26",
+      101.76
+     ],
+     [
+      "2026-10-27",
+      99.9
+     ],
+     [
+      "2026-10-28",
+      102.78
+     ],
+     [
+      "2026-10-29",
+      102.0
+     ],
+     [
+      "2026-10-30",
+      104.12
+     ],
+     [
+      "2026-11-02",
+      96.46
+     ],
+     [
+      "2026-11-03",
+      96.09
+     ],
+     [
+      "2026-11-04",
+      88.12
+     ],
+     [
+      "2026-11-05",
+      90.52
+     ],
+     [
+      "2026-11-06",
+      90.83
+     ],
+     [
+      "2026-11-09",
+      86.85
+     ],
+     [
+      "2026-11-10",
+      86.04
+     ],
+     [
+      "2026-11-11",
+      86.53
+     ],
+     [
+      "2026-11-12",
+      88.74
+     ],
+     [
+      "2026-11-13",
+      88.56
+     ],
+     [
+      "2026-11-16",
+      85.72
+     ],
+     [
+      "2026-11-17",
+      86.01
+     ],
+     [
+      "2026-11-18",
+      83.26
+     ],
+     [
+      "2026-11-19",
+      83.21
+     ],
+     [
+      "2026-11-20",
+      83.98
+     ],
+     [
+      "2026-11-23",
+      80.17
+     ],
+     [
+      "2026-11-24",
+      82.05
+     ],
+     [
+      "2026-11-25",
+      83.68
+     ],
+     [
+      "2026-11-27",
+      83.08
+     ],
+     [
+      "2026-11-30",
+      82.4
+     ],
+     [
+      "2026-12-01",
+      86.41
+     ],
+     [
+      "2026-12-02",
+      86.99
+     ],
+     [
+      "2026-12-03",
+      84.36
+     ],
+     [
+      "2026-12-04",
+      83.09
+     ]
+    ]
+   },
+   {
+    "sym": "GC=F",
+    "label": "금",
+    "unit": "$",
+    "nd": 1,
+    "points": [
+     [
+      "2026-06-05",
+      4365.2998
+     ],
+     [
+      "2026-06-08",
+      4363.3999
+     ],
+     [
+      "2026-06-09",
+      4286.3999
+     ],
+     [
+      "2026-06-10",
+      4133.2998
+     ],
+     [
+      "2026-06-11",
+      4114.0
+     ],
+     [
+      "2026-06-12",
+      4238.7998
+     ],
+     [
+      "2026-06-15",
+      4351.6001
+     ],
+     [
+      "2026-06-16",
+      4354.3999
+     ],
+     [
+      "2026-06-17",
+      4381.3999
+     ],
+     [
+      "2026-06-18",
+      4245.8999
+     ],
+     [
+      "2026-06-22",
+      4202.7002
+     ],
+     [
+      "2026-06-23",
+      4149.3999
+     ],
+     [
+      "2026-06-24",
+      4008.8
+     ],
+     [
+      "2026-06-25",
+      4047.6001
+     ],
+     [
+      "2026-06-26",
+      4096.2998
+     ],
+     [
+      "2026-06-29",
+      4038.8999
+     ],
+     [
+      "2026-06-30",
+      4038.5
+     ],
+     [
+      "2026-07-01",
+      4082.3999
+     ],
+     [
+      "2026-07-02",
+      4125.7002
+     ],
+     [
+      "2026-07-06",
+      4167.5
+     ],
+     [
+      "2026-07-07",
+      4157.3999
+     ],
+     [
+      "2026-07-08",
+      4082.3999
+     ],
+     [
+      "2026-07-09",
+      4140.7998
+     ],
+     [
+      "2026-07-10",
+      4113.7002
+     ],
+     [
+      "2026-07-13",
+      4005.7
+     ],
+     [
+      "2026-07-14",
+      4069.7
+     ],
+     [
+      "2026-07-15",
+      4051.8
+     ],
+     [
+      "2026-07-16",
+      3992.1001
+     ],
+     [
+      "2026-07-17",
+      4018.8
+     ],
+     [
+      "2026-07-20",
+      4015.8999
+     ],
+     [
+      "2026-07-21",
+      4076.3999
+     ],
+     [
+      "2026-07-22",
+      4151.8999
+     ],
+     [
+      "2026-07-23",
+      4050.2
+     ],
+     [
+      "2026-07-24",
+      4070.8
+     ],
+     [
+      "2026-07-27",
+      4077.0
+     ],
+     [
+      "2026-07-28",
+      4038.7
+     ],
+     [
+      "2026-07-29",
+      4036.3
+     ],
+     [
+      "2026-07-30",
+      4100.1001
+     ],
+     [
+      "2026-07-31",
+      4107.0
+     ],
+     [
+      "2026-08-03",
+      4090.5
+     ],
+     [
+      "2026-08-04",
+      4152.6001
+     ],
+     [
+      "2026-08-05",
+      4305.2002
+     ],
+     [
+      "2026-08-06",
+      4299.6001
+     ],
+     [
+      "2026-08-07",
+      4399.7002
+     ],
+     [
+      "2026-08-10",
+      4419.7002
+     ],
+     [
+      "2026-08-11",
+      4441.1001
+     ],
+     [
+      "2026-08-12",
+      4467.5
+     ],
+     [
+      "2026-08-13",
+      4420.3999
+     ],
+     [
+      "2026-08-14",
+      4437.2998
+     ],
+     [
+      "2026-08-17",
+      4473.7002
+     ],
+     [
+      "2026-08-18",
+      4420.6001
+     ],
+     [
+      "2026-08-19",
+      4545.2998
+     ],
+     [
+      "2026-08-20",
+      4571.3999
+     ],
+     [
+      "2026-08-21",
+      4680.6001
+     ],
+     [
+      "2026-08-24",
+      4697.7998
+     ],
+     [
+      "2026-08-25",
+      4694.5
+     ],
+     [
+      "2026-08-26",
+      4653.2998
+     ],
+     [
+      "2026-08-27",
+      4664.0
+     ],
+     [
+      "2026-08-28",
+      4529.8999
+     ],
+     [
+      "2026-08-31",
+      4481.5
+     ],
+     [
+      "2026-09-01",
+      4396.3999
+     ],
+     [
+      "2026-09-02",
+      4414.6001
+     ],
+     [
+      "2026-09-03",
+      4539.8999
+     ],
+     [
+      "2026-09-04",
+      4476.6001
+     ],
+     [
+      "2026-09-08",
+      4439.0
+     ],
+     [
+      "2026-09-09",
+      4460.7002
+     ],
+     [
+      "2026-09-10",
+      4407.2998
+     ],
+     [
+      "2026-09-11",
+      4408.8999
+     ],
+     [
+      "2026-09-14",
+      4351.8999
+     ],
+     [
+      "2026-09-15",
+      4332.7998
+     ],
+     [
+      "2026-09-16",
+      4387.5
+     ],
+     [
+      "2026-09-17",
+      4399.7002
+     ],
+     [
+      "2026-09-18",
+      4424.8999
+     ],
+     [
+      "2026-09-21",
+      4383.8999
+     ],
+     [
+      "2026-09-22",
+      4376.3999
+     ],
+     [
+      "2026-09-23",
+      4318.3999
+     ],
+     [
+      "2026-09-24",
+      4298.0
+     ],
+     [
+      "2026-09-25",
+      4321.2002
+     ],
+     [
+      "2026-09-28",
+      4168.3999
+     ],
+     [
+      "2026-09-29",
+      4179.7002
+     ],
+     [
+      "2026-09-30",
+      4186.7002
+     ],
+     [
+      "2026-10-01",
+      4202.2998
+     ],
+     [
+      "2026-10-02",
+      4162.2998
+     ],
+     [
+      "2026-10-05",
+      4156.7998
+     ],
+     [
+      "2026-10-06",
+      4187.1001
+     ],
+     [
+      "2026-10-07",
+      4140.7002
+     ],
+     [
+      "2026-10-08",
+      4157.0
+     ],
+     [
+      "2026-10-09",
+      4216.2998
+     ],
+     [
+      "2026-10-12",
+      4190.6001
+     ],
+     [
+      "2026-10-13",
+      4177.2998
+     ],
+     [
+      "2026-10-14",
+      4107.8999
+     ],
+     [
+      "2026-10-15",
+      4170.1001
+     ],
+     [
+      "2026-10-16",
+      4181.1001
+     ],
+     [
+      "2026-10-19",
+      4160.1001
+     ],
+     [
+      "2026-10-20",
+      4142.6001
+     ],
+     [
+      "2026-10-21",
+      4150.0
+     ],
+     [
+      "2026-10-22",
+      4060.3999
+     ],
+     [
+      "2026-10-23",
+      4007.8999
+     ],
+     [
+      "2026-10-26",
+      4038.3999
+     ],
+     [
+      "2026-10-27",
+      4074.6001
+     ],
+     [
+      "2026-10-28",
+      4051.6001
+     ],
+     [
+      "2026-10-29",
+      4031.3999
+     ],
+     [
+      "2026-10-30",
+      3898.8999
+     ],
+     [
+      "2026-11-02",
+      3969.6001
+     ],
+     [
+      "2026-11-03",
+      3940.3999
+     ],
+     [
+      "2026-11-04",
+      4073.0
+     ],
+     [
+      "2026-11-05",
+      4113.5
+     ],
+     [
+      "2026-11-06",
+      4074.8999
+     ],
+     [
+      "2026-11-09",
+      4114.5
+     ],
+     [
+      "2026-11-10",
+      4030.2
+     ],
+     [
+      "2026-11-11",
+      4000.5
+     ],
+     [
+      "2026-11-12",
+      3885.3
+     ],
+     [
+      "2026-11-13",
+      3886.3
+     ],
+     [
+      "2026-11-16",
+      3853.0
+     ],
+     [
+      "2026-11-17",
+      3864.2
+     ],
+     [
+      "2026-11-18",
+      3741.8999
+     ],
+     [
+      "2026-11-19",
+      3685.5
+     ],
+     [
+      "2026-11-20",
+      3515.3999
+     ],
+     [
+      "2026-11-23",
+      3651.3999
+     ],
+     [
+      "2026-11-24",
+      3561.8999
+     ],
+     [
+      "2026-11-25",
+      3535.8
+     ],
+     [
+      "2026-11-27",
+      3639.6001
+     ],
+     [
+      "2026-11-30",
+      3665.8
+     ],
+     [
+      "2026-12-01",
+      3627.7
+     ],
+     [
+      "2026-12-02",
+      3679.5
+     ],
+     [
+      "2026-12-03",
+      3770.8999
+     ],
+     [
+      "2026-12-04",
+      3808.3999
+     ]
+    ]
+   },
+   {
+    "sym": "BTC-USD",
+    "label": "비트코인",
+    "unit": "$",
+    "nd": 0,
+    "points": [
+     [
+      "2026-06-05",
+      60922.668
+     ],
+     [
+      "2026-06-06",
+      60867.4141
+     ],
+     [
+      "2026-06-07",
+      63239.5195
+     ],
+     [
+      "2026-06-08",
+      63090.5898
+     ],
+     [
+      "2026-06-09",
+      61643.7812
+     ],
+     [
+      "2026-06-10",
+      61449.2891
+     ],
+     [
+      "2026-06-11",
+      63561.0547
+     ],
+     [
+      "2026-06-12",
+      63543.1992
+     ],
+     [
+      "2026-06-13",
+      64421.3242
+     ],
+     [
+      "2026-06-14",
+      65710.3984
+     ],
+     [
+      "2026-06-15",
+      66289.5
+     ],
+     [
+      "2026-06-16",
+      65600.6406
+     ],
+     [
+      "2026-06-17",
+      64418.4453
+     ],
+     [
+      "2026-06-18",
+      62896.4727
+     ],
+     [
+      "2026-06-19",
+      63540.8359
+     ],
+     [
+      "2026-06-20",
+      64239.6758
+     ],
+     [
+      "2026-06-21",
+      63237.5391
+     ],
+     [
+      "2026-06-22",
+      63952.1055
+     ],
+     [
+      "2026-06-23",
+      62668.0195
+     ],
+     [
+      "2026-06-24",
+      60995.1328
+     ],
+     [
+      "2026-06-25",
+      59721.6758
+     ],
+     [
+      "2026-06-26",
+      60016.4297
+     ],
+     [
+      "2026-06-27",
+      59940.0977
+     ],
+     [
+      "2026-06-28",
+      59532.3398
+     ],
+     [
+      "2026-06-29",
+      60138.3789
+     ],
+     [
+      "2026-06-30",
+      58558.8594
+     ],
+     [
+      "2026-07-01",
+      60003.7578
+     ],
+     [
+      "2026-07-02",
+      61485.3008
+     ],
+     [
+      "2026-07-03",
+      62544.1992
+     ],
+     [
+      "2026-07-04",
+      63088.3047
+     ],
+     [
+      "2026-07-05",
+      63547.8828
+     ],
+     [
+      "2026-07-06",
+      63995.0156
+     ],
+     [
+      "2026-07-07",
+      63297.3945
+     ],
+     [
+      "2026-07-08",
+      62257.5742
+     ],
+     [
+      "2026-07-09",
+      63193.1484
+     ],
+     [
+      "2026-07-10",
+      64127.1406
+     ],
+     [
+      "2026-07-11",
+      63802.0273
+     ],
+     [
+      "2026-07-12",
+      63758.2188
+     ],
+     [
+      "2026-07-13",
+      62239.1211
+     ],
+     [
+      "2026-07-14",
+      64956.1133
+     ],
+     [
+      "2026-07-15",
+      64712.375
+     ],
+     [
+      "2026-07-16",
+      63789.2812
+     ],
+     [
+      "2026-07-17",
+      63899.4609
+     ],
+     [
+      "2026-07-18",
+      64796.6016
+     ],
+     [
+      "2026-07-19",
+      64690.8047
+     ],
+     [
+      "2026-07-20",
+      65230.0273
+     ],
+     [
+      "2026-07-21",
+      66505.125
+     ],
+     [
+      "2026-07-22",
+      66100.7969
+     ],
+     [
+      "2026-07-23",
+      65044.8125
+     ],
+     [
+      "2026-07-24",
+      64098.4961
+     ],
+     [
+      "2026-07-25",
+      64311.8125
+     ],
+     [
+      "2026-07-26",
+      65340.3008
+     ],
+     [
+      "2026-07-27",
+      63724.8984
+     ],
+     [
+      "2026-07-28",
+      63871.3633
+     ],
+     [
+      "2026-07-29",
+      63908.168
+     ],
+     [
+      "2026-07-30",
+      64725.3086
+     ],
+     [
+      "2026-07-31",
+      62813.7461
+     ],
+     [
+      "2026-08-01",
+      62763.3203
+     ],
+     [
+      "2026-08-02",
+      63482.0
+     ],
+     [
+      "2026-08-03",
+      63460.8984
+     ],
+     [
+      "2026-08-04",
+      64055.9531
+     ],
+     [
+      "2026-08-05",
+      64597.5
+     ],
+     [
+      "2026-08-06",
+      64262.1133
+     ],
+     [
+      "2026-08-07",
+      64880.1914
+     ],
+     [
+      "2026-08-08",
+      64904.6875
+     ],
+     [
+      "2026-08-09",
+      64844.8867
+     ],
+     [
+      "2026-08-10",
+      63910.5859
+     ],
+     [
+      "2026-08-11",
+      63551.875
+     ],
+     [
+      "2026-08-12",
+      63402.4336
+     ],
+     [
+      "2026-08-13",
+      63402.1719
+     ],
+     [
+      "2026-08-14",
+      62975.5938
+     ],
+     [
+      "2026-08-15",
+      63024.3203
+     ],
+     [
+      "2026-08-16",
+      62818.6523
+     ],
+     [
+      "2026-08-17",
+      64506.2539
+     ],
+     [
+      "2026-08-18",
+      64680.7109
+     ],
+     [
+      "2026-08-19",
+      69266.1875
+     ],
+     [
+      "2026-08-20",
+      73032.7578
+     ],
+     [
+      "2026-08-21",
+      78335.1875
+     ],
+     [
+      "2026-08-22",
+      77083.4141
+     ],
+     [
+      "2026-08-23",
+      77755.2656
+     ],
+     [
+      "2026-08-24",
+      78964.4844
+     ],
+     [
+      "2026-08-25",
+      78564.9766
+     ],
+     [
+      "2026-08-26",
+      79027.4219
+     ],
+     [
+      "2026-08-27",
+      80257.5391
+     ],
+     [
+      "2026-08-28",
+      77830.2891
+     ],
+     [
+      "2026-08-29",
+      78245.8125
+     ],
+     [
+      "2026-08-30",
+      77667.5703
+     ],
+     [
+      "2026-08-31",
+      78548.6328
+     ],
+     [
+      "2026-09-01",
+      77403.625
+     ],
+     [
+      "2026-09-02",
+      77300.4766
+     ],
+     [
+      "2026-09-03",
+      81271.7422
+     ],
+     [
+      "2026-09-04",
+      79671.9688
+     ],
+     [
+      "2026-09-05",
+      79823.8672
+     ],
+     [
+      "2026-09-06",
+      80350.0469
+     ],
+     [
+      "2026-09-07",
+      79115.8516
+     ],
+     [
+      "2026-09-08",
+      78438.5781
+     ],
+     [
+      "2026-09-09",
+      78259.5234
+     ],
+     [
+      "2026-09-10",
+      76568.125
+     ],
+     [
+      "2026-09-11",
+      77173.7969
+     ],
+     [
+      "2026-09-12",
+      77270.4688
+     ],
+     [
+      "2026-09-13",
+      76838.1562
+     ],
+     [
+      "2026-09-14",
+      78163.3828
+     ],
+     [
+      "2026-09-15",
+      75612.5078
+     ],
+     [
+      "2026-09-16",
+      76150.3203
+     ],
+     [
+      "2026-09-17",
+      76403.7734
+     ],
+     [
+      "2026-09-18",
+      80901.4609
+     ],
+     [
+      "2026-09-19",
+      81233.6797
+     ],
+     [
+      "2026-09-20",
+      81142.6094
+     ],
+     [
+      "2026-09-21",
+      86602.9141
+     ],
+     [
+      "2026-09-22",
+      86172.2812
+     ],
+     [
+      "2026-09-23",
+      84383.0078
+     ],
+     [
+      "2026-09-24",
+      84379.0625
+     ],
+     [
+      "2026-09-25",
+      84034.9219
+     ],
+     [
+      "2026-09-26",
+      84406.4531
+     ],
+     [
+      "2026-09-27",
+      84458.0859
+     ],
+     [
+      "2026-09-28",
+      83502.6094
+     ],
+     [
+      "2026-09-29",
+      83622.4297
+     ],
+     [
+      "2026-09-30",
+      83553.8516
+     ],
+     [
+      "2026-10-01",
+      84853.1016
+     ],
+     [
+      "2026-10-02",
+      84497.2109
+     ],
+     [
+      "2026-10-03",
+      84763.5781
+     ],
+     [
+      "2026-10-04",
+      86480.3047
+     ],
+     [
+      "2026-10-05",
+      85786.5938
+     ],
+     [
+      "2026-10-06",
+      85557.5625
+     ],
+     [
+      "2026-10-07",
+      83275.9297
+     ],
+     [
+      "2026-10-08",
+      81676.3359
+     ],
+     [
+      "2026-10-09",
+      82546.3203
+     ],
+     [
+      "2026-10-10",
+      82912.2266
+     ],
+     [
+      "2026-10-11",
+      83679.4688
+     ],
+     [
+      "2026-10-12",
+      81762.5625
+     ],
+     [
+      "2026-10-13",
+      83095.125
+     ],
+     [
+      "2026-10-14",
+      81562.4922
+     ],
+     [
+      "2026-10-15",
+      82141.4609
+     ],
+     [
+      "2026-10-16",
+      81500.8047
+     ],
+     [
+      "2026-10-17",
+      81382.1484
+     ],
+     [
+      "2026-10-18",
+      82017.6016
+     ],
+     [
+      "2026-10-19",
+      81853.5391
+     ],
+     [
+      "2026-10-20",
+      82941.0
+     ],
+     [
+      "2026-10-21",
+      84011.9688
+     ],
+     [
+      "2026-10-22",
+      81311.8906
+     ],
+     [
+      "2026-10-23",
+      81074.1875
+     ],
+     [
+      "2026-10-24",
+      80790.8359
+     ],
+     [
+      "2026-10-25",
+      80024.0078
+     ],
+     [
+      "2026-10-26",
+      80006.6562
+     ],
+     [
+      "2026-10-27",
+      80805.0781
+     ],
+     [
+      "2026-10-28",
+      81267.5859
+     ],
+     [
+      "2026-10-29",
+      77775.1094
+     ],
+     [
+      "2026-10-30",
+      77198.2109
+     ],
+     [
+      "2026-10-31",
+      77434.75
+     ],
+     [
+      "2026-11-01",
+      78248.4531
+     ],
+     [
+      "2026-11-02",
+      76677.2969
+     ],
+     [
+      "2026-11-03",
+      77345.0469
+     ],
+     [
+      "2026-11-04",
+      80405.2891
+     ],
+     [
+      "2026-11-05",
+      75942.125
+     ],
+     [
+      "2026-11-06",
+      75746.9297
+     ],
+     [
+      "2026-11-07",
+      75747.5781
+     ],
+     [
+      "2026-11-08",
+      74584.6484
+     ],
+     [
+      "2026-11-09",
+      75223.1484
+     ],
+     [
+      "2026-11-10",
+      73720.1172
+     ],
+     [
+      "2026-11-11",
+      73964.4688
+     ],
+     [
+      "2026-11-12",
+      71342.9688
+     ],
+     [
+      "2026-11-13",
+      68249.2734
+     ],
+     [
+      "2026-11-14",
+      64128.0508
+     ],
+     [
+      "2026-11-15",
+      65305.0625
+     ],
+     [
+      "2026-11-16",
+      64855.8438
+     ],
+     [
+      "2026-11-17",
+      64893.9453
+     ],
+     [
+      "2026-11-18",
+      62987.2656
+     ],
+     [
+      "2026-11-19",
+      61901.8203
+     ],
+     [
+      "2026-11-20",
+      58798.9805
+     ],
+     [
+      "2026-11-21",
+      60094.0898
+     ],
+     [
+      "2026-11-22",
+      61161.9102
+     ],
+     [
+      "2026-11-23",
+      61210.9844
+     ],
+     [
+      "2026-11-24",
+      59747.7656
+     ],
+     [
+      "2026-11-25",
+      60378.1992
+     ],
+     [
+      "2026-11-26",
+      60494.7109
+     ],
+     [
+      "2026-11-27",
+      59866.3711
+     ],
+     [
+      "2026-11-28",
+      59321.4219
+     ],
+     [
+      "2026-11-29",
+      59959.4844
+     ],
+     [
+      "2026-11-30",
+      59535.6602
+     ],
+     [
+      "2026-12-01",
+      59621.582
+     ],
+     [
+      "2026-12-02",
+      58867.9922
+     ],
+     [
+      "2026-12-03",
+      52760.8906
+     ],
+     [
+      "2026-12-04",
+      48427.4414
+     ]
+    ]
+   }
+  ],
+  "editorial": "지난 호에는 유가라는 완충재가 생겨도 돈의 값이 꿈쩍하지 않았는데, 오늘은 고용이 줄었다는 숫자 앞에서도 물러서지 않았다. 달러는 고용 발표 뒤 잠깐 꺾였을 뿐 6주째 강세이고, 인도의 깜짝 0.5%p 인상은 미국발 고금리·강달러의 압박이 신흥국으로 번지고 있음을 보여 준다. 신용은 지수로 보면 조용하지만 AI 인프라 발행사만 따로 벌어지고 있다. 다음 주 FOMC에서 볼 것은 12월 결정이 아니라 1월의 문을 닫아 두는지다."
+ },
+ "column": {
+  "title": "고용보고서는 지났다, 12월 9일에 관문 셋이 남았다",
+  "standfirst": "고용보고서라는 관문은 지났지만 답은 오지 않았다. 엔비디아의 분기 보고서 연장 마감과 브로드컴 실적, 연준 결정이 한날에 몰려 있고, 그 전에 월요일 장이 먼저 열린다.",
+  "byline": "편집장",
+  "cards": [
+   {
+    "tag": "고용",
+    "title": "11월 비농업 고용",
+    "num": "-6천 명",
+    "text": "예상은 8만~9만 명 증가였다. 실업률은 4.0%로 2025년 1월 이후 가장 낮고, 3개월 평균은 월 4.7만 명이다.",
+    "tone": "down"
+   },
+   {
+    "tag": "풍향계",
+    "title": "역풍 구간(12/3 장 기준)",
+    "num": "34.5",
+    "text": "1주 전 51.0에서 16.5점 내렸다. 유동성 점수 1.9가 눌렀고, 아래 문턱 30까지 4.5점 남았다.",
+    "tone": "down"
+   },
+   {
+    "tag": "일정",
+    "title": "한날에 겹친 관문 셋",
+    "num": "12월 9일",
+    "text": "엔비디아 10-Q 연장 마감, 브로드컴 실적, FOMC 결정(한국 10일 새벽 4시)이 같은 날이다.",
+    "tone": "flat"
+   }
+  ],
+  "sections": [
+   {
+    "h": "오늘 알아야 할 것",
+    "body": [
+     "11월 비농업 고용이 6천 명 줄었는데 실업률은 4.0%로 내렸다. 일자리와 일할 사람이 함께 줄어든 결과로 읽히지만, 참가율 61.8%는 원자료로 확인하지 못했다. 9~10월 수정치 합계가 -7.8만 명이어서 석 달 평균은 월 4.7만 명까지 내려왔고, 늘어난 곳은 헬스케어(+1.7만)와 제조업(+1.3만) 정도다. 시간당 임금 상승률이 3.0%로 둔해진 것은 물가에는 좋은 소식이나, 연준의 눈은 아직 근원 PCE에 있다. 성장주의 할인율 부담은 12월 9일 결정문과 회견이 나올 때까지 그대로 남는다."
+    ]
+   },
+   {
+    "h": "시장을 보는 눈",
+    "body": [
+     "지금 시장을 움직이는 축은 여전히 돈의 값이다. 12월 4일 장을 담은 현황판에서 유동성 점수는 1.9로 그대로이고 심리는 3.3에서 3.1로 내려, 바람을 누르는 쪽이 하나에서 둘로 늘었다. VIX는 21.82로 마감해 20 위로 올라섰다. 금요일의 하락은 달러와 금리가 만든 역풍 위에 AI 고유의 악재가 얹힌 모양이다. IBK투자증권은 연말 소비가 처음 1조 달러를 넘어도 명목 +5.5% 가운데 실질은 +2.7%뿐이라고 봤다. 고용에 이어 소비도 숫자의 겉과 속이 다르다."
+    ]
+   },
+   {
+    "h": "최근 흐름 속 오늘",
+    "body": [
+     "최근 일곱 호를 이으면 물음이 한 칸씩 옮겨 왔다. 11월 26일에는 수요가 아니라 돈줄을, 12월 3일에는 좋은 사업인가가 아니라 얼마를 내는가를, 지난 호에는 무엇을 믿고 값을 매기는가를 물었다. 오늘은 그 돈을 누가 내는가다. 지난 호와 견주면 보안주의 자리는 그대로여서 포티넷이 8.31%, 아카마이가 7.28% 올랐고, 같은 AI 회사인 앤트로픽도 4.10% 올라 마감했다. 바뀐 것은 반도체다. 필라델피아 반도체지수는 하루 전 오른 폭보다 큰 6.40%를 내줬다."
+    ]
+   },
+   {
+    "h": "조심할 것",
+    "body": [
+     "오늘 숫자에는 조심할 곳이 여럿 있다. 미국 지수와 종목 등락은 마감 값이지만 풍향계에 쓰인 금리·신용 지표는 12월 3일 기준이어서 금요일의 충격이 아직 담기지 않았다. 오라클 5년 CDS가 384.87bp로 사상 최고라는 것은 전언이고 확인하지 못했다. 오픈AI의 목표 기업가치 하향과 현금 소진 450억 달러는 출처가 한 곳이다. 네비우스의 허가 전력 80MW는 외부 분석일 뿐 회사 확인이 아니며, 12월 3일 집단소송은 공식 보도를 찾지 못했다. 금 값은 자료끼리 크게 어긋나 이 칼럼에서는 쓰지 않는다."
+    ]
+   },
+   {
+    "h": "투자자가 할 일",
+    "body": [
+     "다음 주에 할 일은 사고파는 것이 아니라 가진 것을 다시 분류하는 일이다. AI 관련 보유 종목을 고객 집중도, 차입 의존도, 공시의 신뢰라는 세 줄로 나눠 보면 금요일에 왜 낙폭이 달랐는지가 보인다. 월요일에는 지수보다 동일가중 지수와 신용 지표를 먼저 보고, 12월 9일에는 엔비디아의 서류, 브로드컴이 말하는 오픈AI 몫, 연준이 1월에 대해 하는 말을 차례로 확인한다. 그 셋이 나오기 전의 등락은 결론이 아니라 중간 점수다."
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "if": "06:30에 나오는 12/4 장 현황판에서 풍향계가 30 아래로 내려갔다면",
+    "then": "돈 사정과 심리가 함께 나빠진 구간으로 읽고, 보유 종목 가운데 빚으로 산 몫과 차입 의존도가 높은 AI 인프라 종목부터 점검한다"
+   },
+   {
+    "if": "12/9까지 엔비디아가 10-Q를 내고 수출 통제 관련 수정이 없다면",
+    "then": "금요일 낙폭 가운데 공시 몫은 되돌릴 수 있는 것으로 보고, 남은 수요 걱정만 따로 떼어 본다"
+   },
+   {
+    "if": "12/9 브로드컴 실적에서 맞춤형 칩 수주의 고객별 몫이나 오픈AI 계약 일정이 언급된다면",
+    "then": "오픈AI 의존도가 높은 순서로 값이 갈린다는 가설을 그 숫자로 다시 맞춰 본다"
+   },
+   {
+    "if": "FOMC가 0.25%p를 올리면서 1월 추가 인상을 열어 둔다면",
+    "then": "장기금리가 내려오지 않는 기간을 더 길게 잡고, 이익이 먼 미래에 몰린 종목의 가치평가 가정을 다시 본다"
+   },
+   {
+    "if": "월요일에 투기등급 회사채 가산금리가 벌어지고 경기 방어주마저 함께 내린다면",
+    "then": "금요일을 업종 간 이동으로 본 해석을 거두고, 신용 지표와 달러를 매일 확인하는 쪽으로 돌린다"
+   },
+   {
+    "if": "12/15 앤트로픽 락업 해제 뒤 주가가 크게 움직인다면",
+    "then": "사업의 성적표로 읽지 않고 12/21 편입이 끝난 뒤의 값으로 판단을 미룬다"
+   }
+  ],
+  "board": "미국 12.04 장(현황판 12/5 06:21 판)",
+  "signals": [
+   {
+    "what": "고용이 줄었는데 1월까지 누적 0.5%p 이상 인상 확률이 67.8%",
+    "why": "약한 고용은 보통 인상 기대를 꺾는데, 이번에는 1월까지 내다본 확률마저 크게 움직이지 않았다. 시장이 고용보다 10월 근원 PCE 3.3%를 더 무겁게 본다는 뜻이다. IBK투자증권은 12월 인상은 이미 값에 들어 있고 변수는 점도표라고 본다. 9월 점도표의 내년 말 금리 4.375%보다 시장에 반영된 금리 4.875%가 두 번가량 높다는 것이다. 금리에 민감한 성장주와 빚 많은 AI 인프라 회사에는 할인율 부담이 이어지는 경로이고, 한국 시간 10일 밤 나오는 11월 CPI가 그다음 확인 지점이다."
+   },
+   {
+    "what": "엔비디아가 마감일인 12/4에 10-Q도, 연장 신청(NT 10-Q)도 내지 않았다",
+    "why": "한국 시간 5일 새벽까지 SEC에 두 서류 모두 올라오지 않았다. 닷새 연장을 쓰면 새 마감은 12월 9일이다. 주가는 오픈AI 보도 뒤 장 전 -3.5%였다가 세마포의 지연 보도 뒤 낙폭이 두 배로 커졌으니, 그 절반은 수요가 아니라 공시에 매겨진 값이다. 서류가 제때 나오면 이 몫은 되돌릴 수 있지만, 지연 사유가 수출 통제 관련 회계라면 반도체 전체의 신뢰 문제로 번진다. 지연 보도 자체는 아직 한 매체의 것이다."
+   },
+   {
+    "what": "헬스케어 +1.33% 대 기술 -3.22% — 내린 종목이 3,061개인 날 신고가는 209개로 늘었다",
+    "why": "전날까지 신저가가 신고가보다 많았는데, 이날은 209 대 189로 뒤집혔다. 자금의 피난처가 현금이 아니라 방어 업종이었다는 뜻이다. 현황판의 S&P500 신고가 목록에는 30곳이 올랐지만, 코스트코는 12월 4일 종가 1,105.04달러로 52주 고점(1,123달러) 아래였다. 반대 근거도 있다. 오른 종목은 2,277개로 전날보다 줄었고, 200일선 위 종목 비율은 59.8%로 내려갔다. 12월 7일 장에서 신고가 수가 유지되는지가 확인 지점이다."
+   },
+   {
+    "what": "반도체 세부 업종 -6.64%인 날 독립 발전사 -4.80%, 전기 장비 -5.26% — AI 걱정이 전력으로 번졌다",
+    "why": "칩 수요 걱정이 데이터센터에 전기를 대는 쪽까지 하루 만에 옮겨 붙었다. 콘스텔레이션·비스트라 같은 발전사와 버티브 같은 전기 장비 회사가 반도체와 비슷한 폭으로 내렸다(현황판). 시장이 이들을 안정적인 전력주가 아니라 AI 설비투자에 딸린 종목으로 값 매긴다는 뜻이다. SK증권은 2027년 전망에서 맨 위 설비투자가 흔들리면 장기공급계약도 함께 흔들리니 계약서보다 선수금을 보라고 했다. 미국 메모리가 아시아보다 덜 빠진 것도 그 선수금을 쥔 쪽이기 때문일 수 있다."
+   }
+  ],
+  "noise": [
+   {
+    "what": "젠슨 황 사임 확률 거래와 정치권 발언",
+    "why": "폴리마켓의 사임 확률, 일회성 주식 보상, 트럼프와 워런의 발언은 원문이 확인되지 않았다. 확률 시장의 숫자는 거래가 얇으면 몇 사람의 베팅만으로도 크게 움직인다. 엔비디아의 값을 실제로 가르는 것은 12월 9일까지 분기 보고서가 나오는지와 SEC 공시의 내용이다. 확인된 서류가 나오기 전까지 이 이야기들은 방향은 알려 주지 않고 변동성만 키운다."
+   },
+   {
+    "what": "비트코인 '양자 탓' 논쟁과 사이클 저점론",
+    "why": "암호화폐 공포·탐욕 지수 6은 2월 23일 뒤 가장 낮지만, 겁이 크다는 것과 바닥이라는 것은 다른 말이다. 12월 3일 하루 손실 실현액 약 40억 달러는 2022년 6월의 약 32억 달러를 넘었는데, 그때도 바닥은 몇 달 뒤였다. 주식 투자자에게 닿는 경로는 논쟁이 아니라 보유 기업의 강제 매도 여부다. 스트래티지의 평균 매입가는 7만5,424달러, 달러 준비금은 37억1천만 달러다. 보안주는 장중 거의 움직이지 않았다."
+   },
+   {
+    "what": "앤트로픽 지수 편입 매수 추정치(약 127억 달러 대 약 60억 달러)",
+    "why": "같은 사건을 두고 추정이 두 배 차이 난다. 127억 달러는 JP모건 추정을 다른 매체가 옮긴 것이어서 원문을 보지 못했다. 12월 15일 최대 3억 300만 주의 매도 제한이 풀리고 엿새 뒤 편입되므로, 그 주의 주가는 물량과 추종 매수의 힘겨루기다. 여기서 나온 등락으로 AI 수익화의 성패를 읽으면 틀리기 쉽다. 12월 11일 정기 변경에서 빠지는 종목이 정해지는 것이 먼저 볼 일이다."
+   },
+   {
+    "what": "코스피 -5.0%와 2주 만의 동반 사이드카",
+    "why": "코스피는 오전 5,682.55까지 올랐다가 5,241.55로 마감해 하루 진폭이 컸다. 그러나 직전 5거래일 동안 17.47% 오른 뒤였고, 1주 기준으로는 여전히 +6.63%다. 같은 날 원/달러가 오히려 내려 외국인 이탈이 환율 불안으로 번지지도 않았다. 미국 주식 투자자에게는 새 정보가 아니라, 미국 AI 뉴스가 반도체 비중이 큰 시장에서 크게 울린 메아리다. 월요일 한국 장은 미국 금요일 마감을 뒤따를 뿐이다."
+   }
+  ]
+ },
+ "company": {
+  "ranking": [
+   {
+    "name": "마이크론",
+    "telegram": 124,
+    "x": 12
+   },
+   {
+    "name": "테슬라",
+    "telegram": 76,
+    "x": 39
+   },
+   {
+    "name": "Arm",
+    "telegram": 45,
+    "x": 0
+   },
+   {
+    "name": "오라클",
+    "telegram": 22,
+    "x": 2
+   },
+   {
+    "name": "브로드컴",
+    "telegram": 17,
+    "x": 1
+   },
+   {
+    "name": "비바시스템즈",
+    "telegram": 3,
+    "x": 1
+   }
+  ],
+  "cards": [
+   {
+    "name": "마이크론",
+    "ticker": "MU",
+    "x": 12,
+    "headline": "골드만 '매수' 하루 만에 되돌린 마이크론, 17일 실적이 관문",
+    "what": "골드만삭스가 마이크론 투자의견을 '매수'로 올린 12월 3일 주가는 5.78% 올랐지만, 이튿날 오픈AI발 매도에 4.47% 내렸다. 메모리 공급 부족 전망이 바뀐 것은 아니다. 시장의 눈은 12월 17일 1분기(11월 마감) 실적과 다음 분기 가이던스로 옮겨 가고 있다.",
+    "key": [
+     {
+      "label": "주가 등락",
+      "value": "-4.47%",
+      "note": "12/4 종가 727.08달러"
+     },
+     {
+      "label": "12/3 등락",
+      "value": "+5.78%",
+      "note": "종가 761.10달러"
+     },
+     {
+      "label": "다음 실적",
+      "value": "12/17 장 마감 뒤",
+      "note": "매출 컨센서스 616.9억 달러"
+     },
+     {
+      "label": "연초 이후",
+      "value": "+159.15%",
+      "note": "Finviz, 12/4 장중"
+     }
+    ],
+    "detail": {
+     "summary": [
+      "골드만삭스의 제임스 슈나이더는 12월 3일 마이크론을 '중립'에서 '매수'로 올리며 AI 서버 수요가 2027년 내내 D램 공급 부족을 이어 갈 것이라고 봤다. 2028년 수요와 증설은 위험 요인으로 남겼다.",
+      "주가는 12월 3일 761.10달러(+5.78%)로 마감한 뒤 12월 4일 727.08달러(-4.47%)로 내렸다. 연초 이후로는 +159.15%다.",
+      "다음 실적은 12월 17일 장 마감 뒤다. 시장 컨센서스는 매출 616.9억 달러, 조정 EPS 38.21달러다(Finviz). 직전 분기에는 매출 542.3억 달러, EPS 33.42달러로 예상(513.3억 달러·31.77달러)을 넘었다.",
+      "야후 파이낸스는 마이크론이 올해 두 배 넘게 올라 반도체주 가운데 시가총액을 가장 많이(약 6,000억 달러) 늘렸다고 집계했다."
+     ],
+     "article": [
+      "골드만삭스의 '매수' 의견은 하루 만에 시험을 받았다. 골드만은 12월 3일 마이크론 투자의견을 '중립'에서 '매수'로 올렸고 주가는 그날 5.78% 올라 761달러에 마감했다. 그러나 이튿날 오픈AI 매출 정체 보도로 반도체주 전반에 매도가 몰리면서 마이크론도 4.47% 내렸다.",
+      "골드만이 본 것은 공급이다. 제임스 슈나이더 애널리스트는 AI 서버 수요가 2027년 내내 D램 공급 부족을 이어 가 이익 체력을 받쳐 줄 것이라며, 주가가 이를 제대로 반영하지 못하고 있다고 했다. 다만 대규모 증설과 2028년 수요의 불확실성은 위험으로 꼽았다. 메모리 업종에서는 샌디스크의 위험 대비 보상이 가장 매력적이고 마이크론이 그다음이라고 평가했다.",
+      "12월 4일의 하락은 이런 공급 전망이 바뀌어서가 아니라 AI 수요 전반에 대한 기대가 흔들린 결과다. 그래서 다음 확인은 실적이다. 마이크론은 12월 17일 장 마감 뒤 1분기(11월 마감) 실적을 낸다. 시장 컨센서스는 매출 616.9억 달러, 조정 EPS 38.21달러로 직전 분기(매출 542.3억 달러)보다 크게 늘어난 숫자다.",
+      "실적에서는 다음 분기 가이던스와 함께 고객사 주문이 2027년까지 확정돼 있는지, 증설 속도를 얼마나 높이는지가 눈여겨볼 대목이다. 공급 부족이 이어진다는 근거가 숫자로 나오면 이번 되돌림은 AI 기대의 흔들림으로 정리되고, 그렇지 않으면 '고점 사이클' 논쟁이 다시 커질 수 있다."
+     ],
+     "numbers": [
+      {
+       "label": "마이크론 주가 등락",
+       "value": "-4.47% (727.08달러)",
+       "note": "12/4 장중(미 동부 14시 50분께)",
+       "url": "https://finviz.com/quote.ashx?t=MU"
+      },
+      {
+       "label": "마이크론 12/3 종가",
+       "value": "761.10달러 (+5.78%)",
+       "url": "https://finviz.com/quote.ashx?t=MU"
+      },
+      {
+       "label": "마이크론 연초 이후",
+       "value": "+159.15%",
+       "note": "12/4 장중",
+       "url": "https://finviz.com/quote.ashx?t=MU"
+      },
+      {
+       "label": "마이크론 1분기 컨센서스",
+       "value": "매출 616.9억 달러 · EPS 38.21달러",
+       "url": "https://finviz.com/quote.ashx?t=MU"
+      },
+      {
+       "label": "마이크론 직전 분기 실적",
+       "value": "매출 542.3억 달러 · EPS 33.42달러",
+       "note": "예상 513.3억 달러·31.77달러",
+       "url": "https://finviz.com/quote.ashx?t=MU"
+      },
+      {
+       "label": "골드만 마이크론 투자의견",
+       "value": "중립 → 매수",
+       "note": "12/3",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/micron-upgraded-goldman-sachs-favorable-130854997.html"
+      }
+     ],
+     "views": [
+      {
+       "label": "낙관",
+       "text": "골드만은 AI 서버 수요가 2027년 내내 D램 공급 부족을 이어 가 이익 체력을 받친다고 봤다."
+      },
+      {
+       "label": "신중",
+       "text": "골드만도 대규모 증설과 2028년 수요 불확실성을 위험으로 꼽았고, 메모리주가 가장 싸 보일 때가 사이클 꼭지였다는 지적도 나온다."
+      }
+     ],
+     "checks": [
+      {
+       "item": "골드만 '중립→매수' 상향",
+       "verdict": "일치"
+      },
+      {
+       "item": "골드만 목표주가 1,100달러(1,250달러에서 하향)",
+       "verdict": "확인 안 됨"
+      },
+      {
+       "item": "12/3 종가 761.10달러(+5.78%)",
+       "verdict": "일치"
+      }
+     ],
+     "watch": [
+      "12월 17일 실적의 다음 분기 매출 가이던스",
+      "2027년 물량 계약·증설 계획 발표",
+      "샌디스크·SK하이닉스 등 메모리주와 함께 움직이는지"
+     ],
+     "sources": [
+      {
+       "name": "IT의 신 이형수",
+       "meta": "12.04 06:11 · 조회 4,439",
+       "url": "https://t.me/hslpartners/9896"
+      },
+      {
+       "name": "키움 반도체,이차전지 PRIME☀️",
+       "meta": "12.04 07:34 · 조회 529",
+       "url": "https://t.me/kiwoom_semibat/19082"
+      },
+      {
+       "name": "📈실시간 특징주 뉴스 속보📈 [그로쓰리서치]",
+       "meta": "12.04 09:59 · 조회 241",
+       "url": "https://t.me/rocket_news1/39311"
+      }
+     ]
+    },
+    "id": "c1",
+    "kicker": "개별 기업",
+    "title": "마이크론",
+    "telegram": 124,
+    "metrics": {
+     "price": "727.08",
+     "change": "-4.47%",
+     "earnings": "12.17 장후"
+    }
+   },
+   {
+    "name": "테슬라",
+    "ticker": "TSLA",
+    "x": 39,
+    "headline": "테슬라 주총, 합병은 '진전·미합의' — HW3 차주엔 할인",
+    "what": "테슬라가 12월 3일 연례 주주총회를 열었다. 이사회 의장이 스페이스X와의 합병 협상이 진전됐지만 최종 합의에는 이르지 못했다고 밝혔다고 전해졌고, 머스크는 구형 HW3 칩 차주가 새 차로 바꿀 때 할인과 FSD 이전을 주겠다고 했다. 주가는 12월 4일 3.32% 내렸다.",
+    "key": [
+     {
+      "label": "주가 등락",
+      "value": "-3.32%",
+      "note": "12/4 종가 410.65달러"
+     },
+     {
+      "label": "두 회사 합산 시가총액",
+      "value": "약 3.6조 달러",
+      "note": "야후 파이낸스"
+     },
+     {
+      "label": "3분기 영업이익",
+      "value": "7.18억 달러",
+      "note": "스페이스X는 27.9억 달러"
+     },
+     {
+      "label": "연초 이후",
+      "value": "-8.39%",
+      "note": "Finviz, 12/4 장중"
+     }
+    ],
+    "detail": {
+     "summary": [
+      "블룸버그는 11월 12일 테슬라와 스페이스X가 합병 협상에서 진전을 보여 이르면 12월 발표할 수 있고, 2027년 초로 밀릴 가능성도 있다고 보도했다. 성탄절 전 발표를 목표로 한다는 보도도 이어졌지만 회사가 확인한 일정은 없다.",
+      "텔레그램 여러 방에 따르면 로빈 덴홈 의장은 주총에서 협상이 진전됐으나 최종 합의는 아니라고 밝혔다. 전액 주식 교환 방식이 검토되고 머스크는 협상에서 빠져 있다는 전언도 있다.",
+      "야후 파이낸스는 두 회사 합산 가치가 약 3.6조 달러이며, 3분기 영업이익은 스페이스X(27.9억 달러)가 테슬라(7.18억 달러)의 4배 가까이라고 분석했다.",
+      "머스크는 HW3 칩 차주가 AI4 차량으로 바꿀 때 할인을 주고 일시불로 산 FSD를 옮겨 주겠다고 했다. 중국에서는 FSD(감독형)가 '부분 승인'을 받았다는 블룸버그 보도가 나왔다."
+     ],
+     "article": [
+      "테슬라 주주총회의 관심은 안건보다 스페이스X와의 합병에 쏠렸다. 텔레그램 여러 방에 따르면 로빈 덴홈 이사회 의장은 12월 3일 주총에서 합병 협상이 진전됐지만 최종 합의에는 이르지 못했다고 밝혔다. 블룸버그는 앞서 11월 12일 두 회사가 이르면 12월 합병을 발표할 수 있고 2027년 초로 밀릴 수도 있다고 보도했다. 성탄절 전 발표를 목표로 한다는 보도도 나왔지만 회사가 확인한 일정은 없다.",
+      "합치면 어떤 회사가 될지는 숫자로 가늠할 수 있다. 야후 파이낸스는 두 회사의 합산 가치를 약 3.6조 달러로 추산했다. 3분기 합산 매출 426억 달러 가운데 절반 가까이는 테슬라 자동차 사업에서 나왔지만, 영업이익은 스페이스X가 27.9억 달러로 테슬라(7.18억 달러)의 4배 가까이였다. 테슬라 주주로서는 이익을 더 많이 내는 AI·우주 사업의 지분을 얻는 대신, 머스크의 지배력이 커지는 지배구조 문제를 함께 떠안는 셈이다.",
+      "주총에서 나온 소비자 쪽 약속도 있다. 머스크는 최신 FSD를 돌리지 못하는 HW3 칩 차주가 AI4 차량으로 바꿀 때 할인을 주고, 일시불로 산 FSD는 새 차로 옮겨 주겠다고 했다. 중국에서는 FSD(감독형)가 '부분 승인'을 받았다는 블룸버그 보도가 나왔고, 유럽에서는 프랑스 교통장관이 FSD 승인에 힘을 실었다. 사이버캡 생산·가격 목표도 거론됐지만 회사 자료로는 확인되지 않았다.",
+      "주가는 12월 4일 3.32% 내린 410.65달러로 연초 대비 -8.39%다. 합병은 아직 보도와 회사 측 발언 수준이고 조건도 공개되지 않았다. 실제 발표가 나오는지, 나온다면 교환 비율과 기존 주주 보호 장치가 어떻게 정해지는지가 다음 확인 거리다."
+     ],
+     "numbers": [
+      {
+       "label": "테슬라 주가 등락",
+       "value": "-3.32% (410.65달러)",
+       "note": "12/4 장중(미 동부 14시 50분께)",
+       "url": "https://finviz.com/quote.ashx?t=TSLA"
+      },
+      {
+       "label": "테슬라 연초 이후",
+       "value": "-8.39%",
+       "note": "12/4 장중",
+       "url": "https://finviz.com/quote.ashx?t=TSLA"
+      },
+      {
+       "label": "테슬라·스페이스X 합산 가치",
+       "value": "약 3.6조 달러",
+       "note": "12/4 야후 파이낸스",
+       "url": "https://finance.yahoo.com/technology/article/what-a-combined-tesla-and-spacex-would-look-like-in-one-chart-162156624.html"
+      },
+      {
+       "label": "3분기 영업이익(테슬라·스페이스X)",
+       "value": "7.18억 달러 · 27.9억 달러",
+       "note": "야후 파이낸스",
+       "url": "https://finance.yahoo.com/technology/article/what-a-combined-tesla-and-spacex-would-look-like-in-one-chart-162156624.html"
+      },
+      {
+       "label": "두 회사 3분기 합산 매출",
+       "value": "426억 달러",
+       "note": "야후 파이낸스",
+       "url": "https://finance.yahoo.com/technology/article/what-a-combined-tesla-and-spacex-would-look-like-in-one-chart-162156624.html"
+      },
+      {
+       "label": "합병 발표 시점(블룸버그)",
+       "value": "이르면 12월, 2027년 초 가능성",
+       "note": "11/12 보도",
+       "url": "https://driveteslacanada.ca/news/spacex-tesla-merger-december-report/"
+      }
+     ],
+     "views": [
+      {
+       "label": "신중",
+       "text": "하나증권은 합병이 기존 테슬라 주주에게 성장 기회를 주는 동시에 경영진 견제가 약해지는 지배구조 위험을 안긴다고 봤다."
+      },
+      {
+       "label": "중립",
+       "text": "의장 스스로 합의가 없다고 밝힌 만큼 성사를 전제로 주가를 판단하기는 이르다는 반응이 많다."
+      },
+      {
+       "label": "낙관",
+       "text": "HW3 차주 FSD 이전 혜택과 중국·유럽 승인 기대가 FSD 매출을 넓힐 수 있다는 시각도 있다."
+      }
+     ],
+     "checks": [
+      {
+       "item": "덴홈 의장 '진전, 최종 합의 아님' 발언",
+       "verdict": "일부 일치"
+      },
+      {
+       "item": "합병 발표 이르면 12월(블룸버그)",
+       "verdict": "일치"
+      },
+      {
+       "item": "HW3 차주 할인·FSD 이전, 중국 FSD 부분 승인",
+       "verdict": "일치"
+      },
+      {
+       "item": "사이버캡 연 12만5,000대·2만9,990달러",
+       "verdict": "확인 안 됨"
+      }
+     ],
+     "watch": [
+      "합병 공식 발표 여부와 교환 비율·주주 보호 장치",
+      "12월 15일 EU 회의에서 FSD 승인 표결",
+      "중국 FSD 출시 범위와 HW3 이전 프로그램 세부 조건"
+     ],
+     "sources": [
+      {
+       "name": "미국 주식 인사이더 🇺🇸 (US Stocks Insider)",
+       "meta": "12.04 06:26 · 조회 3,728",
+       "url": "https://t.me/insidertracking/70889"
+      },
+      {
+       "name": "습관이 부자를 만든다. 🧘",
+       "meta": "12.04 17:15 · 조회 3,733",
+       "url": "https://t.me/habit4117/89536"
+      },
+      {
+       "name": "하나증권 미국주식 강재구",
+       "meta": "12.04 06:51 · 조회 1,367",
+       "url": "https://t.me/hana_us_stock/11263"
+      },
+      {
+       "name": "테크밸리 Insight",
+       "meta": "12.04 21:15 · 조회 1,091",
+       "url": "https://t.me/triple_stock/17690"
+      },
+      {
+       "name": "[하나증권 ETF] 박승진",
+       "meta": "12.05 01:17 · 조회 240",
+       "url": "https://t.me/globaletfi/22991"
+      }
+     ]
+    },
+    "id": "c2",
+    "kicker": "개별 기업",
+    "title": "테슬라",
+    "telegram": 76,
+    "metrics": {
+     "price": "410.65",
+     "change": "-3.32%",
+     "earnings": "10.21 장후"
+    }
+   },
+   {
+    "name": "Arm",
+    "ticker": "ARM",
+    "x": 0,
+    "headline": "Arm -9%, '소프트뱅크가 떠받친 성장' 공매도 의혹",
+    "what": "공매도 성향의 매체 헌터브룩이 Arm 성장의 상당 부분이 모회사 소프트뱅크와의 거래에서 나왔다는 보고서를 내자, Arm 주가가 12월 4일 장중 9% 넘게 떨어졌다. 소프트뱅크와 Arm은 시장 조건에 맞춘 거래라고 반박했고, 헌터브룩 쪽 투자 회사는 Arm을 공매도하고 있다고 공개했다.",
+    "key": [
+     {
+      "label": "주가 등락",
+      "value": "-9.15%",
+      "note": "12/4 장중(미 동부 14시 50분께) 163.20달러"
+     },
+     {
+      "label": "소프트뱅크 계열 매출 비중",
+      "value": "14%",
+      "note": "헌터브룩 주장"
+     },
+     {
+      "label": "소프트뱅크 보유 지분",
+      "value": "86%",
+      "note": "보고서 인용"
+     },
+     {
+      "label": "52주 고점 대비",
+      "value": "-63.95%",
+      "note": "12/4 장중"
+     }
+    ],
+    "detail": {
+     "summary": [
+      "헌터브룩은 Arm이 소프트뱅크 계열사에 판 매출이 2년 새 약 400만 달러에서 7억 달러로 늘어 전체 매출의 14%, 직전 회계연도 매출 증가분의 61%를 차지했다고 주장했다.",
+      "소프트뱅크가 완전 자회사인 그래프코어·암페어의 엔지니어링 비용을 떠안고, 그 작업에서 나온 지식재산은 Arm이 갖는 구조라는 의혹도 제기했다.",
+      "보고서는 소프트뱅크가 Arm 지분 86%를 갖고 있고, Arm 주식을 담보로 250억 달러를 빌려 보유 주식 6주 가운데 5주가 담보로 잡혀 있다고 적었다.",
+      "소프트뱅크는 시장 조건에 맞춘 거래라고, Arm은 감사위원회가 계열사 거래를 감독하며 암페어의 Arm 관련 작업 비용 740만 달러를 회계에 반영했다고 반박했다. 지식재산 귀속 질문에는 답하지 않았다.",
+      "헌터브룩의 투자 회사 헌터브룩 캐피털은 Arm 공매도와 함께 비교 가능한 증권의 매수 포지션을 갖고 있다고 밝혔다. 주가는 12월 4일 장중 163.20달러(-9.15%)다."
+     ],
+     "article": [
+      "Arm 주가가 공매도 보고서 한 편에 크게 흔들렸다. 공매도 성향의 탐사 매체 헌터브룩은 'Arm의 성장이 모회사 소프트뱅크와의 거래로 부풀려졌다'는 취지의 보고서를 냈고, Arm 주가는 12월 4일 장중 9% 넘게 내려 163달러대에서 거래됐다. 52주 고점보다 60% 넘게 낮은 수준이다.",
+      "보고서의 핵심은 매출의 출처다. 헌터브룩은 Arm이 소프트뱅크 계열사에 올린 매출이 2년 새 약 400만 달러에서 7억 달러로 늘어 전체 매출의 14%, 직전 회계연도 매출 증가분의 61%를 차지했다고 주장했다. 소프트뱅크가 완전 자회사인 그래프코어·암페어의 엔지니어링 비용을 떠안고, 그 성과물인 지식재산은 Arm이 가져간다는 의혹도 제기했다. 비용은 모회사 쪽으로, 매출과 기술은 Arm 쪽으로 쌓였다는 주장이다.",
+      "모회사의 재무 사정과 엮인 대목도 있다. 보고서에 따르면 소프트뱅크는 Arm 지분 86%를 갖고 있고 이 주식을 담보로 250억 달러를 빌렸다. 르네 하스 Arm 최고경영자(CEO)가 소프트뱅크 이사회에 앉아 있고 이번 주 부회장에 올랐다는 점도 지배구조 문제로 짚었다. 소프트뱅크가 자금을 아끼려 계약을 줄이거나 담보 주식을 내다 팔면 유통 주식이 적은 Arm 주가가 바로 압박을 받는다는 논리다.",
+      "두 회사는 반박했다. 소프트뱅크는 Arm과의 거래가 시장 조건에 맞춰 이뤄진다고 했고, Arm은 감사위원회가 계열사 거래를 감독하며 암페어의 Arm 관련 작업 비용 740만 달러를 회계에 반영했다고 밝혔다. 다만 계약이 지식재산 귀속을 바꾸는지에 대해서는 답하지 않았다.",
+      "보고서를 읽을 때는 이해관계도 함께 봐야 한다. 헌터브룩의 투자 회사인 헌터브룩 캐피털은 Arm 공매도와 함께 비교 가능한 증권의 매수 포지션을 갖고 있다고 공개했다. 주가가 내려야 이익을 보는 쪽의 주장이라는 뜻이다. 의혹이 사실인지는 회사의 추가 해명과 다음 실적에서 계열사 매출을 얼마나 자세히 공개하는지로 가려질 전망이다."
+     ],
+     "numbers": [
+      {
+       "label": "Arm 주가 등락",
+       "value": "-9.15% (163.20달러)",
+       "note": "12/4 장중(미 동부 14시 50분께)",
+       "url": "https://finviz.com/quote.ashx?t=ARM"
+      },
+      {
+       "label": "Arm 52주 고점 대비",
+       "value": "-63.95%",
+       "note": "12/4 장중",
+       "url": "https://finviz.com/quote.ashx?t=ARM"
+      },
+      {
+       "label": "Arm 소프트뱅크 계열 매출",
+       "value": "약 400만 → 7억 달러, 매출의 14%",
+       "note": "헌터브룩 주장",
+       "url": "https://finance.yahoo.com/technology/ai/articles/hunterbrook-bear-cave-allege-softbank-190246951.html"
+      },
+      {
+       "label": "Arm 매출 증가분 중 소프트뱅크 계열 몫",
+       "value": "61%",
+       "note": "직전 회계연도, 헌터브룩 주장",
+       "url": "https://finance.yahoo.com/technology/ai/articles/hunterbrook-bear-cave-allege-softbank-190246951.html"
+      },
+      {
+       "label": "소프트뱅크의 Arm 지분",
+       "value": "86%",
+       "note": "보고서 인용",
+       "url": "https://finance.yahoo.com/technology/ai/articles/hunterbrook-bear-cave-allege-softbank-190246951.html"
+      },
+      {
+       "label": "Arm 주식 담보 차입",
+       "value": "250억 달러",
+       "note": "헌터브룩 주장",
+       "url": "https://finance.yahoo.com/technology/ai/articles/hunterbrook-bear-cave-allege-softbank-190246951.html"
+      }
+     ],
+     "views": [
+      {
+       "label": "신중",
+       "text": "모회사 거래가 성장의 상당 부분이라면 소프트뱅크가 '방어 모드'로 돌아설 때 Arm 실적도 같이 꺾일 수 있다는 지적이 나온다."
+      },
+      {
+       "label": "반론",
+       "text": "보고서를 낸 쪽이 공매도 포지션을 가진 만큼 주장을 그대로 받아들이기 어렵고, 회사는 감사위원회 감독 아래 시장 조건 거래라고 반박했다."
+      },
+      {
+       "label": "중립",
+       "text": "텔레그램에서는 앞서 나온 비슷한 숏 리포트가 주가에 큰 효과가 없었다는 반응도 있었다."
+      }
+     ],
+     "checks": [
+      {
+       "item": "소프트뱅크 계열 매출 400만→7억 달러·14%",
+       "verdict": "일치"
+      },
+      {
+       "item": "그래프코어·암페어 비용 이전 의혹",
+       "verdict": "일치"
+      },
+      {
+       "item": "Arm 12/4 주가 하락",
+       "verdict": "일치"
+      }
+     ],
+     "watch": [
+      "Arm·소프트뱅크의 추가 해명이나 공시",
+      "소프트뱅크의 자금 확보 조치(담보 주식 처분·계열사 지원 축소) 여부",
+      "다음 실적에서 소프트뱅크 계열 매출 공개 범위"
+     ],
+     "sources": [
+      {
+       "name": "딘스티커 Dean's Ticker",
+       "meta": "12.04 10:22 · 조회 3,567",
+       "url": "https://t.me/d_ticker/4310"
+      }
+     ]
+    },
+    "id": "c3",
+    "kicker": "개별 기업",
+    "title": "Arm",
+    "telegram": 45,
+    "metrics": {
+     "price": "—",
+     "change": "—",
+     "earnings": "—"
+    }
+   },
+   {
+    "name": "오라클",
+    "ticker": "ORCL",
+    "x": 2,
+    "headline": "오픈AI 정체에 가장 크게 흔들린 오라클, 연초 대비 반 토막",
+    "what": "오픈AI 매출이 내부 목표를 20% 가까이 밑돌았다는 보도에 오라클 주가가 12월 4일 9% 넘게 떨어져 연초보다 절반 가까이 내려왔다. 오픈AI와 5년간 약 3,000억 달러 규모의 컴퓨팅 계약을 맺고, 이를 소화할 데이터센터를 빚을 늘려 짓고 있어 충격이 가장 컸다.",
+    "key": [
+     {
+      "label": "주가 등락",
+      "value": "-9.53%",
+      "note": "12/4 종가 97.43달러"
+     },
+     {
+      "label": "연초 이후",
+      "value": "-49.54%",
+      "note": "Finviz, 12/4 장중"
+     },
+     {
+      "label": "오픈AI 컴퓨팅 계약",
+      "value": "약 3,000억 달러",
+      "note": "약 5년"
+     },
+     {
+      "label": "잔여 이행의무(RPO)",
+      "value": "6,640억 달러",
+      "note": "8월 말, 오픈AI 몫 비공개"
+     }
+    ],
+    "detail": {
+     "summary": [
+      "월스트리트저널(WSJ)은 오픈AI의 11월 말 연환산 매출이 약 500억 달러로 두 달 전과 비슷하고, 4분기 내부 목표보다 20% 가까이 낮다고 보도했다.",
+      "오라클은 오픈AI와 약 5년간 3,000억 달러 규모의 컴퓨팅 계약을 맺었다. 8월 말 잔여 이행의무(RPO, 계약은 했지만 아직 매출로 잡지 않은 금액)는 6,640억 달러이고, 이 가운데 오픈AI 몫은 공개하지 않았다.",
+      "오라클의 부채는 1,250억 달러를 넘는다. 시장은 고객 쏠림, 차입 비용, 투자 회수 시점을 한꺼번에 문제 삼았다. 오픈AI가 계약을 줄이거나 취소했다는 발표는 없다.",
+      "주가는 12월 4일 종가 97.43달러(-9.53%)로 연초 이후 -49.54%, 52주 고점 대비 -60.70%다. 선행 주가수익비율(PER)은 8.9배까지 내려왔고, 다음 실적은 12월 14일 장 마감 뒤 나온다."
+     ],
+     "article": [
+      "오픈AI의 매출 정체 보도에 가장 크게 흔들린 곳은 오라클이었다. 월스트리트저널(WSJ)은 오픈AI의 11월 말 연환산 매출(최근 매출 속도로 1년을 벌었을 때의 금액)이 약 500억 달러로 두 달 전과 거의 같고, 4분기 내부 목표보다 20% 가까이 낮다고 보도했다. 오라클 주가는 12월 4일 9% 넘게 내려 97달러대에서 마감했다.",
+      "오라클이 유독 크게 반응한 까닭은 수주의 무게중심에 있다. 오라클은 오픈AI와 약 5년간 3,000억 달러 규모의 컴퓨팅 계약을 맺었고, 이 일감을 소화할 데이터센터를 새로 짓고 있다. 8월 말 잔여 이행의무(RPO)는 6,640억 달러까지 불었지만, 회사는 이 가운데 오픈AI 몫이 얼마인지 밝히지 않았다.",
+      "돈을 대는 방식도 부담이다. 오라클의 부채는 1,250억 달러를 넘는다. 고객 한 곳의 매출이 멈칫하자 '그 고객이 약속한 사용료를 제때 낼 수 있느냐'는 질문이 오라클의 빚 문제로 곧바로 번졌다. 월스트리트저널은 같은 날 오라클 채권 시장에서 새 경고 신호가 켜졌다고 전했다.",
+      "다만 오픈AI가 계약을 줄이거나 취소했다는 발표는 없다. 오픈AI는 9월 말 기준 1,300억 달러 이상의 재무 자원을 보유하고 있다고 밝혀 왔다. 이번 하락은 실제 손실보다 쏠림과 차입, 회수 시점에 대한 걱정이 주가에 먼저 반영된 것에 가깝다.",
+      "주가는 연초보다 절반 가까이(-49.54%) 내렸고 선행 PER은 8.9배까지 낮아졌다. 12월 14일 실적 발표에서 잔여 이행의무가 어떻게 바뀌었는지, 회사가 오픈AI 의존도와 자금 조달 계획을 얼마나 설명하는지가 다음 관문이다."
+     ],
+     "numbers": [
+      {
+       "label": "오라클 주가 등락",
+       "value": "-9.53% (97.43달러)",
+       "note": "12/4 장중(미 동부 14시 50분께)",
+       "url": "https://finviz.com/quote.ashx?t=ORCL"
+      },
+      {
+       "label": "오라클 연초 이후",
+       "value": "-49.54%",
+       "note": "12/4 장중",
+       "url": "https://finviz.com/quote.ashx?t=ORCL"
+      },
+      {
+       "label": "오라클 52주 고점 대비",
+       "value": "-60.70%",
+       "note": "12/4 장중",
+       "url": "https://finviz.com/quote.ashx?t=ORCL"
+      },
+      {
+       "label": "오라클 선행 PER",
+       "value": "8.87배",
+       "note": "12/4 종가",
+       "url": "https://finviz.com/quote.ashx?t=ORCL"
+      },
+      {
+       "label": "오픈AI 11월 말 연환산 매출",
+       "value": "약 500억 달러 (내부 목표 대비 약 20% 미달)",
+       "note": "WSJ 보도 인용",
+       "url": "https://finance.yahoo.com/technology/ai/articles/openai-trails-revenue-target-nearly-132734335.html"
+      },
+      {
+       "label": "오라클·오픈AI 컴퓨팅 계약",
+       "value": "약 3,000억 달러 (약 5년)",
+       "note": "",
+       "url": "https://finance.yahoo.com/technology/ai/articles/oracle-shares-slide-openai-revenue-150600569.html"
+      }
+     ],
+     "views": [
+      {
+       "label": "신중",
+       "text": "수주잔고의 상당 부분이 한 고객의 지급 능력에 묶여 있어, 그 고객의 매출이 멈추면 잔고의 질부터 의심받는다는 지적이 나온다."
+      },
+      {
+       "label": "신중",
+       "text": "데이터센터를 빚으로 짓는 구조라 금리 5%대에서는 투자 회수가 늦어질수록 부담이 커진다는 시각이 있다."
+      },
+      {
+       "label": "반론",
+       "text": "계약 취소 발표는 없고 선행 PER 8배대에 이미 상당한 위험이 반영됐다는 의견도 있다."
+      }
+     ],
+     "checks": [
+      {
+       "item": "오픈AI 연환산 매출 약 500억 달러·내부 목표 약…",
+       "verdict": "일치"
+      },
+      {
+       "item": "오픈AI 계약 약 3",
+       "verdict": "일치"
+      },
+      {
+       "item": "오라클 신용 지표(CDS·회사채 금리) 사상 최고",
+       "verdict": "일부 일치"
+      }
+     ],
+     "watch": [
+      "12월 14일 실적에서 잔여 이행의무(RPO) 증감과 오픈AI 비중에 대한 설명",
+      "데이터센터 설비투자 계획과 회사채·대출 등 자금 조달 방식",
+      "오픈AI의 다음 자금 조달 결과와 컴퓨팅 약정 조정 여부"
+     ],
+     "sources": [
+      {
+       "name": "회색인간의 매크로 + 투자",
+       "meta": "12.04 11:50 · 조회 2,429",
+       "url": "https://t.me/mistergray_11/25615"
+      },
+      {
+       "name": "양파농장",
+       "meta": "12.05 01:04 · 조회 762",
+       "url": "https://t.me/Onionfarmer/18733"
+      },
+      {
+       "name": "뺀지뤼의 SKLab.(스크랩)",
+       "meta": "12.04 12:21 · 조회 89",
+       "url": "https://t.me/bbanjil/146520"
+      }
+     ]
+    },
+    "id": "c4",
+    "kicker": "개별 기업",
+    "title": "오라클",
+    "telegram": 22,
+    "metrics": {
+     "price": "97.43",
+     "change": "-9.53%",
+     "earnings": "12.14 장후"
+    }
+   },
+   {
+    "name": "브로드컴",
+    "ticker": "AVGO",
+    "x": 1,
+    "headline": "브로드컴 -7%대, 오픈AI 칩 계약에 발목 — 9일 실적이 시험대",
+    "what": "브로드컴 주가가 12월 4일 7% 넘게 내렸다. 오픈AI와 10기가와트(GW) 규모의 맞춤형 AI 칩을 함께 만들기로 한 회사라 매출 정체 보도를 피하지 못했다. 다만 주요 고객이 구글·메타 등으로 나뉘어 있다는 평가도 있어, 12월 9일 실적에서 AI 매출이 회사 전망(217억 달러)을 지키는지가 관건이다.",
+    "key": [
+     {
+      "label": "주가 등락",
+      "value": "-7.82%",
+      "note": "12/4 종가 317.18달러"
+     },
+     {
+      "label": "4분기 매출 가이던스",
+      "value": "약 348억 달러",
+      "note": "+93%, 9월 제시"
+     },
+     {
+      "label": "4분기 AI 반도체 가이던스",
+      "value": "217억 달러",
+      "note": "+236%"
+     },
+     {
+      "label": "다음 실적",
+      "value": "12/9 장 마감 뒤",
+      "note": "매출 컨센서스 348.8억 달러"
+     }
+    ],
+    "detail": {
+     "summary": [
+      "브로드컴 주가는 12월 4일 종가 317.18달러(-7.82%)로 52주 고점 대비 -35.69%다. 같은 날 필라델피아 반도체지수도 6% 넘게 내렸다.",
+      "오픈AI는 2025년 10월 브로드컴과 10GW 규모의 맞춤형 AI 가속기를 함께 개발해 2026년 하반기부터 2029년 말까지 배치하기로 했다(로이터).",
+      "회사는 9월 4분기(11월 초 마감) 매출 약 348억 달러(+93%), AI 반도체 매출 217억 달러(+236%)를 전망했다. 3분기 AI 반도체 매출은 167억 달러(+221%)였다.",
+      "모건스탠리의 조지프 무어는 11월 30일 브로드컴을 반도체 최선호주로 꼽고(목표주가 505달러), 프로세서 쪽 고객을 구글·대형 프런티어 모델 기업 한 곳·소형 프런티어 기업 한 곳·메타로 정리했다.",
+      "시장 컨센서스는 4분기 매출 348.8억 달러, 조정 EPS 3.83달러다(Finviz)."
+     ],
+     "article": [
+      "오픈AI 매출 정체 보도의 파장은 맞춤형 칩을 만드는 브로드컴에도 닿았다. 주가는 12월 4일 7% 넘게 내려 317달러대에서 마감했다. 오픈AI는 2025년 10월 브로드컴과 10GW 규모의 맞춤형 AI 가속기를 함께 개발해 2026년 하반기부터 2029년 말까지 배치하기로 했다. 고객이 버는 돈이 멈칫하면 칩 주문 속도도 늦춰질 수 있다는 걱정이 주가를 눌렀다.",
+      "다만 브로드컴의 AI 매출이 오픈AI 한 곳에 기대고 있지는 않다. 모건스탠리의 조지프 무어는 11월 30일 브로드컴을 반도체 최선호주로 꼽으면서 프로세서 쪽 고객을 구글, 대형 프런티어 모델 기업 한 곳, 소형 프런티어 기업 한 곳, 메타로 정리했다. 수출 규제에 덜 흔들리고 2028년 예상 이익 대비 주가가 10.7배로 낮다는 점도 근거로 들었다.",
+      "숫자로 확인할 기회는 곧 온다. 브로드컴은 12월 9일 장 마감 뒤 4분기(11월 초 마감) 실적을 낸다. 회사가 9월에 제시한 전망은 매출 약 348억 달러(+93%), AI 반도체 매출 217억 달러(+236%)다. 시장 컨센서스는 매출 348.8억 달러, 조정 EPS 3.83달러로 회사 전망과 거의 같다.",
+      "같은 날 오후에는 미국 연방공개시장위원회(FOMC) 결정도 나온다. 금리와 AI 수요라는 두 변수가 하루에 몰리는 셈이다. 실적에서는 AI 반도체 매출이 217억 달러를 넘는지와 함께, 다음 회계연도 AI 매출 전망과 오픈AI 물량이 언제 본격적으로 잡히는지에 대한 설명이 주가 방향을 가를 것으로 보인다."
+     ],
+     "numbers": [
+      {
+       "label": "브로드컴 주가 등락",
+       "value": "-7.82% (317.18달러)",
+       "note": "12/4 장중(미 동부 14시 50분께)",
+       "url": "https://finviz.com/quote.ashx?t=AVGO"
+      },
+      {
+       "label": "브로드컴 52주 고점 대비",
+       "value": "-35.69%",
+       "note": "12/4 장중",
+       "url": "https://finviz.com/quote.ashx?t=AVGO"
+      },
+      {
+       "label": "브로드컴 4분기 매출 가이던스",
+       "value": "약 348억 달러 (+93%)",
+       "note": "2026/9/2 발표",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000076/avgo-08022026x8kxex99.htm"
+      },
+      {
+       "label": "브로드컴 4분기 AI 반도체 가이던스",
+       "value": "217억 달러 (+236%)",
+       "note": "2026/9/2 발표",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000076/avgo-08022026x8kxex99.htm"
+      },
+      {
+       "label": "브로드컴 3분기 AI 반도체 매출",
+       "value": "167억 달러 (+221%)",
+       "note": "8/2 마감 분기",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000076/avgo-08022026x8kxex99.htm"
+      },
+      {
+       "label": "오픈AI·브로드컴 맞춤형 칩",
+       "value": "10GW, 2026년 하반기~2029년 말 배치",
+       "note": "2025/10 로이터",
+       "url": "https://finance.yahoo.com/news/openai-taps-broadcom-build-first-133408222.html"
+      }
+     ],
+     "views": [
+      {
+       "label": "신중",
+       "text": "맞춤형 칩은 고객 몇 곳에 매출이 몰리는 사업이라, 대형 고객 한 곳의 투자 속도만 바뀌어도 전망이 흔들린다는 지적이 있다."
+      },
+      {
+       "label": "낙관",
+       "text": "모건스탠리는 고객이 구글·메타 등으로 나뉘어 있고 규제 영향이 작아 지금 새 자금을 넣기에 소음이 적은 종목이라고 봤다."
+      }
+     ],
+     "checks": [
+      {
+       "item": "4분기 매출 약 348억 달러·AI 반도체 217억…",
+       "verdict": "일치"
+      },
+      {
+       "item": "오픈AI 10GW 맞춤형 칩·2029년 말 배치 완료",
+       "verdict": "일치"
+      },
+      {
+       "item": "모건스탠리 최선호주 교체·목표 505달러·고객 구성",
+       "verdict": "일부 일치"
+      }
+     ],
+     "watch": [
+      "12월 9일 실적에서 AI 반도체 매출이 217억 달러 전망을 넘는지",
+      "다음 회계연도 AI 매출 전망과 오픈AI 물량이 매출에 잡히는 시점",
+      "같은 날 FOMC 결정 뒤 금리 흐름"
+     ],
+     "sources": [
+      {
+       "name": "회색인간의 매크로 + 투자",
+       "meta": "12.04 16:19 · 조회 2,575",
+       "url": "https://t.me/mistergray_11/25625"
+      }
+     ]
+    },
+    "id": "c5",
+    "kicker": "개별 기업",
+    "title": "브로드컴",
+    "telegram": 17,
+    "metrics": {
+     "price": "317.18",
+     "change": "-7.82%",
+     "earnings": "12.9 장후"
+    }
+   },
+   {
+    "name": "비바시스템즈",
+    "ticker": "VEEV",
+    "x": 1,
+    "headline": "전망 올린 비바, 시간외 -8% 뒤 정규장서 만회",
+    "what": "비바시스템즈는 3분기(10월 마감) 매출과 조정 EPS가 시장 예상을 넘고 연간 가이던스(회사의 실적 전망)도 올렸지만 시간외 거래에서 8% 넘게 밀렸다. 실적 전 6개월 동안 주가가 50% 가까이 올라 좋은 숫자가 이미 반영됐다는 해석이 나왔고, 12월 4일 정규장에서는 장중 2% 가까이 올랐다. 같은 날 도큐사인(+15%대)·울타뷰티(+5%대)도 상승했다.",
+    "key": [
+     {
+      "label": "3분기 매출",
+      "value": "9억5,340만 달러",
+      "note": "+18%, 예상 9억3,520만 달러"
+     },
+     {
+      "label": "3분기 조정 EPS",
+      "value": "2.40달러",
+      "note": "예상 2.34달러"
+     },
+     {
+      "label": "연간 매출 가이던스",
+      "value": "37.14억~37.17억 달러",
+      "note": "기존 36.82억~36.87억 달러"
+     },
+     {
+      "label": "주가 등락",
+      "value": "+1.86%",
+      "note": "12/4 장중(미 동부 14시 50분께), 전날 시간외 -8%대"
+     }
+    ],
+    "detail": {
+     "summary": [
+      "비바시스템즈의 3분기 매출은 9억5,340만 달러(+18%), 구독 매출은 7억9,220만 달러(+16%), 조정 EPS는 2.40달러로 예상(2.34달러)을 넘었다.",
+      "연간 매출 가이던스를 37.14억~37.17억 달러(기존 36.82억~36.87억 달러), 조정 EPS를 약 9.28달러(기존 9.21달러)로 올렸다. 4분기 조정 EPS 가이던스 약 2.29달러는 Finviz 컨센서스(2.31달러)를 조금 밑돈다.",
+      "시간외에서 8% 넘게 밀렸으나 12월 4일 정규장에서는 장중 272.45달러(+1.86%)로 올라섰다. 3분기에 Vault CRM 고객 28곳(상위 20대 제약사 4곳)을 새로 얻었다.",
+      "같은 날 발표한 도큐사인은 매출 8억9,690만 달러(+9.6%)·조정 EPS 1.25달러(예상 1.18달러)로 연간 전망을 올려 +15.07%, 울타뷰티는 매출 30.8억 달러(+7.8%)·EPS 5.90달러로 가이던스를 올려 +5.88%였다.",
+      "삼사라는 매출 5억4,120만 달러(+30%)·조정 EPS 0.24달러(예상 0.19달러)로 예상을 넘었고 연간 매출 전망을 20.75억~20.77억 달러로 제시했다. 주가는 장중 +0.74%다."
+     ],
+     "article": [
+      "실적이 좋아도 주가가 오른다는 보장은 없다. 비바시스템즈가 그랬다. 생명과학 업계용 클라우드 소프트웨어를 파는 이 회사는 12월 3일 장 마감 뒤 3분기(10월 마감) 매출 9억5,340만 달러(+18%), 조정 EPS 2.40달러를 발표했다. 둘 다 시장 예상(9억3,520만 달러·2.34달러)을 넘었고 연간 매출 가이던스도 37.14억~37.17억 달러로 올렸다. 그런데도 주가는 시간외 거래에서 8% 넘게 밀렸다.",
+      "실망의 이유는 기대에 있었다. 인베스팅닷컴은 비바 주가가 실적 전 6개월 동안 50% 가까이 올라 좋은 숫자가 이미 반영돼 있었다고 분석했다. 4분기 조정 EPS 가이던스(약 2.29달러)가 Finviz 컨센서스(2.31달러)에 조금 못 미친 점도 아쉬움으로 꼽혔다. 다만 12월 4일 정규장에서는 장중 2% 가까이 오르며 시간외 낙폭을 되돌렸다.",
+      "같은 날 실적을 낸 다른 회사들은 숫자만큼 주가도 올랐다. 도큐사인은 매출 8억9,690만 달러(+9.6%), 조정 EPS 1.25달러로 예상을 넘고 연간 반복매출(ARR) 성장률 전망을 9~9.25%로 올려 15% 넘게 뛰었다. 울타뷰티는 매출 30.8억 달러(+7.8%), 동일점포 매출 +5.8%를 기록하고 연간 EPS 가이던스를 29.05~29.25달러로 올려 5%대 상승했다. 삼사라도 매출이 30% 늘어 예상을 넘었다.",
+      "엇갈린 반응이 말해 주는 것은 눈높이다. 오픈AI 매출 정체 보도로 AI 기대가 흔들린 날에도 소비·업무용 소프트웨어 실적은 숫자대로 평가받았다. 반면 이미 많이 오른 종목은 '예상보다 조금 더'로는 부족했다. 다음 주에는 브로드컴·어도비(12/9), 오라클(12/14)이 같은 시험대에 오른다."
+     ],
+     "numbers": [
+      {
+       "label": "비바 3분기 매출",
+       "value": "9억5,340만 달러 (+18%)",
+       "note": "10/31 마감 분기",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001393052/000139305226000046/veev-20261031xex991.htm"
+      },
+      {
+       "label": "비바 3분기 조정 EPS",
+       "value": "2.40달러 (예상 2.34달러)",
+       "note": "",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/veeva-systems-stock-falls-despite-215004173.html"
+      },
+      {
+       "label": "비바 연간 매출 가이던스",
+       "value": "37.14억~37.17억 달러 (기존 36.82억~36.87억)",
+       "note": "FY27",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001393052/000139305226000046/veev-20261031xex991.htm"
+      },
+      {
+       "label": "비바 4분기 조정 EPS 가이던스",
+       "value": "약 2.29달러 (컨센서스 2.31달러)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001393052/000139305226000046/veev-20261031xex991.htm"
+      },
+      {
+       "label": "비바 주가 등락",
+       "value": "+1.86% (272.45달러)",
+       "note": "12/4 장중(미 동부 14시 50분께)",
+       "url": "https://finviz.com/quote.ashx?t=VEEV"
+      },
+      {
+       "label": "도큐사인 주가 등락",
+       "value": "+15.07% (88.28달러)",
+       "note": "12/4 장중(미 동부 14시 50분께)",
+       "url": "https://finviz.com/quote.ashx?t=DOCU"
+      }
+     ],
+     "views": [
+      {
+       "label": "신중",
+       "text": "실적 전 6개월 동안 50% 가까이 오른 만큼 '예상 소폭 상회'로는 더 오르기 어렵다는 해석이 나왔다."
+      },
+      {
+       "label": "낙관",
+       "text": "Vault CRM 고객 확대와 AI 상품(Veeva Falcon) 상용화로 성장 동력이 이어진다는 평가도 있다."
+      }
+     ],
+     "checks": [
+      {
+       "item": "비바 3분기 매출·EPS·연간 가이던스",
+       "verdict": "일치"
+      },
+      {
+       "item": "비바 시간외 하락 폭",
+       "verdict": "일부 일치"
+      },
+      {
+       "item": "도큐사인·울타뷰티·삼사라 실적 수치",
+       "verdict": "일치"
+      }
+     ],
+     "watch": [
+      "다음 주 브로드컴·어도비(12/9)·오라클(12/14) 실적에서 '숫자대로 평가받는' 흐름이 이어지는지",
+      "비바 AI 상품(Veeva Falcon)의 매출 기여 공개 시점"
+     ],
+     "sources": [
+      {
+       "name": "루팡",
+       "meta": "12.04 09:57 · 조회 12,189",
+       "url": "https://t.me/bornlupin/21420"
+      },
+      {
+       "name": "미국 주식 인사이더 🇺🇸 (US Stocks Insider)",
+       "meta": "12.04 06:18 · 조회 2,336",
+       "url": "https://t.me/insidertracking/70882"
+      }
+     ]
+    },
+    "id": "c6",
+    "kicker": "개별 기업",
+    "title": "비바시스템즈",
+    "telegram": 3,
+    "metrics": {
+     "price": "—",
+     "change": "—",
+     "earnings": "—"
+    }
+   }
+  ]
+ },
+ "social": {
+  "debate": {
+   "title": "오픈AI 매출 정체는 AI 거품의 첫 균열인가, 한 회사의 문제인가",
+   "signals": [
+    "텔레그램 리서치·투자 방 20여 곳에 같은 보도 전달",
+    "국내 X 계정 확산",
+    "레딧 r/investing 원인 논쟁",
+    "미국 경제 매체 보도"
+   ],
+   "confidence": "partial",
+   "positions": [
+    {
+     "label": "A · 거품의 첫 신호",
+     "share": 45,
+     "confidence": "partial",
+     "claim": "버는 돈은 두 달째 제자리인데 쓰기로 약속한 돈은 그대로다. 오픈AI는 오라클·엔비디아 같은 공급망이 설비를 늘리는 근거가 된 '기준 고객'이라, 이 회사의 매출 속도가 꺾이면 공급망 전체의 수주 가정이 흔들린다. 엔비디아가 지분 투자·지급보증으로 고객의 자금줄 노릇까지 하는 구조라 돈이 돌고 도는 순환 계약이라는 의심도 다시 커졌다.",
+     "basis": "연환산 매출 약 500억 달러(11월 말, 두 달 전과 비슷) 대 2030년까지 컴퓨팅 지출 전망 약 7,500억 달러. 4분기 내부 목표 대비 약 20% 미달. 조달 기준 기업가치는 지난 10월 거론된 1조4,000억 달러에서 1조2,500억 달러로 낮아졌다. 하나증권 박승진은 오픈AI를 AI 인프라 투자의 '앵커 테넌트(핵심 수요처)'로 짚었다.",
+     "where": "텔레그램, X, 미국 매체",
+     "color": "#C2410C"
+    },
+    {
+     "label": "B · 한 회사의 경쟁 문제",
+     "share": 40,
+     "confidence": "partial",
+     "claim": "AI를 덜 쓴 것이 아니라 더 싸게, 다른 회사 모델로 더 많이 썼다. 매출 정체는 GPT-6.2의 미지근한 반응과 가격 인하, 경쟁 모델의 약진, 추수감사절 비수기가 겹친 결과로 총수요가 꺾였다는 증거는 아니라는 주장이다. 같은 기간 앤트로픽의 매출 속도는 오히려 빨라졌다.",
+     "basis": "앤트로픽 연환산 매출 약 810억 달러(10월 31일, 상장 서류). 법인카드 업체 램프 집계로 오픈AI 기업 토큰 사용량은 지난해 4분기 뒤 약 7.5배, 최근 한 달 사용량 +11.2%·지출 -22.3%·100만 토큰당 단가 0.46→0.32달러(전언). 카이에 de market은 '총수요가 아니라 경쟁의 문제', 하나증권 강재구는 '모델 성능은 상향 평준화된다'고 봤다.",
+     "where": "텔레그램, X",
+     "color": "#1D4ED8"
+    },
+    {
+     "label": "C · 판단은 이르다, 포지션이 가볍다",
+     "share": 15,
+     "confidence": "rumor",
+     "claim": "11월 급락으로 기계적 매매 전략의 주식 비중이 크게 줄어 있어, 악재 하나에 낙폭이 커진 것일 뿐 추세가 꺾였다고 단정하기 어렵다는 시각이다. 반대로 BofA 하트넷은 아직 투자자들이 충분히 비관적이지 않다며 위험 회피를 유지했다.",
+     "basis": "변동성 목표 전략의 주식 비중 96%→35%(시타델증권 분석, 전언). 주간 머니마켓펀드 유입 963억 달러, 글로벌 주식형 펀드 220억 달러 유입(BofA·EPFR, 12/2까지 한 주).",
+     "where": "텔레그램, X",
+     "color": "#6B7280"
+    }
+   ],
+   "known": "월스트리트저널(WSJ)은 12월 3일(현지) 오픈AI의 11월 말 연환산 매출이 약 500억 달러로 두 달 전과 비슷하고 4분기 내부 목표보다 약 20% 낮다고 보도했다. 오픈AI는 논평을 거부했다. 오픈AI의 2030년까지 컴퓨팅 지출 전망은 약 7,500억 달러로 지난 9월 보도됐고, 앤트로픽은 10월 31일 기준 연환산 매출 약 810억 달러를 상장 서류에 적었다. 보도 다음 날 코스피는 5.01% 내렸고 필라델피아 반도체지수는 6.40% 하락했다.",
+   "unknown": "매출 정체가 가격 인하·계절 요인 때문인지 수요가 경쟁사로 옮겨 간 것인지는 아직 가를 수 없다. 오픈AI 조달이 언제 어떤 규모로 끝날지, 오라클 잔여 이행 의무(RPO) 6,640억 달러(8월 말) 가운데 오픈AI 몫이 얼마인지도 공개되지 않았다. 램프 토큰 집계는 기업 카드 표본이라 전체 시장을 대표하는지 확인되지 않았다.",
+   "key": [
+    {
+     "label": "오픈AI 연환산 매출",
+     "value": "약 500억 달러"
+    },
+    {
+     "label": "4분기 목표 대비",
+     "value": "약 -20%"
+    },
+    {
+     "label": "2030년까지 컴퓨팅",
+     "value": "약 7,500억 달러"
+    },
+    {
+     "label": "앤트로픽 연환산",
+     "value": "약 810억 달러"
+    }
+   ],
+   "detail": {
+    "summary": [
+     "WSJ 보도로 오픈AI의 연환산 매출(지금 속도로 1년을 벌면 얼마인지 환산한 값)이 약 500억 달러에서 두 달째 멈췄고, 4분기 내부 목표보다 약 20% 낮다는 사실이 알려졌다.",
+     "'거품 신호' 쪽은 2030년까지 약 7,500억 달러에 이르는 컴퓨팅 지출 계획과 매출의 간격, 공급망이 오픈AI 수요를 전제로 설비를 늘려 온 구조를 든다.",
+     "'한 회사 문제' 쪽은 앤트로픽의 연환산 매출이 약 810억 달러로 앞서 나갔고, 기업 토큰 사용량은 늘었는데 단가가 내려갔다는 집계(전언)를 든다.",
+     "어느 쪽이 맞는지는 12월 9일 브로드컴·12월 14일 오라클 실적의 수주잔고, 오픈AI 조달 마무리 여부가 가른다."
+    ],
+    "article": [
+     "월스트리트저널(WSJ)이 12월 3일(현지) 오픈AI의 11월 말 연환산 매출이 약 500억 달러로 두 달 전과 비슷하다고 보도하면서 시장의 해석이 둘로 갈렸다. 4분기 내부 목표보다 약 20% 낮은 수준이다. 보도 다음 날 코스피는 5.01% 내렸고, 필라델피아 반도체지수도 6.40% 밀렸다.",
+     "'거품의 첫 신호'라고 보는 쪽은 돈을 쓰는 속도와 버는 속도의 간격에 주목한다. 오픈AI의 2030년까지 컴퓨팅 지출 전망은 약 7,500억 달러다. 월급은 그대로인데 할부를 잔뜩 걸어 둔 가계부와 비슷하다. 오라클·엔비디아를 비롯한 공급망이 오픈AI의 미래 수요를 전제로 설비를 늘려 왔고, 엔비디아는 지분 투자와 지급보증으로 고객의 자금줄 역할까지 해 왔다. 오픈AI가 흔들리면 수주 가정 전체가 흔들린다는 논리다. 조달 기준 기업가치가 10월의 1조4,000억 달러에서 1조2,500억 달러로 낮아진 점도 근거로 든다.",
+     "'한 회사의 경쟁 문제'라는 쪽은 수요가 사라진 것이 아니라 옮겨 갔다고 본다. 앤트로픽은 10월 31일 기준 연환산 매출 약 810억 달러를 상장 서류에 적었다. 국내 리서치 채널들은 법인카드 업체 램프의 집계를 인용해 오픈AI 기업 토큰 사용량이 최근 한 달 11% 늘었지만 단가가 30% 내려 지출은 22% 줄었다고 전했다. 더 싸게 더 많이 썼다는 해석이지만, 표본 집계라 전체 시장을 대표하는지는 확인되지 않았다.",
+     "두 해석 모두 약점이 있다. 거품론은 오픈AI 한 곳의 부진을 업계 전체 수요로 넓힌다는 반론을 받는다. 경쟁론은 오픈AI의 약정 규모가 너무 커서 한 회사의 문제로 끝나기 어렵다는 반론에 답해야 한다. 앤트로픽의 성장도 결국 같은 공급망의 칩과 데이터센터를 쓰기 때문이다.",
+     "판정은 날짜로 나온다. 12월 9일 브로드컴, 12월 14일 오라클 실적에서 수주잔고와 고객 집중도가 어떻게 바뀌었는지, 빅테크의 다음 분기 설비투자 가이던스가 유지되는지, 오픈AI 조달이 예정대로 마무리되는지를 봐야 한다."
+    ],
+    "background": "오픈AI는 2027년 상장을 추진하고 있고, 9월 GPT-6 출시 뒤 매출이 크게 늘었다가 최신 모델 GPT-6.2의 반응이 미지근해 두 달간 성장이 멈췄다고 WSJ는 전했다. 같은 시기 구글은 11월 18일 새 모델을 내놨고, 앤트로픽은 상장 서류를 냈다.",
+    "logic": [
+     {
+      "step": "전제",
+      "text": "오픈AI의 연환산 매출이 약 500억 달러에서 두 달째 멈췄고 내부 목표보다 약 20% 낮다(WSJ)."
+     },
+     {
+      "step": "근거",
+      "text": "2030년까지 컴퓨팅 지출 계획은 약 7,500억 달러로, 매출 속도와 차이가 크다."
+     },
+     {
+      "step": "연결",
+      "text": "공급망이 오픈AI 수요를 전제로 설비를 늘려 왔으므로, 매출 속도가 꺾이면 수주 가정이 흔들린다. 반면 앤트로픽 매출은 빨라져 수요가 이동했을 가능성도 있다."
+     },
+     {
+      "step": "결론",
+      "text": "업계 전체 수요가 꺾였는지, 한 회사가 점유율을 잃었는지는 공급사 수주잔고와 조달 결과로 가려진다."
+     }
+    ],
+    "checks": [
+     {
+      "item": "오픈AI 11월 말 연환산 매출 약 500억 달러",
+      "verdict": "일치"
+     },
+     {
+      "item": "2030년까지 컴퓨팅 지출 약 7,500억 달러",
+      "verdict": "일치"
+     },
+     {
+      "item": "앤트로픽 연환산 매출 약 810억 달러(10월 31일)",
+      "verdict": "일치"
+     },
+     {
+      "item": "기업가치 1조2,500억 달러",
+      "verdict": "일치"
+     },
+     {
+      "item": "램프 집계 토큰 사용량 +11.2%·지출 -22.3%…",
+      "verdict": "확인 안 됨"
+     }
+    ],
+    "counter": [
+     "거품론의 약점: 오픈AI 한 곳의 매출 정체를 업계 전체 수요로 넓힌다. 같은 기간 앤트로픽 매출은 빨라졌다.",
+     "경쟁론의 약점: 앤트로픽이 성장해도 오픈AI의 약정 7,500억 달러가 줄지 않는 한 공급망의 신용 위험은 남는다.",
+     "연환산 매출은 최근 한 달을 1년으로 늘린 속도 지표라 계절 요인(추수감사절)에 크게 흔들린다."
+    ],
+    "test": [
+     "12월 9일 브로드컴 실적 — AI 매출 전망과 고객 집중도",
+     "12월 14일 오라클 실적(예정) — 잔여 이행 의무(RPO) 증감과 오픈AI 관련 언급",
+     "오픈AI 조달 마무리 여부와 빅테크 다음 분기 설비투자 가이던스"
+    ],
+    "watch": [
+     "12월 9일 브로드컴 실적",
+     "12월 14일 오라클 실적(예정)",
+     "오픈AI 조달 종결 여부"
+    ],
+    "sources": [
+     {
+      "name": "[삼성 이영진] 글로벌 AI/SW",
+      "meta": "12.04 11:08 · 조회 47,573",
+      "url": "https://t.me/Samsung_Global_AI_SW/5223"
+     },
+     {
+      "name": "선진짱 주식공부방",
+      "meta": "12.04 12:59 · 조회 9,649",
+      "url": "https://t.me/sunstudy111/139854"
+     },
+     {
+      "name": "카이에 de market",
+      "meta": "12.04 14:43 · 조회 9,557",
+      "url": "https://t.me/cahier_de_market/11714"
+     },
+     {
+      "name": "미국 주식 인사이더 🇺🇸 (US Stocks Insider)",
+      "meta": "12.04 20:55 · 조회 4,929",
+      "url": "https://t.me/insidertracking/70952"
+     },
+     {
+      "name": "그로쓰리서치(Growth Research) [독립리서치]",
+      "meta": "12.04 14:25 · 조회 2,779",
+      "url": "https://t.me/growthresearch/31786"
+     },
+     {
+      "name": "회색인간의 매크로 + 투자",
+      "meta": "12.04 11:50 · 조회 2,429",
+      "url": "https://t.me/mistergray_11/25615"
+     },
+     {
+      "name": "석학들의 마켓 (인)사이트 PRO",
+      "meta": "12.04 10:52 · 조회 233",
+      "url": "https://t.me/getfeed/157902"
+     },
+     {
+      "name": "하나증권 미국주식 강재구",
+      "meta": "12.04 12:45 · 조회 7,725",
+      "url": "https://t.me/hana_us_stock/11273"
+     }
+    ]
+   },
+   "verdict": "지금까지 나온 증거는 '거품의 붕괴'보다 '기준 고객 한 곳의 문제가 그 회사에 기댄 공급망으로 번진 것'에 더 가깝다. 낙폭이 오픈AI 의존도 순으로 갈렸고, 총수요가 꺾였다는 직접 증거는 아직 나오지 않았기 때문이다. 다만 수요가 멀쩡하다는 증거도 없다. 그래서 판정은 12월 9일 브로드컴 실적과 빅테크의 다음 설비투자 가이던스가 나올 때까지 '한 회사 쪽 우세, 미결'로 둔다.",
+   "id": "d1",
+   "kicker": "SNS1 · 오늘의 논쟁"
+  },
+  "buzz": [
+   {
+    "where": "X, 텔레그램",
+    "title": "'오픈AI가 흔들리면 누가 7,500억 달러를 내나' — X를 덮은 AI 거품 논쟁",
+    "confidence": "partial",
+    "note": "보도 직후 국내 X에서는 'AI 인프라주가 두 회사 매출에 목줄이 잡혔다'는 글과 'GPU·HBM 일감은 줄지 않았다'는 반론이 맞붙었다. 한국 투자자들의 관심은 메모리로 번졌다.",
+    "basis": "연환산 매출 약 500억 달러 · 2030년까지 컴퓨팅 약 7,500억 달러 · 코스피 -5.01%",
+    "key": [
+     {
+      "label": "오픈AI 연환산 매출",
+      "value": "약 500억 달러"
+     },
+     {
+      "label": "코스피 12/4",
+      "value": "-5.01%"
+     },
+     {
+      "label": "반도체지수(장중)",
+      "value": "-6%대"
+     }
+    ],
+    "detail": {
+     "summary": [
+      "국내 X 계정들은 오픈AI와 앤트로픽의 매출이 막대한 인프라 투자를 정당화하지 못하면 AI 인프라 주식 전체가 두 회사 매출에 묶인 처지가 된다고 우려했다.",
+      "반대쪽은 'AI를 덜 쓴 게 아니라 더 싸게 많이 썼다'며 GPU와 HBM(고대역폭 메모리) 수요는 그대로라고 맞섰다.",
+      "엔비디아 대표 복귀로 올랐던 기대가 하루 만에 꺾였다는 탄식과, 상장을 늦추는 것은 수익성이 낮기 때문이라며 소프트뱅크까지 묶어 보는 시각도 나왔다."
+     ],
+     "article": [
+      "WSJ 보도가 한국 시각 12월 4일 오전 퍼지자 국내 X와 텔레그램은 같은 질문으로 가득 찼다. 오픈AI의 매출 속도가 약 500억 달러에서 멈췄는데, 2030년까지 약 7,500억 달러를 컴퓨팅에 쓰겠다는 계획은 누가 메우느냐는 것이다.",
+      "비관 쪽 글은 AI 인프라 기업들이 오픈AI·앤트로픽 두 회사의 매출에 목줄이 잡혀 있다고 짚었다. 젠슨 황 복귀 기대로 올랐던 몫이 하루 만에 지워졌다는 반응도 많았다.",
+      "낙관 쪽은 토큰 단가가 내려간 것일 뿐 사용량은 늘었다며, 칩과 메모리 일감은 줄지 않았다고 반박했다. 다만 근거로 돌아다닌 토큰 집계는 원 자료가 확인되지 않았다.",
+      "이 논쟁은 한국 시장에서 곧바로 값을 치렀다. 코스피는 장중 고점에서 밀려 5.01% 내린 채 마감했고, 메모리 대형주가 낙폭을 이끌었다."
+     ],
+     "numbers": [
+      {
+       "label": "오픈AI 11월 말 연환산 매출",
+       "value": "약 500억 달러",
+       "note": "WSJ 보도"
+      },
+      {
+       "label": "오픈AI 컴퓨팅 지출 전망",
+       "value": "약 7,500억 달러",
+       "note": "2030년까지"
+      },
+      {
+       "label": "코스피 12/4 종가",
+       "value": "5,241.55(-5.01%)",
+       "note": "12/4 종가"
+      }
+     ],
+     "views": [
+      {
+       "label": "신중",
+       "text": "두 AI 회사의 매출이 인프라 투자를 정당화하지 못하면 인프라 주식 전체가 흔들린다."
+      },
+      {
+       "label": "낙관",
+       "text": "더 싸게 더 많이 쓴 것이라 GPU·HBM 수요는 그대로다."
+      },
+      {
+       "label": "신중",
+       "text": "상장을 늦추는 것은 투자 대비 수익성이 낮기 때문이고, 연관된 소프트뱅크도 좋게 보기 어렵다."
+      }
+     ],
+     "logic": [
+      {
+       "step": "전제",
+       "text": "오픈AI 매출 속도가 두 달째 멈췄다."
+      },
+      {
+       "step": "근거",
+       "text": "공급망은 오픈AI의 미래 수요를 전제로 투자해 왔다."
+      },
+      {
+       "step": "연결",
+       "text": "한국 메모리주는 AI 수요 기대를 가장 많이 반영한 자산이라 같은 뉴스에 가장 크게 흔들렸다."
+      },
+      {
+       "step": "결론",
+       "text": "논쟁의 핵심은 사용량이 아니라 매출이 투자를 따라오느냐다."
+      }
+     ],
+     "checks": [
+      {
+       "item": "코스피 12/4 종가 5,241.55(-5.01%)",
+       "verdict": "일치"
+      },
+      {
+       "item": "오픈AI 연환산 매출 약 500억 달러",
+       "verdict": "일치"
+      }
+     ],
+     "counter": [
+      "X 반응은 표본이 한국 투자자에 치우쳐 있어 미국 시장의 해석과 다를 수 있다.",
+      "토큰 사용량 집계는 원 자료가 확인되지 않았다."
+     ],
+     "test": [
+      "다음 주 메모리 대형주의 외국인 수급",
+      "12월 9일 브로드컴 실적"
+     ],
+     "background": "12월 3일 한국 메모리주는 증권사 호평에 급등했다가 하루 만에 되돌려졌다.",
+     "sources": [
+      {
+       "name": "선진짱 주식공부방",
+       "meta": "12.04 12:59 · 조회 9,649",
+       "url": "https://t.me/sunstudy111/139854"
+      },
+      {
+       "name": "회색인간의 매크로 + 투자",
+       "meta": "12.04 12:26 · 조회 4,045",
+       "url": "https://t.me/mistergray_11/25621"
+      },
+      {
+       "name": "카이에 de market",
+       "meta": "12.04 11:09 · 조회 3,427",
+       "url": "https://t.me/cahier_de_market/11712"
+      },
+      {
+       "name": "그로쓰리서치(Growth Research) [독립리서치]",
+       "meta": "12.04 14:25 · 조회 2,779",
+       "url": "https://t.me/growthresearch/31786"
+      },
+      {
+       "name": "TNBfolio",
+       "meta": "12.04 11:12 · 조회 25,423",
+       "url": "https://t.me/TNBfolio/72238"
+      },
+      {
+       "name": "[하나증권 ETF] 박승진",
+       "meta": "12.04 15:58 · 조회 1,069",
+       "url": "https://t.me/globaletfi/22977"
+      }
+     ]
+    },
+    "id": "b1",
+    "kicker": "SNS1 · 화제"
+   },
+   {
+    "where": "X, 텔레그램",
+    "title": "비트코인 극단적 공포 대 사이클 저점론 — 5만 달러 아래의 두 목소리",
+    "confidence": "partial",
+    "note": "비트코인이 4만9,400달러대로 내려 1주 새 17.6% 빠지자 암호화폐 공포·탐욕 지수는 6까지 떨어졌다. '실현가격 아래는 늘 바닥이었다'는 쪽과 '한 번 더 투매가 온다'는 쪽이 맞섰다.",
+    "basis": "비트코인 49,400달러대(-6.37%, 1주 -17.61%) · 공포·탐욕 지수 6(2월 하순 뒤 최저)",
+    "key": [
+     {
+      "label": "비트코인 12/4",
+      "value": "-6.37%"
+     },
+     {
+      "label": "1주 등락",
+      "value": "-17.61%"
+     },
+     {
+      "label": "공포·탐욕 지수",
+      "value": "6"
+     }
+    ],
+    "detail": {
+     "summary": [
+      "비트코인은 12월 4일 4만9,400달러대로 6.37% 내려 1주 낙폭이 17.61%에 이르렀다. 암호화폐 공포·탐욕 지수는 6으로 2월 하순(5) 뒤 가장 낮다.",
+      "저점론은 가격이 실현가격(보유자들의 평균 매입가) 아래로 내려선 것이 과거 약세장 바닥마다 나타난 현상이라고 본다.",
+      "공포 쪽은 옵션 시장에서 하락 대비 수요가 FTX 붕괴 뒤 최고라는 분석과, 예측시장의 4만5,000달러 저점 베팅을 든다(모두 전언)."
+     ],
+     "article": [
+      "비트코인이 12월 4일 4만9,400달러대로 6.37% 내렸다. 1주 낙폭은 17.61%다. 암호화폐 공포·탐욕 지수는 6으로 떨어져 2월 23일(5) 뒤 가장 낮아졌다. 이틀째 이어진 양자내성 암호 논쟁에 AI 주식 매도까지 겹쳤다.",
+      "저점론을 대표한 것은 분석가 플랜비다. 그는 가격이 실현가격(약 5만2,000달러로 제시) 아래로 내려선 것이 과거 모든 약세장 바닥에서 나타났다며 몇 달 횡보할 수 있다고 봤다. 실현손실과 롱 청산이 함께 늘어나는 투매 신호가 보인다는 분석도 나왔다.",
+      "반대쪽은 아직 끝이 아니라고 본다. 글래스노드 공동 창업자는 내재변동성 지수가 95까지 오르고 풋옵션 쏠림이 FTX 붕괴 뒤 최고라고 전했다. 예측시장 칼시에서는 연내 4만5,000달러 저점에 거는 거래가 늘었다는 글이 돌았다(확률 시장 값).",
+      "국내 코인 방에는 '루나 때 바닥이라 했다가 FTX에서 한 번 더 뚫렸다'며 공포 매도(패닉셀)를 한 번 더 기다리겠다는 글이 공감을 얻었다. 업그레이드가 필요해 회복은 험난할 것이라는 단서도 붙었다."
+     ],
+     "numbers": [
+      {
+       "label": "비트코인 12/4",
+       "value": "49,400달러대(-6.37%)",
+       "note": "야후 일봉"
+      },
+      {
+       "label": "비트코인 1주 등락",
+       "value": "-17.61%",
+       "note": "12/4 기준"
+      },
+      {
+       "label": "암호화폐 공포·탐욕 지수",
+       "value": "6",
+       "note": "12/4, 2월 23일 뒤 최저"
+      },
+      {
+       "label": "비트코인 실현가격(주장)",
+       "value": "약 5만2,000달러",
+       "note": "분석가 제시, 전언"
+      }
+     ],
+     "views": [
+      {
+       "label": "저점론",
+       "text": "실현가격 아래는 과거 약세장 바닥마다 나타났다. 몇 달 횡보할 수 있다."
+      },
+      {
+       "label": "신중",
+       "text": "옵션 시장의 하락 대비 수요가 FTX 붕괴 뒤 최고다."
+      },
+      {
+       "label": "신중",
+       "text": "예전에도 바닥이라 했다가 한 번 더 뚫렸다. 패닉셀을 한 번 더 기다린다."
+      }
+     ],
+     "logic": [
+      {
+       "step": "전제",
+       "text": "비트코인이 1주 새 17.6% 빠져 5만 달러 아래로 내려섰다."
+      },
+      {
+       "step": "근거",
+       "text": "공포·탐욕 지수 6, 실현가격 하회 — 과거 바닥권에서 나온 신호다."
+      },
+      {
+       "step": "연결",
+       "text": "다만 양자내성 전환이라는 구조적 숙제가 남아 과거 사이클과 같은 반등을 장담하기 어렵다."
+      },
+      {
+       "step": "결론",
+       "text": "심리는 바닥권이지만 바닥 확인은 투매가 멈추는지로 판단해야 한다."
+      }
+     ],
+     "checks": [
+      {
+       "item": "비트코인 12/4 4만9,400달러대, -6.37%",
+       "verdict": "일부 일치"
+      },
+      {
+       "item": "공포·탐욕 지수 6, 2월 23일(5) 뒤 최저",
+       "verdict": "일부 일치"
+      },
+      {
+       "item": "칼시 저점 4만9,000·4만5,000달러 전망",
+       "verdict": "확인 안 됨"
+      }
+     ],
+     "counter": [
+      "실현가격은 집계 기관마다 수천 달러씩 차이가 난다.",
+      "양자내성 전환이라는 새 변수가 있어 과거 사이클 비교가 맞지 않을 수 있다."
+     ],
+     "test": [
+      "공포·탐욕 지수가 10 위로 돌아오는지",
+      "비트코인 현물 ETF 자금 흐름",
+      "4만9,000달러 아래 청산 구간 통과 여부"
+     ],
+     "background": "12월 2일 미 국가안보국(NSA)의 양자내성 암호 전환 권고 뒤 비트코인은 이틀 연속 크게 내렸다.",
+     "sources": [
+      {
+       "name": "변창호 코인사관학교 BCH",
+       "meta": "12.04 14:58 · 조회 2,661",
+       "url": "https://t.me/BChoSN/34510"
+      },
+      {
+       "name": "COINNESS News Feed (코인니스)",
+       "meta": "12.04 20:46 · 조회 1,207",
+       "url": "https://t.me/coinnesskr/240503"
+      }
+     ]
+    },
+    "id": "b2",
+    "kicker": "SNS1 · 화제"
+   },
+   {
+    "where": "텔레그램, X",
+    "title": "사이드카 맞은 국내 개인 투자자 — 오전 환호에서 오후 패닉까지",
+    "confidence": "confirmed",
+    "note": "코스피는 5,682까지 올랐다가 오후에 꺾여 5.01% 내린 5,241.55로 마감했다. 코스닥·코스피에 잇달아 매도 사이드카가 걸리자 투자자 방에는 '또 사이드카'라는 탄식이 줄을 이었다.",
+    "basis": "코스피 장중 고점 5,682.55 → 종가 5,241.55(-5.01%) · 코스닥 -5.92% · 외국인 9,579억 원 순매도",
+    "key": [
+     {
+      "label": "코스피 12/4",
+      "value": "-5.01%"
+     },
+     {
+      "label": "코스닥 12/4",
+      "value": "-5.92%"
+     },
+     {
+      "label": "외국인(코스피)",
+      "value": "-9,579억 원"
+     }
+    ],
+    "detail": {
+     "summary": [
+      "코스피는 12월 4일 5,619.51로 올라 출발해 오전 10시 59분 5,682.55까지 갔지만, 11시 44분께 하락으로 돌아서 5.01% 내린 5,241.55로 마쳤다. 7거래일 만의 하락이다.",
+      "오후 2시 13분 코스닥, 2시 43분 유가증권시장에 매도 사이드카(급락 때 프로그램 매도를 5분 멈추는 장치)가 걸렸다.",
+      "투자자 방에서는 '계좌가 해킹당한 줄 알았다'는 자조부터 '6,000 간다던 전문가도 같이 물렸을 뿐'이라는 체념까지 나왔다."
+     ],
+     "article": [
+      "12월 4일 한국 증시는 하루 안에 기분이 뒤집혔다. 코스피는 5,619.51로 올라 출발해 오전 10시 59분 5,682.55까지 올랐다. 전날 3% 넘게 오른 흐름이 이어지는 듯했다.",
+      "분위기는 오픈AI 매출 정체 보도가 퍼진 점심 무렵 바뀌었다. 11시 44분께 하락으로 돌아선 지수는 오후 2시 43분 매도 사이드카까지 맞았고, 코스닥에는 그보다 30분 먼저 걸렸다. 코스피는 5.01% 내린 5,241.55, 코스닥은 5.92% 내린 711.39로 마감했다.",
+      "매도는 외국인이 이끌었다. 유가증권시장에서 외국인은 9,579억 원, 개인은 4,442억 원을 팔았고 기관만 4,633억 원을 샀다.",
+      "투자자 방에는 '또 사이드카', '계좌가 해킹당한 게 틀림없다'는 글이 이어졌다. '반등을 위한 조건은 매도 사이드카'라는 역발상과, 지수 6,000을 외친 전문가들도 의도가 아니라 그저 틀렸을 뿐이라는 체념이 함께 돌았다. 로버트 기요사키의 '역사상 가장 큰 폭락이 시작됐다'는 글도 다시 퍼졌다."
+     ],
+     "numbers": [
+      {
+       "label": "코스피 12/4 장중 고점",
+       "value": "5,682.55",
+       "note": "오전 10시 59분"
+      },
+      {
+       "label": "코스피 12/4 종가",
+       "value": "5,241.55(-5.01%)",
+       "note": "12/4 종가"
+      },
+      {
+       "label": "코스닥 12/4 종가",
+       "value": "711.39(-5.92%)",
+       "note": "12/4 종가"
+      },
+      {
+       "label": "코스피 외국인 순매도",
+       "value": "9,579억 원",
+       "note": "12/4"
+      },
+      {
+       "label": "코스피 개인 순매도",
+       "value": "4,442억 원",
+       "note": "12/4"
+      }
+     ],
+     "views": [
+      {
+       "label": "자조",
+       "text": "잘 가던 증시가 오후에 확 밀려 계좌가 해킹당한 줄 알았다."
+      },
+      {
+       "label": "역발상",
+       "text": "반등을 위한 조건은 매도 사이드카다."
+      },
+      {
+       "label": "체념",
+       "text": "6,000 간다던 전문가들도 몰라서 한 말이고 같이 물린 것일 뿐이다."
+      }
+     ],
+     "logic": [
+      {
+       "step": "전제",
+       "text": "코스피는 7거래일 연속 오르며 AI 수요 기대를 크게 반영해 왔다."
+      },
+      {
+       "step": "근거",
+       "text": "오픈AI 매출 정체 보도 뒤 외국인이 9,579억 원을 팔며 지수가 장중 고점 대비 8% 가까이 밀렸다."
+      },
+      {
+       "step": "연결",
+       "text": "기대가 클수록 같은 악재에 더 크게 흔들린다."
+      },
+      {
+       "step": "결론",
+       "text": "한국 증시는 미국 AI 뉴스에 가장 먼저 값을 치르는 곳이 됐다."
+      }
+     ],
+     "checks": [
+      {
+       "item": "코스피 시가·고점·종가, 사이드카 시각, 투자자별 매매",
+       "verdict": "일치"
+      }
+     ],
+     "counter": [
+      "하루 -5%는 크지만 1주로 보면 코스피는 여전히 6.63% 올라 있다.",
+      "사이드카 발동 자체는 올해 여러 번 있었던 일이라 바닥 신호로 읽기 어렵다."
+     ],
+     "test": [
+      "다음 주 외국인 순매수 전환 여부",
+      "12월 9일 FOMC 결과"
+     ],
+     "background": "코스피는 12월 3일 3.17% 올라 5,518.27로 마감했었다.",
+     "sources": [
+      {
+       "name": "그로쓰리서치(Growth Research) [독립리서치]",
+       "meta": "12.04 18:36 · 조회 3,654",
+       "url": "https://t.me/growthresearch/31789"
+      },
+      {
+       "name": "Pluto Research",
+       "meta": "12.04 17:34 · 조회 2,480",
+       "url": "https://t.me/hedgehara/50751"
+      },
+      {
+       "name": "신한 리서치",
+       "meta": "12.04 16:05 · 조회 814",
+       "url": "https://t.me/shinhanresearch/53930"
+      },
+      {
+       "name": "재야의 고수들",
+       "meta": "12.04 14:48 · 조회 5,189",
+       "url": "https://t.me/gaoshoukorea/66383"
+      },
+      {
+       "name": "습관이 부자를 만든다. 🧘",
+       "meta": "12.04 19:56 · 조회 3,238",
+       "url": "https://t.me/habit4117/89546"
+      },
+      {
+       "name": "변창호 코인사관학교 BCH",
+       "meta": "12.04 14:56 · 조회 3,151",
+       "url": "https://t.me/BChoSN/34509"
+      },
+      {
+       "name": "인상주의 투자 인생 업그레이드노트",
+       "meta": "12.04 14:15 · 조회 1,273",
+       "url": "https://t.me/insangnism/29878"
+      },
+      {
+       "name": "COINNESS News Feed (코인니스)",
+       "meta": "12.04 14:48 · 조회 857",
+       "url": "https://t.me/coinnesskr/240450"
+      }
+     ]
+    },
+    "id": "b3",
+    "kicker": "SNS1 · 화제"
+   },
+   {
+    "where": "텔레그램, X",
+    "title": "하트넷의 위험 회피·유동성 경색 경계 대 '주식 비중이 가벼워 반등한다'",
+    "confidence": "partial",
+    "note": "BofA 하트넷은 시장이 급격한 경기 침체 위험을 과소평가한다며 위험 회피를 유지했다. 반대쪽은 기계적 매매 전략의 주식 비중이 바닥이라 반등 연료가 쌓였다고 본다.",
+    "basis": "머니마켓펀드 주간 +963억 달러 · 글로벌 주식형 +220억 달러 · 채권형 -120억 달러(BofA·EPFR)",
+    "key": [
+     {
+      "label": "MMF 주간 유입",
+      "value": "963억 달러"
+     },
+     {
+      "label": "주식형 주간 유입",
+      "value": "220억 달러"
+     },
+     {
+      "label": "채권형 주간",
+      "value": "-120억 달러"
+     }
+    ],
+    "detail": {
+     "summary": [
+      "BofA의 마이클 하트넷은 주식시장이 급격한 경기 침체 위험을 충분히 반영하지 않았고, 투자자 포지션도 매수 기회를 알릴 만큼 비관적이지 않다고 했다.",
+      "12월 2일까지 한 주 동안 머니마켓펀드에 963억 달러가 들어와 현금 선호가 뚜렷했다. 주식형 펀드에도 220억 달러가 들어왔다.",
+      "반대쪽은 11월 급락으로 변동성 목표 전략의 주식 비중이 크게 줄어 연말 반등 여력이 생겼다고 본다(전언)."
+     ],
+     "article": [
+      "BofA의 마이클 하트넷이 다시 경고음을 냈다. 주식시장이 급격한 경기 침체 위험을 과소평가하고 있고, 투자자들이 과거 저점 부근에서 보인 투매를 아직 하지 않았다는 것이다. 그는 연준 긴축 종료, AI 관련 신용 위험 완화, 침체 없는 물가 안정이 확인될 때까지 위험 회피를 유지하겠다고 했다.",
+      "자금 흐름도 현금 쪽이었다. EPFR 자료로 12월 2일까지 한 주 동안 머니마켓펀드에 963억 달러가 들어왔고, 채권형 펀드에서는 120억 달러가 빠졌다. 주식형 펀드에도 220억 달러가 들어와 투매 신호는 아직 없다는 것이 하트넷의 해석이다.",
+      "국내 채널에서는 지금이 실적이 아니라 유동성이 흔들리는 구간이라는 진단이 나왔다. AI 설비투자에 돈이 빨려 들어가면 주가가 실적과 따로 움직일 수 있다는 것이다. 다만 금융주가 잘 버티는 것을 보면 시장 자체는 아직 괜찮다는 관찰이 붙었다.",
+      "반대편은 '가벼운 포지션'을 든다. 시타델증권 분석으로 변동성 목표 전략의 주식 비중이 96%에서 35%로 줄었고, 딜러들이 주가 변동을 키우는 쪽(숏 감마)에서 누그러뜨리는 쪽(롱 감마)으로 돌아섰다는 전언도 있다. 주식 보유 비중이 3년 내 최저로 돌아왔다는 X 글도 같은 맥락이다."
+     ],
+     "numbers": [
+      {
+       "label": "머니마켓펀드 주간 유입",
+       "value": "963억 달러",
+       "note": "12/2까지 한 주"
+      },
+      {
+       "label": "글로벌 주식형 펀드 유입",
+       "value": "220억 달러",
+       "note": "12/2까지 한 주"
+      },
+      {
+       "label": "채권형 펀드 유출",
+       "value": "120억 달러",
+       "note": "12/2까지 한 주"
+      },
+      {
+       "label": "변동성 목표 전략 주식 비중",
+       "value": "96%→35%",
+       "note": "전언"
+      }
+     ],
+     "views": [
+      {
+       "label": "신중",
+       "text": "투자자들은 저점 부근의 투매를 아직 보이지 않았다. 위험 회피를 유지한다."
+      },
+      {
+       "label": "신중",
+       "text": "유동성이 빠지는 구간에선 밸류에이션이 의미 없이 무너지는 일이 많다."
+      },
+      {
+       "label": "낙관",
+       "text": "기계적 매매 전략의 주식 비중이 바닥이라 연말 반등 연료가 쌓였다."
+      }
+     ],
+     "logic": [
+      {
+       "step": "전제",
+       "text": "현금(MMF)으로 대규모 자금이 들어오는데 주식형 유입도 이어진다."
+      },
+      {
+       "step": "근거",
+       "text": "하트넷은 주식형 유입을 '아직 항복하지 않았다'는 뜻으로 읽는다."
+      },
+      {
+       "step": "연결",
+       "text": "반대쪽은 기계적 매매 전략의 비중이 이미 크게 줄어 추가 매도 압력이 작다고 본다."
+      },
+      {
+       "step": "결론",
+       "text": "누가 아직 팔 물량을 갖고 있는지가 두 해석을 가른다."
+      }
+     ],
+     "checks": [
+      {
+       "item": "MMF 963억·주식형 220억 유입",
+       "verdict": "일치"
+      },
+      {
+       "item": "변동성 목표 전략 주식 비중 96%→35%",
+       "verdict": "확인 안 됨"
+      }
+     ],
+     "counter": [
+      "MMF 유입은 연말 자금 이동과 높은 금리 탓일 수 있어 공포의 증거로만 읽기 어렵다.",
+      "포지션이 가볍다는 것은 반등 여지를 말할 뿐 반등 시점을 알려 주지 않는다."
+     ],
+     "test": [
+      "다음 주 BofA 자금 흐름에서 주식형 유출 전환 여부",
+      "12월 9일 FOMC",
+      "하이일드 스프레드 방향"
+     ],
+     "background": "하트넷은 지난달부터 위험 회피 의견을 유지해 왔다.",
+     "sources": [
+      {
+       "name": "미국 주식 인사이더 🇺🇸 (US Stocks Insider)",
+       "meta": "12.04 20:55 · 조회 4,929",
+       "url": "https://t.me/insidertracking/70952"
+      },
+      {
+       "name": "석학들의 마켓 (인)사이트 PRO",
+       "meta": "12.04 10:52 · 조회 233",
+       "url": "https://t.me/getfeed/157902"
+      },
+      {
+       "name": "양파농장",
+       "meta": "12.04 21:59 · 조회 1,509",
+       "url": "https://t.me/Onionfarmer/18707"
+      },
+      {
+       "name": "📈실시간 특징주 뉴스 속보📈 [그로쓰리서치]",
+       "meta": "12.04 22:13 · 조회 380",
+       "url": "https://t.me/rocket_news1/39374"
+      }
+     ]
+    },
+    "id": "b4",
+    "kicker": "SNS1 · 화제"
+   },
+   {
+    "where": "텔레그램, X",
+    "title": "헤지펀드 부진과 개인의 풋옵션 — 보안 테마에도 번진 회의론",
+    "confidence": "rumor",
+    "note": "헤지펀드 선호주가 20년 만에 가장 나쁜 6개월을 보냈다는 집계가 도는 가운데, 개인은 주식을 사면서 동시에 풋옵션도 사들였다는 분석이 나왔다. 급등한 보안 테마에는 '천천히 하라는 쪽으로 이야기가 바뀌었다'는 경계가 붙었다.",
+    "basis": "골드만 VIP 바스켓 연초 대비 -10%(전언) · 개인 11월 순매수 203억 달러(전언) · 풋 프리미엄 일평균 16억 달러 사상 최고(전언)",
+    "key": [
+     {
+      "label": "VIP 바스켓 연초 대비",
+      "value": "-10%(전언)"
+     },
+     {
+      "label": "개인 11월 순매수",
+      "value": "203억 달러(전언)"
+     }
+    ],
+    "detail": {
+     "summary": [
+      "골드만삭스의 헤지펀드 선호주 바스켓(VIP)이 S&P 500 대비 20년 만에 가장 나쁜 6개월을 보내 연초 대비 10% 내렸다는 집계가 돌았다(전언).",
+      "개인은 11월 20거래일 중 17일 미국 주식을 사며 203억 달러를 순매수했지만, 같은 달 풋옵션 매수 프리미엄도 일평균 16억 달러로 사상 최고였다는 분석이 나왔다(전언).",
+      "급등한 보안주를 두고는 'AI가 다 뚫는다'에서 '그 정도는 아니고 천천히'로 이야기가 바뀌었다는 경계와 국내 보안업계 실력에 대한 냉소가 함께 나왔다."
+     ],
+     "article": [
+      "전문가와 개인이 서로 다른 방향을 보고 있다는 집계가 잇따라 전해졌다. 골드만삭스의 헤지펀드 선호주 바스켓은 S&P 500 대비 20년 만에 가장 나쁜 6개월을 보내 연초 대비 10% 내렸다는 것이다. 원 자료는 확인되지 않았다.",
+      "개인의 움직임은 양쪽에 걸쳐 있다. 시타델증권 쪽 집계로 개인은 11월 20거래일 중 17일 미국 주식을 사 203억 달러를 순매수했다. 같은 달 풋옵션(주가 하락에 거는 권리) 매수 프리미엄은 일평균 16억 달러로 사상 최고였고, 2020년 이후 상위 10거래일 가운데 7일이 11월에 몰렸다는 분석도 나왔다. 저가 매수와 하락 대비를 동시에 한 셈이다. 다만 변동성이 커지면 옵션 값 자체가 오르므로 하락 베팅 규모가 그만큼 커졌다고 단정하기는 어렵다.",
+      "회의론은 보안 테마로도 번졌다. 양자내성 암호 논쟁으로 보안주가 급등하자 투자자 방에는 '정부가 천천히 하라고 했다'며 테마 과열을 경계하는 글이 올라왔다. 양자컴퓨터보다 AI로 취약점을 찾는 공격이 더 현실적인 위협이라는 지적과, 2~3년 뒤 실적을 당겨올 근거가 약하다는 냉소도 나왔다."
+     ],
+     "numbers": [
+      {
+       "label": "골드만 VIP 바스켓 연초 대비",
+       "value": "-10%",
+       "note": "전언"
+      },
+      {
+       "label": "개인 11월 미국 주식 순매수",
+       "value": "203억 달러",
+       "note": "전언, 20일 중 17일"
+      },
+      {
+       "label": "개인 풋 매수 프리미엄 일평균",
+       "value": "16억 달러",
+       "note": "11월, 전언"
+      }
+     ],
+     "views": [
+      {
+       "label": "신중",
+       "text": "개인이 사면서도 풋을 사는 것은 방향에 대한 확신이 약하다는 뜻이다. 한쪽이 청산되면 변동성이 커진다."
+      },
+      {
+       "label": "낙관",
+       "text": "2022년 같은 상황이 아니라면 지금 전망은 지나치게 비관적이다."
+      },
+      {
+       "label": "신중",
+       "text": "국내 보안 테마는 2~3년 앞 실적을 당겨올 근거가 약하다."
+      }
+     ],
+     "logic": [
+      {
+       "step": "전제",
+       "text": "전문가 선호주는 부진하고 개인은 사면서 동시에 하락에 대비했다."
+      },
+      {
+       "step": "근거",
+       "text": "11월 개인 순매수와 풋 프리미엄이 함께 기록적이었다는 집계(전언)."
+      },
+      {
+       "step": "연결",
+       "text": "방향이 갈린 포지션은 어느 한쪽으로 시장이 움직일 때 청산을 부른다."
+      },
+      {
+       "step": "결론",
+       "text": "지금 시장은 확신보다 보험에 돈을 쓰는 국면이다."
+      }
+     ],
+     "checks": [
+      {
+       "item": "개인 11월 203억 달러 순매수·풋 프리미엄 사상…",
+       "verdict": "확인 안 됨"
+      },
+      {
+       "item": "골드만 VIP 바스켓 20년 만의 최악 6개월",
+       "verdict": "확인 안 됨"
+      }
+     ],
+     "counter": [
+      "풋 프리미엄 증가는 변동성 상승에 따른 옵션 값 상승 효과가 섞여 있다.",
+      "헤지펀드 선호주 부진은 몇몇 대형 기술주 쏠림 탓일 수 있다."
+     ],
+     "test": [
+      "12월 개인 순매수 지속 여부",
+      "VIX가 20 아래로 내려오는지"
+     ],
+     "background": "보안주는 12월 2일 NSA 권고 뒤 이틀 연속 크게 올랐다.",
+     "sources": [
+      {
+       "name": "석학들의 마켓 (인)사이트 PRO",
+       "meta": "12.04 10:13 · 조회 276",
+       "url": "https://t.me/getfeed/157894"
+      },
+      {
+       "name": "CTRINE",
+       "meta": "12.04 17:26 · 조회 3,198",
+       "url": "https://t.me/teamctrine/17416"
+      },
+      {
+       "name": "한국투자증권/기관영업부/이민근",
+       "meta": "12.04 08:43 · 조회 2,113",
+       "url": "https://t.me/mk81_koreainvestment/23596"
+      }
+     ]
+    },
+    "id": "b5",
+    "kicker": "SNS1 · 화제"
+   }
+  ],
+  "youtube": [],
+  "curated": [],
+  "external": [
+   {
+    "where": "레딧 r/investing",
+    "title": "엔비디아 하락, 청문회 탓인가 오픈AI 탓인가",
+    "note": "워런 상원의원이 젠슨 황 기소 가능성을 거론한 뒤 엔비디아가 장 전 4.45% 내렸다는 글에 댓글 152개가 붙었다. 청문회가 이유라는 쪽과 오픈AI 매출 소식이 더 컸다는 쪽이 맞섰다.",
+    "confidence": "partial",
+    "key": [
+     {
+      "label": "엔비디아 장 전(글 기준)",
+      "value": "-4.45%"
+     }
+    ],
+    "links": [
+     {
+      "name": "r/investing",
+      "url": "https://www.reddit.com/r/investing/comments/1ycnlya/nvidia_fell_445_premarket_after_warren_warned"
+     }
+    ]
+   },
+   {
+    "where": "레딧 r/stocks",
+    "title": "10% 조정 뒤 1년, 35번 중 26번은 올랐다",
+    "note": "한 이용자가 1950년 이후 S&P 500이 10% 넘게 빠진 35건 가운데 26건은 1년 뒤 더 높았고, 1년 수익률 중앙값은 15.5%라고 집계했다. 댓글에서는 반등을 놓칠 위험과 매매에 따른 세금 부담이 거론됐다.",
+    "confidence": "rumor",
+    "key": [
+     {
+      "label": "1년 뒤 상승",
+      "value": "35건 중 26건"
+     },
+     {
+      "label": "1년 수익률 중앙값",
+      "value": "+15.5%"
+     }
+    ],
+    "links": [
+     {
+      "name": "r/stocks",
+      "url": "https://www.reddit.com/r/stocks/comments/1ybsz0h/on_november_20_the_sp_500_closed_116_below_its"
+     }
+    ]
+   },
+   {
+    "where": "레딧 r/stocks",
+    "title": "'AI가 대체한다'에 맞은 금융데이터·보험중개주, 과잉 반영인가",
+    "note": "금요일 토론에서 팩트셋·S&P글로벌·MSCI와 보험 중개업체들이 AI 대체 우려를 시장이 지나치게 반영했다는 해석이 나왔다. 밸류에이션 수치는 제시되지 않았다.",
+    "confidence": "rumor",
+    "key": [],
+    "links": [
+     {
+      "name": "r/stocks 12/4 토론",
+      "url": "https://www.reddit.com/r/stocks/comments/1yckyr0/rstocks_daily_discussion_fundamentals_friday_dec"
+     }
+    ]
+   }
+  ],
+  "blogs": [],
+  "editorial2": "거품론과 반론이 45 대 40으로 맞선 날, 정작 눈여겨볼 목소리는 '주식 비중이 가볍다'는 소수 쪽과 '아직 충분히 비관적이지 않다'는 하트넷의 충돌이다. 비트코인 공포·탐욕 지수 6과 사이드카 앞의 탄식은 바닥의 증거가 아니라 겁의 크기일 뿐이다."
+ },
+ "earnings": {
+  "range": "12.1 – 12.3 발표",
+  "lead": "",
+  "stats": {
+   "count": 12,
+   "epsBeat": "10/12",
+   "revBeat": "9/12"
+  },
+  "reported": [
+   {
+    "ticker": "CRM",
+    "name": "Salesforce Inc",
+    "sector": "Technology",
+    "marketCap": "1,481억 달러",
+    "date": "12.2",
+    "time": "장후",
+    "epsSurprise": "+20.1%",
+    "revSurprise": "+1.4%",
+    "epsGrowth": "+12.79%",
+    "salesGrowth": "+13.36%",
+    "change": "-1.58%",
+    "perfWeek": "-9.19%",
+    "note": "",
+    "result": "beat",
+    "quarters": [
+     {
+      "q": "25.7",
+      "rev": 10236.0,
+      "eps": 1.96
+     },
+     {
+      "q": "25.10",
+      "rev": 10259.0,
+      "eps": 2.19
+     },
+     {
+      "q": "26.1",
+      "rev": 11201.0,
+      "eps": 2.07
+     },
+     {
+      "q": "26.4",
+      "rev": 11133.0,
+      "eps": 2.42
+     },
+     {
+      "q": "26.7",
+      "rev": 11345.0,
+      "eps": 4.29
+     }
+    ]
+   },
+   {
+    "ticker": "MRVL",
+    "name": "Marvell Technology Inc",
+    "sector": "Technology",
+    "marketCap": "1,334억 달러",
+    "date": "12.1",
+    "time": "장후",
+    "epsSurprise": "+0.9%",
+    "revSurprise": "+0.0%",
+    "epsGrowth": "-65.86%",
+    "salesGrowth": "+52.09%",
+    "change": "-5.91%",
+    "perfWeek": "+8.09%",
+    "note": "",
+    "result": "beat",
+    "quarters": [
+     {
+      "q": "25.7",
+      "rev": 2006.1,
+      "eps": 0.22
+     },
+     {
+      "q": "25.10",
+      "rev": 2074.5,
+      "eps": 2.2
+     },
+     {
+      "q": "26.1",
+      "rev": 2218.7,
+      "eps": 0.46
+     },
+     {
+      "q": "26.4",
+      "rev": 2417.8,
+      "eps": 0.04
+     },
+     {
+      "q": "26.7",
+      "rev": 2739.3,
+      "eps": 0.33
+     }
+    ]
+   },
+   {
+    "ticker": "VEEV",
+    "name": "Veeva Systems Inc",
+    "sector": "Healthcare",
+    "marketCap": "445억 달러",
+    "date": "12.3",
+    "time": "장후",
+    "epsSurprise": "+2.4%",
+    "revSurprise": "+1.9%",
+    "epsGrowth": "+30.17%",
+    "salesGrowth": "+17.53%",
+    "change": "+2.67%",
+    "perfWeek": "+1.12%",
+    "note": "3분기 매출 9억5,340만 달러(+18%)·조정 EPS 2.40달러로 예상 상회, 연간 매출 가이던스 37.14억~37.17억 달러로 상향 — 시간외 -8%대 뒤 12/4 장중 +1.86%",
+    "result": "beat",
+    "quarters": [
+     {
+      "q": "25.7",
+      "rev": 789.1,
+      "eps": 1.19
+     },
+     {
+      "q": "25.10",
+      "rev": 811.2,
+      "eps": 1.4
+     },
+     {
+      "q": "26.1",
+      "rev": 836.0,
+      "eps": 1.45
+     },
+     {
+      "q": "26.4",
+      "rev": 882.9,
+      "eps": 1.57
+     },
+     {
+      "q": "26.7",
+      "rev": 928.0,
+      "eps": 1.66
+     }
+    ]
+   },
+   {
+    "ticker": "KR",
+    "name": "Kroger Co",
+    "sector": "Consumer Defensive",
+    "marketCap": "415억 달러",
+    "date": "12.3",
+    "time": "장전",
+    "epsSurprise": "+5.7%",
+    "revSurprise": "+0.8%",
+    "epsGrowth": "+155.04%",
+    "salesGrowth": "+3.00%",
+    "change": "+3.73%",
+    "perfWeek": "+1.33%",
+    "note": "",
+    "result": "beat",
+    "quarters": [
+     {
+      "q": "25.7",
+      "rev": 33940.0,
+      "eps": 0.91
+     },
+     {
+      "q": "25.10",
+      "rev": 33859.0,
+      "eps": -2.02
+     },
+     {
+      "q": "26.1",
+      "rev": 34725.0,
+      "eps": 1.35
+     },
+     {
+      "q": "26.4",
+      "rev": 46121.0,
+      "eps": 1.46
+     },
+     {
+      "q": "26.7",
+      "rev": 34621.0,
+      "eps": 1.05
+     }
+    ]
+   },
+   {
+    "ticker": "OKTA",
+    "name": "Okta Inc",
+    "sector": "Technology",
+    "marketCap": "400억 달러",
+    "date": "12.1",
+    "time": "장후",
+    "epsSurprise": "+11.3%",
+    "revSurprise": "+2.2%",
+    "epsGrowth": "+177.10%",
+    "salesGrowth": "+12.40%",
+    "change": "-1.62%",
+    "perfWeek": "+10.10%",
+    "note": "",
+    "result": "beat",
+    "quarters": [
+     {
+      "q": "25.7",
+      "rev": 728.0,
+      "eps": 0.37
+     },
+     {
+      "q": "25.10",
+      "rev": 742.0,
+      "eps": 0.24
+     },
+     {
+      "q": "26.1",
+      "rev": 761.0,
+      "eps": 0.35
+     },
+     {
+      "q": "26.4",
+      "rev": 765.0,
+      "eps": 0.42
+     },
+     {
+      "q": "26.7",
+      "rev": 805.0,
+      "eps": 0.65
+     }
+    ]
+   },
+   {
+    "ticker": "NTAP",
+    "name": "Netapp Inc",
+    "sector": "Technology",
+    "marketCap": "337억 달러",
+    "date": "12.1",
+    "time": "장후",
+    "epsSurprise": "+8.7%",
+    "revSurprise": "+9.1%",
+    "epsGrowth": "+50.01%",
+    "salesGrowth": "+35.04%",
+    "change": "-1.58%",
+    "perfWeek": "-0.14%",
+    "note": "",
+    "result": "beat",
+    "quarters": [
+     {
+      "q": "25.7",
+      "rev": 1559.0,
+      "eps": 1.15
+     },
+     {
+      "q": "25.10",
+      "rev": 1705.0,
+      "eps": 1.51
+     },
+     {
+      "q": "26.1",
+      "rev": 1713.0,
+      "eps": 1.67
+     },
+     {
+      "q": "26.4",
+      "rev": 1948.0,
+      "eps": 2.03
+     },
+     {
+      "q": "26.7",
+      "rev": 2025.0,
+      "eps": 1.88
+     }
+    ]
+   },
+   {
+    "ticker": "DG",
+    "name": "Dollar General Corp",
+    "sector": "Consumer Defensive",
+    "marketCap": "305억 달러",
+    "date": "12.3",
+    "time": "장전",
+    "epsSurprise": "+5.2%",
+    "revSurprise": "-0.1%",
+    "epsGrowth": "+16.30%",
+    "salesGrowth": "+4.54%",
+    "change": "+3.07%",
+    "perfWeek": "-0.50%",
+    "note": "",
+    "result": "mixed",
+    "quarters": [
+     {
+      "q": "25.7",
+      "rev": 10727.7,
+      "eps": 1.86
+     },
+     {
+      "q": "25.10",
+      "rev": 10649.5,
+      "eps": 1.28
+     },
+     {
+      "q": "26.1",
+      "rev": 10911.2,
+      "eps": 1.93
+     },
+     {
+      "q": "26.4",
+      "rev": 10787.0,
+      "eps": 2.0
+     },
+     {
+      "q": "26.7",
+      "rev": 11290.4,
+      "eps": 2.48
+     }
+    ]
+   },
+   {
+    "ticker": "ULTA",
+    "name": "Ulta Beauty Inc",
+    "sector": "Consumer Cyclical",
+    "marketCap": "288억 달러",
+    "date": "12.3",
+    "time": "장후",
+    "epsSurprise": "+3.5%",
+    "revSurprise": "+2.5%",
+    "epsGrowth": "+14.81%",
+    "salesGrowth": "+7.83%",
+    "change": "+5.88%",
+    "perfWeek": "+4.89%",
+    "note": "매출 30.8억 달러(+7.8%)·EPS 5.90달러·동일점포 +5.8%로 예상 상회, 연간 EPS 가이던스 29.05~29.25달러로 상향 — 12/4 +5.88%",
+    "result": "beat",
+    "quarters": [
+     {
+      "q": "25.7",
+      "rev": 2788.5,
+      "eps": 5.78
+     },
+     {
+      "q": "25.10",
+      "rev": 2857.6,
+      "eps": 5.14
+     },
+     {
+      "q": "26.1",
+      "rev": 3898.4,
+      "eps": 8.01
+     },
+     {
+      "q": "26.4",
+      "rev": 3163.9,
+      "eps": 7.74
+     },
+     {
+      "q": "26.7",
+      "rev": 3035.7,
+      "eps": 6.55
+     }
+    ]
+   },
+   {
+    "ticker": "CPRT",
+    "name": "Copart Inc",
+    "sector": "Industrials",
+    "marketCap": "263억 달러",
+    "date": "12.1",
+    "time": "장전",
+    "epsSurprise": "-5.7%",
+    "revSurprise": "+1.8%",
+    "epsGrowth": "-14.98%",
+    "salesGrowth": "+4.84%",
+    "change": "+2.20%",
+    "perfWeek": "-14.52%",
+    "note": "",
+    "result": "mixed",
+    "quarters": [
+     {
+      "q": "25.7",
+      "rev": 1125.1,
+      "eps": 0.41
+     },
+     {
+      "q": "25.10",
+      "rev": 1155.0,
+      "eps": 0.41
+     },
+     {
+      "q": "26.1",
+      "rev": 1121.7,
+      "eps": 0.36
+     },
+     {
+      "q": "26.4",
+      "rev": 1237.1,
+      "eps": 0.43
+     },
+     {
+      "q": "26.7",
+      "rev": 1152.4,
+      "eps": 0.35
+     }
+    ]
+   },
+   {
+    "ticker": "BF-B",
+    "name": "Brown-Forman Corp",
+    "sector": "Consumer Defensive",
+    "marketCap": "141억 달러",
+    "date": "12.3",
+    "time": "장전",
+    "epsSurprise": "+3.8%",
+    "revSurprise": "-2.5%",
+    "epsGrowth": "+1.43%",
+    "salesGrowth": "-2.50%",
+    "change": "+2.87%",
+    "perfWeek": "+4.03%",
+    "note": "",
+    "result": "mixed",
+    "quarters": [
+     {
+      "q": "25.7",
+      "rev": 924.0,
+      "eps": 0.36
+     },
+     {
+      "q": "25.10",
+      "rev": 1036.0,
+      "eps": 0.47
+     },
+     {
+      "q": "26.1",
+      "rev": 1056.0,
+      "eps": 0.58
+     },
+     {
+      "q": "26.4",
+      "rev": 912.0,
+      "eps": 0.12
+     },
+     {
+      "q": "26.7",
+      "rev": 911.0,
+      "eps": 0.38
+     }
+    ]
+   },
+   {
+    "ticker": "COO",
+    "name": "Cooper Companies Inc",
+    "sector": "Healthcare",
+    "marketCap": "116억 달러",
+    "date": "12.3",
+    "time": "장후",
+    "epsSurprise": "+1.0%",
+    "revSurprise": "+0.6%",
+    "epsGrowth": "+36.95%",
+    "salesGrowth": "+0.88%",
+    "change": "+5.68%",
+    "perfWeek": "-1.96%",
+    "note": "4분기 조정 EPS 1.08달러·매출 10.75억 달러로 예상 소폭 상회, 1분기 가이던스는 예상 하회·CEO 물색 중 — 12/4 장중 +3.55%",
+    "result": "beat",
+    "quarters": [
+     {
+      "q": "25.7",
+      "rev": 1060.3,
+      "eps": 0.49
+     },
+     {
+      "q": "25.10",
+      "rev": 1065.1,
+      "eps": 0.43
+     },
+     {
+      "q": "26.1",
+      "rev": 1024.1,
+      "eps": 0.66
+     },
+     {
+      "q": "26.4",
+      "rev": 1081.5,
+      "eps": -0.4
+     },
+     {
+      "q": "26.7",
+      "rev": 1066.2,
+      "eps": 2.24
+     }
+    ]
+   },
+   {
+    "ticker": "HRL",
+    "name": "Hormel Foods Corp",
+    "sector": "Consumer Defensive",
+    "marketCap": "112억 달러",
+    "date": "12.3",
+    "time": "장전",
+    "epsSurprise": "-8.6%",
+    "revSurprise": "-0.8%",
+    "epsGrowth": "+290.10%",
+    "salesGrowth": "-2.63%",
+    "change": "+4.05%",
+    "perfWeek": "-10.65%",
+    "note": "",
+    "result": "miss",
+    "quarters": [
+     {
+      "q": "25.7",
+      "rev": 3032.9,
+      "eps": 0.33
+     },
+     {
+      "q": "25.10",
+      "rev": 3185.7,
+      "eps": -0.1
+     },
+     {
+      "q": "26.1",
+      "rev": 3027.3,
+      "eps": 0.33
+     },
+     {
+      "q": "26.4",
+      "rev": 2972.6,
+      "eps": 0.29
+     },
+     {
+      "q": "26.7",
+      "rev": 2961.3,
+      "eps": 0.11
+     }
+    ]
+   }
+  ],
+  "upcoming": [
+   {
+    "ticker": "SNPS",
+    "name": "Synopsys Inc",
+    "date": "12.8",
+    "time": "장후",
+    "marketCap": "779억 달러",
+    "epsEst": "4.12",
+    "note": ""
+   },
+   {
+    "ticker": "AZO",
+    "name": "Autozone Inc",
+    "date": "12.8",
+    "time": "장전",
+    "marketCap": "506억 달러",
+    "epsEst": "35.24",
+    "note": ""
+   },
+   {
+    "ticker": "CASY",
+    "name": "Casey's General Stores Inc",
+    "date": "12.8",
+    "time": "장후",
+    "marketCap": "267억 달러",
+    "epsEst": "5.77",
+    "note": ""
+   },
+   {
+    "ticker": "LULU",
+    "name": "Lululemon Athletica Inc",
+    "date": "12.8",
+    "time": "장후",
+    "marketCap": "119억 달러",
+    "epsEst": "1.01",
+    "note": ""
+   },
+   {
+    "ticker": "AVGO",
+    "name": "Broadcom Inc",
+    "date": "12.9",
+    "time": "장후",
+    "marketCap": "1.51조 달러",
+    "epsEst": "3.83",
+    "note": ""
+   },
+   {
+    "ticker": "ADBE",
+    "name": "Adobe Inc",
+    "date": "12.9",
+    "time": "장후",
+    "marketCap": "851억 달러",
+    "epsEst": "6.33",
+    "note": ""
+   },
+   {
+    "ticker": "COST",
+    "name": "Costco Wholesale Corp",
+    "date": "12.10",
+    "time": "장후",
+    "marketCap": "4,897억 달러",
+    "epsEst": "4.94",
+    "note": ""
+   },
+   {
+    "ticker": "CIEN",
+    "name": "CIENA Corp",
+    "date": "12.10",
+    "time": "장전",
+    "marketCap": "394억 달러",
+    "epsEst": "2.08",
+    "note": ""
+   }
+  ],
+  "calendar": [
+   {
+    "iso": "2026-12-08",
+    "date": "12.8",
+    "dow": "화",
+    "items": [
+     {
+      "ticker": "AZO",
+      "name": "Autozone",
+      "marketCap": "506억 달러",
+      "session": "장전",
+      "kst": "한국 8일(화) 밤",
+      "next": {
+       "quarter": "FY27 1분기(11월 마감)",
+       "rev": "49.4억 달러",
+       "eps": "35.24달러"
+      },
+      "last": {
+       "quarter": "FY26 4분기(8월 마감)",
+       "rev": {
+        "act": "65.9억 달러",
+        "est": "67억 달러",
+        "surprise": "-1.6%"
+       },
+       "eps": {
+        "act": "56.05달러",
+        "est": "54.08달러",
+        "surprise": "+3.6%"
+       }
+      }
+     },
+     {
+      "ticker": "SNPS",
+      "name": "시놉시스",
+      "marketCap": "779억 달러",
+      "session": "장후",
+      "kst": "한국 9일(수) 아침",
+      "next": {
+       "quarter": "FY26 4분기(10월 마감)",
+       "rev": "25.6억 달러",
+       "eps": "4.12달러"
+      },
+      "last": {
+       "quarter": "FY26 3분기(7월 마감)",
+       "rev": {
+        "act": "24.8억 달러",
+        "est": "24.4억 달러",
+        "surprise": "+1.6%"
+       },
+       "eps": {
+        "act": "3.91달러",
+        "est": "3.67달러",
+        "surprise": "+6.5%"
+       }
+      }
+     },
+     {
+      "ticker": "CASY",
+      "name": "Casey's General Stores",
+      "marketCap": "267억 달러",
+      "session": "장후",
+      "kst": "한국 9일(수) 아침",
+      "next": {
+       "quarter": "FY27 2분기(10월 마감)",
+       "rev": "55.9억 달러",
+       "eps": "5.77달러"
+      },
+      "last": {
+       "quarter": "FY27 1분기(7월 마감)",
+       "rev": {
+        "act": "56.8억 달러",
+        "est": "55.6억 달러",
+        "surprise": "+2.1%"
+       },
+       "eps": {
+        "act": "7.37달러",
+        "est": "6.78달러",
+        "surprise": "+8.7%"
+       }
+      }
+     },
+     {
+      "ticker": "LULU",
+      "name": "Lululemon Athletica",
+      "marketCap": "119억 달러",
+      "session": "장후",
+      "kst": "한국 9일(수) 아침",
+      "next": {
+       "quarter": "FY26 3분기(10월 마감)",
+       "rev": "23.1억 달러",
+       "eps": "1.01달러"
+      },
+      "last": {
+       "quarter": "FY26 2분기(7월 마감)",
+       "rev": {
+        "act": "24.2억 달러",
+        "est": "24.6억 달러",
+        "surprise": "-1.7%"
+       },
+       "eps": {
+        "act": "2.92달러",
+        "est": "1.79달러",
+        "surprise": "+63.1%"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "iso": "2026-12-09",
+    "date": "12.9",
+    "dow": "수",
+    "items": [
+     {
+      "ticker": "AVGO",
+      "name": "브로드컴",
+      "marketCap": "1.51조 달러",
+      "session": "장후",
+      "kst": "한국 10일(목) 아침",
+      "next": {
+       "quarter": "FY26 4분기(11/1 마감)",
+       "rev": "348.8억 달러",
+       "eps": "3.83달러"
+      },
+      "last": {
+       "quarter": "FY26 3분기(8/2 마감)",
+       "rev": {
+        "act": "295.9억 달러",
+        "est": "292.4억 달러",
+        "surprise": "+1.2%"
+       },
+       "eps": {
+        "act": "3.32달러",
+        "est": "3.22달러",
+        "surprise": "+3.1%"
+       }
+      }
+     },
+     {
+      "ticker": "ADBE",
+      "name": "어도비",
+      "marketCap": "851억 달러",
+      "session": "장후",
+      "kst": "한국 10일(목) 아침",
+      "next": {
+       "quarter": "FY26 4분기(11월 마감)",
+       "rev": "68.3억 달러",
+       "eps": "6.33달러"
+      },
+      "last": {
+       "quarter": "FY26 3분기(8월 마감)",
+       "rev": {
+        "act": "67.6억 달러",
+        "est": "66.9억 달러",
+        "surprise": "+1.0%"
+       },
+       "eps": {
+        "act": "6.13달러",
+        "est": "6.08달러",
+        "surprise": "+0.8%"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "iso": "2026-12-10",
+    "date": "12.10",
+    "dow": "목",
+    "items": [
+     {
+      "ticker": "CIEN",
+      "name": "CIENA",
+      "marketCap": "394억 달러",
+      "session": "장전",
+      "kst": "한국 10일(목) 밤",
+      "next": {
+       "quarter": "FY26 4분기(10월 마감)",
+       "rev": "17.6억 달러",
+       "eps": "2.08달러"
+      },
+      "last": {
+       "quarter": "FY26 3분기(7월 마감)",
+       "rev": {
+        "act": "16.7억 달러",
+        "est": "16.4억 달러",
+        "surprise": "+2.1%"
+       },
+       "eps": {
+        "act": "2.11달러",
+        "est": "1.73달러",
+        "surprise": "+22.0%"
+       }
+      }
+     },
+     {
+      "ticker": "COST",
+      "name": "코스트코",
+      "marketCap": "4,897억 달러",
+      "session": "장후",
+      "kst": "한국 11일(금) 아침",
+      "next": {
+       "quarter": "FY27 1분기(11월 마감)",
+       "rev": "747.3억 달러",
+       "eps": "4.94달러"
+      },
+      "last": {
+       "quarter": "FY26 4분기(8월 마감)",
+       "rev": {
+        "act": "957.2억 달러",
+        "est": "949.7억 달러",
+        "surprise": "+0.8%"
+       },
+       "eps": {
+        "act": "6.75달러",
+        "est": "6.54달러",
+        "surprise": "+3.2%"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "source": "Finviz (S&P 500, 2026-12-05 새벽 수집) · 서프라이즈는 실제치와 컨센서스의 차이"
+ },
+ "picks": [],
+ "cover": {
+  "src": "data/covers/2026-12-05.jpg",
+  "by": "Higgsfield",
+  "alt": "오픈AI 매출이 내부 전망을 약 20% 밑돈다는 보도에 AI 인프라주가 오픈AI 의존도 순으로 밀렸고, 일자리가 6천 명 줄었는데도 10년물은 5% 위를 지켰다. AI 수요가 어디까지인지, 금리 바닥은 어디인지를 한날에 다시 묻게 된 금요일이다."
+ },
+ "issue": 16
+}
